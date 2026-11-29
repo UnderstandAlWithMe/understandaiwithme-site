@@ -589,6 +589,58 @@ def build_about():
     return [page("/about/", "About UnderstandAIwithMe | Practical AI for small businesses", "Who is behind UnderstandAIwithMe, how the site works and how it makes money.", body, [person, crumbs(("About", "/about/"))])]
 
 
+CHECKLIST_PATH = "/free/ai-visibility-checklist/"
+
+
+def build_checklist():
+    """Free AI visibility checklist (added 29 Nov 2026). Delivered by the Systeme.io opt-in's
+    thank-you page, so it is noindex and left out of the sitemap. Print-friendly: one A4/Letter page.
+    Rules: no statistics, no claims about how AI tools choose, one partner link (Systeme.io) with disclosure."""
+    def box(text):
+        return f'<li><label><input type="checkbox"> <span>{text}</span></label></li>'
+    def boxes(items):
+        return '<ul class="cl-boxes">' + "".join(box(x) for x in items) + "</ul>"
+    body = f"""<section class="wrap narrow checklist">
+<div class="cl-head"><p class="eyebrow">Free checklist &middot; about 20 minutes</p>
+<h1>Does AI recommend your business? The 20-minute check</h1>
+<p class="cl-intro">Picture a customer typing <b>&ldquo;Who&rsquo;s a good plumber near me?&rdquo;</b> into ChatGPT instead of Google. This checklist shows you what these tools say about your business today, and fixes the parts you control. Nobody outside these companies knows exactly how their AI picks names, so there are no promises here: just making your details clear, correct and the same everywhere.</p>
+<p class="cl-actions no-print"><button class="btn" type="button" onclick="window.print()">Print or save as PDF</button> <a class="btn ghost" href="/ai-visibility-checklist.pdf" download>Download the PDF</a></p></div>
+
+<div class="cl-step"><h2><span>1</span> The free test <small>5 min</small></h2>
+<p>Open <b>ChatGPT</b>, <b>Gemini</b> and <b>Google</b> (use AI Mode or the AI answer at the top of the results, if you see one). Ask each the same three questions, with your own trade and town:</p>
+<ol class="cl-qs"><li>&ldquo;Who is a good [your trade] in [your town]?&rdquo;</li><li>&ldquo;Emergency [your trade] near [your area or postcode]&rdquo;</li><li>&ldquo;What do people say about [your business name] in [your town]?&rdquo;</li></ol>
+{boxes(["Write down for each tool: did you appear? Yes / No", "Anything wrong? Old phone number, wrong area, says you&rsquo;re closed, wrong services", "Which businesses appeared instead? (Look at what their pages and listings say.)"])}
+</div>
+
+<div class="cl-step"><h2><span>2</span> One clear page about you <small>5 min</small></h2>
+<p>Your website&rsquo;s home page should say, in plain words near the top:</p>
+{boxes(["Your trade (&ldquo;Plumber and heating engineer&rdquo;, not just a logo)", "The towns and areas you cover, by name", "Your main services, as a short list", "Your phone number written as text, not only inside an image", "Your opening hours, and emergency hours if you offer them", "Your business name, spelled exactly as on your listings"])}
+<p class="cl-tip"><b>Copy-paste prompt:</b> &ldquo;Rewrite this text for my website&rsquo;s home page so a stranger knows in 10 seconds what I do, which towns I cover, my main services, my phone number and my hours. Plain English, under 120 words. Here is my current text: [paste it]&rdquo;</p>
+<p class="cl-tip"><b>No website?</b> One simple page is enough. Systeme.io&rsquo;s free plan includes pages and one custom domain (checked 25 Nov 2026): <a href="{URL}/go/systeme" rel="sponsored nofollow noopener">try Systeme.io free</a> <span class="cl-disc">(affiliate link: we may earn a commission at no extra cost to you)</span>.</p>
+</div>
+
+<div class="cl-step"><h2><span>3</span> The same details everywhere <small>5 min</small></h2>
+<p>Name, phone, address or service area and website, written <b>exactly</b> the same on every one you use. If three sites show three different phone numbers, a customer can&rsquo;t tell which is right, and neither can a tool reading them.</p>
+{boxes(["Google Business Profile (free)", "Bing Places for Business (free)", "Apple Business Connect (free)", "Your Facebook Page", "Trade directories you&rsquo;re listed on. UK: Checkatrade, Yell, TrustATrader, MyBuilder &middot; US: Yelp, Angi, BBB, Nextdoor &middot; Canada: HomeStars, Yelp, Yellow Pages &middot; Australia: hipages, Yellow Pages, Oneflare", "Old listings with an old number or address: fix them or ask the site to remove them"])}
+</div>
+
+<div class="cl-step"><h2><span>4</span> Reviews and mentions <small>5 min</small></h2>
+{boxes(["Send a review request to your last 10 customers. All of them, not just the ones you think were happy: Google&rsquo;s rules say not to pick only happy customers.", "Reply to every review, good or bad, in a line or two. Mention the job and the town naturally (&ldquo;Glad the boiler in Headingley is sorted&rdquo;).", "Never buy, swap or write fake reviews. It breaks Google&rsquo;s rules and consumer law in the UK and US."])}
+<p class="cl-tip"><b>Copy-paste message:</b> &ldquo;Hi [name], thanks again for choosing us for [the job]. If you have a minute, an honest review on Google really helps a small business like ours: [your review link]. Thank you, [your name]&rdquo;. Your review link is in your Google Business Profile, under the option to ask for reviews.</p>
+</div>
+
+<div class="cl-step cl-last"><h2><span>&#10003;</span> In a month</h2>
+<p>Run step 1 again with the same three questions and compare your notes. Changes are not instant, and nobody can promise you&rsquo;ll appear. What you can do is make sure everything these tools can read about you is clear, correct and the same everywhere.</p></div>
+
+<p class="small cl-foot">Free from UnderstandAIwithMe &middot; understandaiwithme.com &middot; Plain-English guides for small businesses. One link above is an affiliate link: we may earn a commission at no extra cost to you, and it never changes your price.</p>
+<div class="no-print">{signup_card()}</div>
+</section>"""
+    page(CHECKLIST_PATH, "Free AI visibility checklist: does AI recommend your business? | UnderstandAIwithMe",
+         "A free 20-minute checklist for tradespeople and local businesses: test what ChatGPT, Gemini and Google's AI answers say about you, then fix the details you control.", body)
+    f = OUT / CHECKLIST_PATH.strip("/") / "index.html"
+    f.write_text(f.read_text(encoding="utf-8").replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"', 1), encoding="utf-8")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -598,6 +650,7 @@ def main():
             shutil.copy(f, OUT / f.name)
     load_guides()
     paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal()
+    build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
     page("/fix/build-ai-automation/error/", "Something went wrong | UnderstandAIwithMe", "The enquiry could not be sent.", '<section class="wrap narrow hero"><h1>Sorry, that did not go through</h1><p class="lead">Please go back and try again in a minute. If it keeps failing, <a href="'+CFG["email_signup_url"]+'">join the list</a> and reply to the first email with your task.</p></section>')
     page("/404.html", "Page not found | UnderstandAIwithMe", "Page not found.", '<section class="wrap narrow hero"><h1>Page not found</h1><p class="lead">That page has moved or never existed.</p><p><a class="btn" href="/">Back to the start</a></p></section>')
