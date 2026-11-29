@@ -187,3 +187,40 @@ footer .cols p a { display: inline; }
 .video { margin: 8px 0 28px; }
 .video .frame { position: relative; aspect-ratio: 16/9; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); background: #000; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Free AI visibility checklist (/free/ai-visibility-checklist/, 29 Nov 2026) */
+.checklist { padding-top: 40px; }
+.checklist h1 { font-size: clamp(28px, 4vw, 38px); line-height: 1.15; margin: 0 0 12px; }
+.cl-intro { color: var(--ink-2); }
+.cl-step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin: 16px 0; box-shadow: var(--shadow); }
+.cl-step h2 { font-size: 21px; margin: 0 0 8px; display: flex; align-items: center; gap: 10px; }
+.cl-step h2 span { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; font-size: 16px; flex: none; }
+.cl-step h2 small { margin-left: auto; font-size: 13px; color: var(--ink-2); font-weight: 600; }
+.cl-step p { margin: 6px 0; }
+.cl-qs { margin: 6px 0 8px; padding-left: 22px; font-weight: 600; }
+.cl-boxes { list-style: none; margin: 6px 0; padding: 0; }
+.cl-boxes li { margin: 4px 0; }
+.cl-boxes label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.cl-boxes input { accent-color: var(--teal); width: 18px; height: 18px; margin-top: 4px; flex: none; }
+.cl-tip { background: var(--teal-soft); border-radius: 10px; padding: 10px 12px; font-size: 15px; }
+.cl-disc { color: var(--ink-2); font-size: 14px; }
+.cl-last { background: var(--bg-2); box-shadow: none; }
+.cl-foot { margin: 18px 0 28px; }
+@media print {
+  @page { size: A4; margin: 10mm; }
+  header.top, footer, .no-print { display: none !important; }
+  body { background: #fff; font-size: 10.5px; line-height: 1.38; }
+  .checklist { padding-top: 0; max-width: none; }
+  .checklist h1 { font-size: 20px; margin-bottom: 4px; }
+  .eyebrow { margin-bottom: 4px; font-size: 10px; }
+  .cl-intro { margin: 0 0 4px; }
+  .cl-step { box-shadow: none; padding: 7px 10px; margin: 6px 0; break-inside: avoid; border-radius: 8px; }
+  .cl-step h2 { font-size: 13.5px; margin-bottom: 3px; }
+  .cl-step h2 span { width: 20px; height: 20px; font-size: 11px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cl-step p, .cl-boxes li { margin: 2px 0; }
+  .cl-boxes input { width: 11px; height: 11px; margin-top: 2px; }
+  .cl-tip { font-size: 10px; padding: 5px 8px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cl-disc, .small { font-size: 9px; }
+  .cl-foot { margin: 6px 0 0; }
+  a { color: var(--ink); }
+}
