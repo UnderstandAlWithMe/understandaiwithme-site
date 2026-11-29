@@ -16,7 +16,7 @@ If you are a UK sole trader and not sure you need an accountant at all, start wi
 Before you contact anyone, write a short list of what you want help with. Common jobs include:
 
 - Annual tax returns for you and the business.
-- Bookkeeping, or checking the bookkeeping you do yourself.
+- Bookkeeping, or checking the bookkeeping you do yourself. If you sort your own costs first, our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) shows a quick AI method.
 - Payroll for staff.
 - Sales tax, VAT or GST returns, if your business is registered.
 - Advice on business structure, such as whether to form a company.

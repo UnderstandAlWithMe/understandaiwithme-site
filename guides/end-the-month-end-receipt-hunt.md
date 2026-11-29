@@ -10,7 +10,7 @@ The fix is to capture each receipt at the moment money is spent.
 
 ## Why it matters
 
-Your records need to show what you spent and why, and tax authorities (HMRC in the UK, the IRS in the US, the ATO in Australia) expect businesses to keep records for several years. Missing receipts mean either claiming less than you could, or spending hours reconstructing the paper trail. Check your tax authority's website for the exact record-keeping rules where you are.
+Your records need to show what you spent and why, and tax authorities (HMRC in the UK, the IRS in the US, the ATO in Australia) expect businesses to keep records for several years. Missing receipts mean either claiming less than you could, or spending hours reconstructing the paper trail. Check your tax authority's website for the exact record-keeping rules where you are. UK sole trader? Our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) explains which costs count and how to sort a year of them with AI.
 
 ## Step 1: One rule for the whole team
 
