@@ -27,6 +27,8 @@ Create a simple form page with three boxes: name, email, and "What do you need d
 
 Put the page link where customers already find you: your Google Business Profile, website, email signature and the text you send when someone rings for a price.
 
+If you mostly need to catch new enquiries while you are on a job, our [free job enquiry form for electricians](/guides/job-enquiry-form-for-electricians/) adds a photo upload and an instant phone alert, and works for any trade.
+
 If you already send quotes from job software, you can skip the page and add customers to the sequence by hand when you send each quote.
 
 If most of your quote requests arrive by phone, our guide to [turning customer calls into notes and a follow-up email](/guides/turn-customer-calls-into-notes-and-follow-up-emails/) makes sure the quote covers everything the customer asked for.

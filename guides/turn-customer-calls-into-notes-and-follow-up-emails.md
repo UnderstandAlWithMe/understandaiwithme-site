@@ -80,6 +80,10 @@ Afterwards:
 2. Keep access details somewhere private, not in an AI chat or a shared document.
 3. Check your AI tool's data settings, including whether your chats can be used to train its models.
 
+## Catch the calls you can't answer
+
+When you are on a job and miss a call, a simple [job enquiry form](/guides/job-enquiry-form-for-electricians/) lets the customer send the details and a photo instead, and alerts your phone the moment it arrives.
+
 ## See what your calls cost you in time
 
 To see how much time calls, notes and follow-ups take you each week, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/), or run our [one-week admin time audit](/guides/use-ai-to-find-where-your-admin-time-goes/).
