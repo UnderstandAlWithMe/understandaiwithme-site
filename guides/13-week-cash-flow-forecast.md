@@ -25,7 +25,7 @@ The line that matters is the closing balance. Any week where it drops below the 
 
 ### 1. Start with today's bank balance
 
-Use the real balance in your business account today, not what your accounting software says you are owed.
+Use the real balance in your business account today, not what your accounting software says you are owed. (If business and personal money share one account, read [do sole traders need a business bank account?](/guides/do-sole-traders-need-a-business-bank-account/) first: a separate account makes this step much quicker.)
 
 ### 2. List money coming in, by the week you will actually receive it
 

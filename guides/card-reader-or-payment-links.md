@@ -50,7 +50,7 @@ A small fixed fee per payment matters more if you take lots of small payments. A
 
 Ask each provider:
 
-- **How quickly does money reach my bank account?** Next working day is common, but it varies.
+- **How quickly does money reach my bank account?** Next working day is common, but it varies. If you still take payments into a personal account, check [whether you need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/) first.
 - **Is there a contract or minimum term?** Many small-business options are pay-as-you-go.
 - **Can I cancel easily, and what happens to the reader?**
 - **Does it connect to my accounting software?** Automatic syncing saves reconciliation time later.

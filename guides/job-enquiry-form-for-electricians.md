@@ -3,6 +3,8 @@ title: A Free Job Enquiry Form for Electricians That Alerts Your Phone
 description: Build a free job enquiry form for electricians: five questions, a photo of the fault and a phone alert the moment a customer sends it.
 date: 2026-11-30
 tile: build-ai-automation
+video: qIFIGTYct_0
+video_live: 2026-12-03T19:00:00Z
 ---
 You are up a ladder or under a floor when a new customer tries to reach you. You can't answer, they don't leave a voicemail, and they ring the next electrician on the list. A **job enquiry form for electricians** catches those people. This guide shows you how to build one for free in about an evening, with no coding: five short questions, a photo of the problem, an alert on your phone the moment it is sent, and a thank-you message that tells the customer what happens next.
 
