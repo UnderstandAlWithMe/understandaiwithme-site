@@ -55,7 +55,7 @@ For question 6, put a number on it. The free [admin time calculator](https://und
 
 ## The free route: file your own return
 
-1. **Register and get your Unique Taxpayer Reference (UTR)** from HMRC. You need a National Insurance number to register.
+1. **Register and get your Unique Taxpayer Reference (UTR)** from HMRC. You need a National Insurance number to register. Not sure you need to yet? See [do I need to register as self-employed](/guides/do-i-need-to-register-as-self-employed/).
 2. **Collect the year's money in and out** from your bank, card reader and payment apps.
 3. **Sort costs into categories.** AI can do the first pass in minutes: see [using AI to categorise business expenses](/guides/use-ai-to-categorize-business-expenses/) for the prompt and the checks.
 4. **Match receipts to the bigger costs.** If receipts are always the bottleneck, see how to [end the month-end receipt hunt](/guides/end-the-month-end-receipt-hunt/).

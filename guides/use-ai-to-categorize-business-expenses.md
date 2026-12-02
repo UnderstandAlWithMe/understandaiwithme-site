@@ -27,7 +27,7 @@ Three rules catch people out:
 
 1. **Mixed use: claim the business part only.** GOV.UK's own example is a £200 phone bill where £70 is business use, so £70 is the expense.
 2. **Entertaining clients usually doesn't count.** GOV.UK says you cannot usually claim for entertaining clients, suppliers or customers, including a working lunch. A staff event where employees are the main attendees is the exception. See [marketing, entertainment and subscriptions](https://www.gov.uk/expenses-if-youre-self-employed/marketing-entertainment-subscriptions).
-3. **The £1,000 trading allowance replaces expenses.** If you use the tax-free trading allowance, you cannot also claim expenses. It usually only makes sense if your real costs are under £1,000.
+3. **The £1,000 trading allowance replaces expenses.** If you use the tax-free trading allowance, you cannot also claim expenses. It usually only makes sense if your real costs are under £1,000. The same £1,000 also decides whether you have to register at all: see [do I need to register as self-employed](/guides/do-i-need-to-register-as-self-employed/).
 
 ### Simplified expenses: flat rates instead of receipts
 
