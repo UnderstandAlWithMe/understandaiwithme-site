@@ -78,6 +78,8 @@ A small side business doesn't need software: a spreadsheet with date, customer o
 
 AI can be confidently wrong about tax, so use it to build the sheet, not to decide what you can claim. Our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) explains the real HMRC categories and how to sort a year of bank lines in an afternoon.
 
+Keep the receipts behind every line too. Our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) gives the GOV.UK keeping period and a ten-minute weekly system for filing them.
+
 Keeping business money in one account isn't required for sole traders, but it makes January far easier: see [do sole traders need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/). To see what your admin hours cost in a year, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/).
 
 ### If you'd rather hand it over

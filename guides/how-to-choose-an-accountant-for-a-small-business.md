@@ -49,7 +49,7 @@ Elsewhere, look for your national tax authority's guidance on choosing a tax pro
 3. **Do you work with my accounting software?** If they prefer a different system, ask whether moving is worth it and who does the work.
 4. **Who will I deal with?** A named contact is easier than a general inbox, especially near deadlines.
 5. **Do you work with businesses like mine?** Experience in your trade or business size helps. HMRC suggests asking about this too.
-6. **What do you need from me, and by when?** A good accountant will give you clear deadlines for sending records.
+6. **What do you need from me, and by when?** A good accountant will give you clear deadlines for sending records. Our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) shows a simple way to have them ready.
 7. **Will I get a written agreement?** Many accountants send an engagement letter that sets out the work, fees and responsibilities. Read it before you sign.
 
 ## Step 4: Watch for warning signs
