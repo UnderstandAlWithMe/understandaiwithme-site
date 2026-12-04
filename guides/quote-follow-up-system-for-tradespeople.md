@@ -62,7 +62,7 @@ Once a week, look at your contacts. Who asked for a quote, who replied, and who 
 - **Be specific.** Mention the job: "the boiler service quote I sent on Tuesday" beats "my recent quote".
 - **Make replying easy.** One question, one phone number, no long sign-off.
 - **Never invent urgency.** Do not claim a price expires or a slot is nearly gone unless it is true.
-- **Keep it about their job.** These emails are about the quote they asked for. Adding people to a marketing newsletter is a separate decision and usually needs their permission. Rules on marketing emails differ by country (the ICO in the UK, the FTC in the US and ACMA in Australia publish guidance), so check your local rules.
+- **Keep it about their job.** These emails are about the quote they asked for. Adding people to a marketing newsletter is a separate decision and usually needs their permission. Rules on marketing emails differ by country (the ICO in the UK, the FTC in the US and ACMA in Australia publish guidance), so check your local rules. When you are ready for that step, our guide on how to [email past customers for repeat work](/guides/email-past-customers-for-repeat-work/) covers the rules and a ready-to-edit email.
 
 If you want to see how much time chasing quotes and other admin costs you each week, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/). Our [one-week admin time audit](/guides/use-ai-to-find-where-your-admin-time-goes/) goes further.
 

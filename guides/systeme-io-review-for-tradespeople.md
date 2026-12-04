@@ -32,7 +32,7 @@ The free plan does not expire and does not need a card to sign up.
 
 ## Systeme.io review: what a tradesperson can build for free
 
-The limits sound small, but they are enough for one working system. Here are two that our guides walk through step by step.
+The limits sound small, but they are enough for one working system. Here are three that our guides walk through step by step.
 
 ### A quote follow-up system
 
@@ -41,6 +41,10 @@ One funnel for a quote request page, the one email campaign for three polite fol
 ### A booking page with reminders
 
 The booking calendar lets clients pick a service and time, sends a confirmation with reschedule and cancel buttons, and sends reminder emails before the appointment. Our [salon booking system](/guides/salon-booking-system/) guide shows the setup, including buffer time so you are never booked back to back.
+
+### A twice-a-year email to past customers
+
+Import the people who have already used you, tag them, and send one short newsletter before your busy season. Our guide on how to [email past customers for repeat work](/guides/email-past-customers-for-repeat-work/) covers the prompt, the test and the UK, US and Australian rules.
 
 ## What the free plan can't do
 
