@@ -55,7 +55,7 @@ Always read the draft before sending, and do not paste in bank details or anythi
 
 ## Step 5: Look at the numbers once a month
 
-Once a month, check two things: how many days on average it takes customers to pay, and which customers are always late. Consider shorter terms, deposits or upfront payment for repeat late payers.
+Once a month, check two things: how many days on average it takes customers to pay, and which customers are always late. Consider shorter terms, deposits or upfront payment for repeat late payers. If chasing still takes hours every week across several tools, see whether it is time to [hire someone to automate admin](/guides/hire-someone-to-automate-admin/).
 
 Before the invoice, there is the quote. Our [quote follow-up system](/guides/quote-follow-up-system-for-tradespeople/) uses the same idea to win more of the jobs you have already priced.
 

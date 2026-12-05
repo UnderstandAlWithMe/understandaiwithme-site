@@ -57,7 +57,7 @@ Choose the top item and fix only that for the next two weeks. Then log that cate
 
 ### When the answer is "get help"
 
-Some categories will not shrink with a template. If one task is taking several hours a week and follows clear steps, it may be worth a small custom automation or a freelancer. Your log is now the brief: it shows what the task is, how often it happens and how long it takes.
+Some categories will not shrink with a template. If one task is taking several hours a week and follows clear steps, it may be worth a small custom automation or a freelancer. Your log is now the brief: it shows what the task is, how often it happens and how long it takes. To decide between doing it yourself and paying for a build, see [should you hire someone to automate admin](/guides/hire-someone-to-automate-admin/).
 
 ## Common mistakes
 

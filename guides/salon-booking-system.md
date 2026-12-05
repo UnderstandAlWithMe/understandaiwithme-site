@@ -65,7 +65,7 @@ Some owners worry that clients prefer to message because it feels more personal.
 
 Deposit and cancellation-fee rules depend on consumer law where you work, so check your local guidance (for example the FTC in the US, GOV.UK in the UK or the ACCC in Australia) before you charge one.
 
-If you want to see how many hours booking messages and other admin cost you each week, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/). If you would rather have a booking system connected to your till, CRM or text messages built for you, see [get an AI automation built](/fix/build-ai-automation/).
+If you want to see how many hours booking messages and other admin cost you each week, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/). If you would rather have a booking system connected to your till, CRM or text messages built for you, our guide on whether to [hire someone to automate admin](/guides/hire-someone-to-automate-admin/) helps you decide, then see [get an AI automation built](/fix/build-ai-automation/).
 
 ## FAQ
 
