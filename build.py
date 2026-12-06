@@ -592,6 +592,68 @@ def build_about():
 CHECKLIST_PATH = "/free/ai-visibility-checklist/"
 
 
+COUNTDOWN_PATH = "/self-assessment-countdown/"
+
+
+def build_countdown():
+    """31 January Self Assessment countdown (added 6 Dec 2026). Content lives in
+    countdown/self-assessment-countdown.md so the Daily website article task can update the
+    "This week" list every Monday without touching code: change week_of, updated and the first
+    ## section only. "- [ ] " list items become tick boxes. The weeks-left line is worked out at
+    build time and again live in the visitor's browser, so it is never stale."""
+    f = ROOT / "countdown" / "self-assessment-countdown.md"
+    if not f.exists():
+        return []
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", f.read_text(encoding="utf-8"), re.S)
+    meta = dict(line.split(": ", 1) for line in m.group(1).splitlines() if ": " in line)
+    md = m.group(2)
+    deadline = date.fromisoformat(meta["deadline"])
+    days = (deadline - date.today()).days
+    if days > 0:
+        w, d = divmod(days, 7)
+        left = (f"{w} week{'s' if w != 1 else ''}" if w else "") + (" and " if w and d else "") + (f"{d} day{'s' if d != 1 else ''}" if d else "")
+        line = f"{left} left"
+    else:
+        line = "The deadline has passed"
+    md = re.sub(r"(?m)^- \[ \] ", "- TICKBOX ", md)  # before inline links run, so "[ ]" isn't read as a link
+    html_body = md_to_html(md)
+    html_body = re.sub(r"<ul>\n?((?:<li>TICKBOX .*?</li>\n?)+)</ul>",
+                       lambda mm: '<ul class="cl-boxes">' + re.sub(r"<li>TICKBOX (.*?)</li>", r'<li><label><input type="checkbox"> <span>\1</span></label></li>', mm.group(1)) + "</ul>",
+                       html_body, flags=re.S)
+    # First ## section = "This week", shown as a card under the countdown.
+    parts = html_body.split("<h2>", 2)
+    if len(parts) == 3:
+        html_body = parts[0] + '<div class="cl-step cd-week"><h2>' + parts[1] + "</div><h2>" + parts[2]
+    pretty = f"{deadline.day} {deadline.strftime('%B %Y')}"
+    body = f"""<article class="wrap narrow guide checklist" style="padding-top:44px">
+<p class="eyebrow">Self Assessment countdown &middot; UK sole traders</p>
+<h1>{e(meta['title'])}</h1>
+<div class="card cd-box" id="cd" data-deadline="{deadline.isoformat()}T23:59:59Z"><p class="cd-left" id="cd-left">{line}</p><p class="cd-sub">until the online Self Assessment deadline: midnight, {pretty}. File your 2025 to 2026 return and pay what you owe by then (<a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener">GOV.UK</a>).</p></div>
+<script>(function(){{var b=document.getElementById("cd");var t=Date.parse(b.getAttribute("data-deadline"))-Date.now();var el=document.getElementById("cd-left");if(t<=0){{el.textContent="The deadline has passed";return;}}var d=Math.ceil(t/864e5),w=Math.floor(d/7),r=d%7;var s=(w?w+" week"+(w>1?"s":""):"")+(w&&r?" and ":"")+(r?r+" day"+(r>1?"s":""):"");el.textContent=s+" left";}})();</script>
+<p class="meta">Updated {e(meta.get('updated', TODAY))} &middot; facts checked on GOV.UK {e(meta.get('checked', ''))}</p>
+<p><em>We are not financial advisers. This page explains the UK rules and a plan; it is not tax advice. Check GOV.UK for your own situation.</em></p>
+<p><em>Disclosure: this page contains an affiliate link. If you sign up through it, we may earn a commission at no extra cost to you. See our <a href="/disclosure/">disclosure</a>.</em></p>
+{html_body}
+{signup_card()}
+<p class="small">How many hours does your admin take now? The free <a href="/tools/admin-time-calculator/">admin time calculator</a> shows it in two minutes.</p>
+</article>"""
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": meta["title"],
+            "description": meta.get("description", ""),
+            "datePublished": "2026-12-06",
+            "dateModified": meta.get("updated", TODAY),
+            "image": URL + "/og.png",
+            "mainEntityOfPage": URL + COUNTDOWN_PATH,
+            "publisher": {"@type": "Organization", "name": CFG["site_name"], "logo": {"@type": "ImageObject", "url": URL + "/apple-touch-icon.png"}},
+        },
+        crumbs(("Self Assessment countdown", COUNTDOWN_PATH)),
+    ]
+    return [page(COUNTDOWN_PATH, meta["title"] + " | UnderstandAIwithMe", meta.get("description", ""), body, schema, og_type="article")]
+
+
 def build_checklist():
     """Free AI visibility checklist (added 29 Nov 2026). Delivered by the Systeme.io opt-in's
     thank-you page, so it is noindex and left out of the sitemap. Print-friendly: one A4/Letter page.
@@ -649,7 +711,7 @@ def main():
         if f.is_file():
             shutil.copy(f, OUT / f.name)
     load_guides()
-    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal()
+    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown()
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
     page("/fix/build-ai-automation/error/", "Something went wrong | UnderstandAIwithMe", "The enquiry could not be sent.", '<section class="wrap narrow hero"><h1>Sorry, that did not go through</h1><p class="lead">Please go back and try again in a minute. If it keeps failing, <a href="'+CFG["email_signup_url"]+'">join the list</a> and reply to the first email with your task.</p></section>')
@@ -658,6 +720,7 @@ def main():
         f = OUT / extra.strip("/") / "index.html"
         f.write_text(f.read_text(encoding="utf-8").replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"', 1), encoding="utf-8")
     lastmod = {f"/guides/{s}/": m.get("updated", d) for d, s, m, _ in GUIDES}
+    lastmod[COUNTDOWN_PATH] = TODAY
     urls = "".join(f"<url><loc>{URL}{p}</loc><lastmod>{lastmod.get(p) or TODAY}</lastmod></url>" for p in paths)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>', encoding="utf-8")
     # Redirect table for the /go/<slug> click counter (functions/go/[offer].js imports it).

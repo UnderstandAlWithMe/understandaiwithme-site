@@ -224,3 +224,9 @@ footer .cols p a { display: inline; }
   .cl-foot { margin: 6px 0 0; }
   a { color: var(--ink); }
 }
+/* Self Assessment countdown (6 Dec 2026) */
+.cd-box { margin: 18px 0 14px; border: 0; background: linear-gradient(135deg, #0b1f3a, #1d3557); color: #fff; text-align: center; padding: 22px 20px; }
+.cd-left { font-size: clamp(28px, 5vw, 40px); font-weight: 800; margin: 0; color: #ffd400; line-height: 1.15; }
+.cd-sub { margin: 8px 0 0; color: rgba(255,255,255,.85); font-size: 15px; }
+.cd-sub a { color: #7dd3c8; }
+.cd-week { border-left: 5px solid #ffd400; }

@@ -22,6 +22,8 @@ The details for each country are below.
 
 GOV.UK says self-employed people must keep records "for at least 5 years after the 31 January submission deadline of the relevant tax year". So for the 2025 to 2026 tax year, the return is due by 31 January 2027, and you keep the records until at least the end of January 2032. In practice that means each receipt stays for nearly seven years from the day you bought something.
 
+Filing your first return this winter? The [31 January countdown](/self-assessment-countdown/) gives you one small job a week until the deadline.
+
 If you send a return more than 4 years after the deadline, GOV.UK says to keep the records for 15 months after you send it.
 
 What counts as a record? GOV.UK lists all sales and income, all business expenses, and proof such as receipts for goods and stock, bank statements, and sales invoices. If you are not sure which costs are business expenses in the first place, our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) explains HMRC's categories. And if you have only just started earning, check [whether you need to register as self-employed](/guides/do-i-need-to-register-as-self-employed/) first.
