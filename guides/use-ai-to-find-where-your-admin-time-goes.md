@@ -21,7 +21,7 @@ Keep it rough. You are looking for patterns, not timesheet precision.
 3. Round to the nearest 5 minutes. "Chased 2 invoices, 15 min, Friday habit" is perfect.
 4. If you forget during the day, spend two minutes at the end of the day writing down what you remember.
 
-If typing is a chore, record a short voice note each evening instead and turn it into text with a transcription tool. A tool like HappyScribe on our [recommended tools](https://understandaiwithme.com/recommended-tools/) page can do this, as can the voice input in most AI apps.
+If typing is a chore, record a short voice note each evening instead and turn it into text with a transcription tool. The voice input in most AI apps can do this for free. If you'd rather have a dedicated transcription tool, [HappyScribe](/go/happyscribe) is the one we recommend (affiliate link: we may earn a commission at no extra cost to you).
 
 ## Step 2: Remove anything sensitive before you paste it
 

@@ -74,7 +74,7 @@ GOV.UK says you may get a penalty if you register late or don't register when yo
 
 A small side business doesn't need software: a spreadsheet with date, customer or supplier, amount, description and category does it. AI sets it up in a minute. Paste this into ChatGPT, Claude or Gemini:
 
-> I've just registered as a sole trader in the UK. I [describe what you do in one line]. Create a simple income and expenses spreadsheet layout with columns for date, customer or supplier, amount, description and category. Suggest the expense categories I'm most likely to need, using HMRC's allowable expense groups, and keep it to one sheet.
+**Prompt:** *I've just registered as a sole trader in the UK. I [describe what you do in one line]. Create a simple income and expenses spreadsheet layout with columns for date, customer or supplier, amount, description and category. Suggest the expense categories I'm most likely to need, using HMRC's allowable expense groups, and keep it to one sheet.*
 
 AI can be confidently wrong about tax, so use it to build the sheet, not to decide what you can claim. Our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) explains the real HMRC categories and how to sort a year of bank lines in an afternoon.
 
@@ -84,7 +84,7 @@ Keeping business money in one account isn't required for sole traders, but it ma
 
 ### If you'd rather hand it over
 
-DIY is fine for a simple side business. If you're in CIS, VAT registered, behind on records, or would rather someone else files for you, an online accountant can take it on. In the UK, [Caroola Accountancy](/go/caroola) is the one we recommend for sole traders (affiliate link: we may earn a commission at no extra cost to you). Its sole trader plan includes Self Assessment filing; check the current price and terms on its site before you sign up. Our [I need an accountant](/fix/need-an-accountant/) page has the full picture.
+DIY is fine for a simple side business. If you're in CIS, VAT registered, behind on records, or would rather someone else files for you, an online accountant can take it on. In the UK, [Caroola Accountancy](/go/caroola) is the one we recommend for sole traders (affiliate link: we may earn a commission at no extra cost to you). Its sole trader plan includes Self Assessment filing; check the current price and terms on its site before you sign up. Before you pick one, see [how to choose an accountant for a small business](/guides/how-to-choose-an-accountant-for-a-small-business/) for the seven questions to ask. Our [I need an accountant](/fix/need-an-accountant/) page has the full picture.
 
 ## Outside the UK
 
