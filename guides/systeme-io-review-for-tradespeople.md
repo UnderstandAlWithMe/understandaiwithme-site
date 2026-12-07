@@ -46,6 +46,8 @@ The booking calendar lets clients pick a service and time, sends a confirmation 
 
 Import the people who have already used you, tag them, and send one short newsletter before your busy season. Our guide on how to [email past customers for repeat work](/guides/email-past-customers-for-repeat-work/) covers the prompt, the test and the UK, US and Australian rules.
 
+The same free plan can also host one simple page that says what you do, where and how to reach you. Our guide on [how to get your business recommended by ChatGPT](/guides/does-chatgpt-recommend-your-business/) shows why that page matters for AI search, with a free two-minute test.
+
 ## What the free plan can't do
 
 This is where an honest review matters.
