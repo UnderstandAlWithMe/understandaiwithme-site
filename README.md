@@ -27,10 +27,12 @@ Every partner link on the site points to `/go/<slug>` instead of the raw affilia
 
 - To add an offer: add `"slug": "https://the-tracking-link"` to `go_links`, then give the tile or recommended item `"go": "slug"`. Run `python3 build.py` and push.
 - Counting needs a KV namespace bound to the Pages project as `CLICKS` (one-time setup in Cloudflare). Without it, links still redirect but aren't counted.
-- Counts are stored as `date|slug|page` → number. No IP addresses or personal data.
-- impact.com links (`*.sjv.io`) also get `subId1=<source page tag>`, so impact.com commission reports show which page earned.
+- **Channel tags (7 Dec 2026):** every /go/ link carries `?src=<channel>` so the count shows where the click came from. `build.py` adds `src=guide` (guides, money pages, countdown), `src=site` (tiles, recommended tools, build page) and `src=checklist` automatically, so in markdown keep writing plain `[text](/go/slug)`. Links we post elsewhere are tagged by hand: `youtube` (long-video description or pinned comment), `short` (YouTube Shorts description), `facebook`, `linkedin`, `email` (Admin Fix emails, newsletters), `outreach` (guest posts, partner emails). TikTok captions carry no URLs. Untagged clicks are classified from the Referer (youtube.com, facebook.com, linkedin.com, tiktok.com, webmail, else `external`; none = `untagged`).
+- **Test clicks:** `?src=test`, any browser marked once by opening `/go/_test-on` (cookie on /go/ only; `/go/_test-off` removes it), and scripted clients or link checkers (curl, python, node, headless browsers, link checkers) are stored with channel `test`. Reports leave them out. Crawlers and preview bots are not counted at all.
+- Counts are stored as `date|slug|channel|page` → number (page = our page path, the referring host, or `-`). Keys from before 7 Dec 2026 have three parts (`date|slug|page`) and count as `untagged`. No IP addresses or personal data.
+- impact.com links (`*.sjv.io`) also get `subId1=<channel>` (on our own pages `<channel>-<page>`), so impact.com commission reports show where it earned.
 - `/go/` is blocked in robots.txt and the links carry `rel="sponsored nofollow"`.
-- In a guide or money page, write partner links as `[text](/go/slug)`. `build.py` adds `rel="sponsored nofollow noopener"` and stops with an error if the slug isn't in `go_links`. `/go/` links are redirects, not built pages, so a link check should treat any slug listed in `go_links` as valid.
+- In a guide or money page, write partner links as `[text](/go/slug)`. `build.py` adds `?src=guide` and `rel="sponsored nofollow noopener"` and stops with an error if the slug isn't in `go_links`. `/go/` links are redirects, not built pages, so a link check should treat any slug listed in `go_links` as valid.
 
 ## Rules for content
 

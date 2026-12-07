@@ -16,12 +16,18 @@ CFG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 URL = CFG["site_url"].rstrip("/")
 
 
+def go_path(slug, src):
+    """Tracked partner link /go/<slug>?src=<channel>. The channel tag tells the click counter
+    (functions/go/[offer].js) where the click came from: guide, site or checklist on this site."""
+    assert slug in CFG.get("go_links", {}), f"unknown go slug {slug}"
+    return f"/go/{slug}?src={src}"
+
+
 def out_link(item, key="url"):
     """Outbound offer link: the tracked /go/<slug> path when the item has one, else its raw URL."""
     slug = item.get("go")
     if slug:
-        assert slug in CFG.get("go_links", {}), f"unknown go slug {slug}"
-        return f"/go/{slug}"
+        return go_path(slug, "site")
     return item.get(key, "")
 TODAY = date.today().isoformat()
 VERSION = TODAY.replace("-", "")
@@ -195,7 +201,7 @@ def enquiry_form():
 <p class="small">We only use your details to respond to this enquiry. We may earn a referral fee from the partner. See <a href="/privacy/">Privacy</a>.</p>
 {note}
 </form>
-<div class="offer" style="border-top-color:var(--teal)"><p><b>Prefer to talk to the build team directly?</b> Digital One Agency builds custom AI automations, apps and websites for businesses worldwide.</p><a class="btn ghost" href="/go/digital-one" rel="sponsored nofollow noopener">Contact Digital One</a><p class="small">Referral link: we may earn a fee if you become a client, at no cost to you.</p></div>"""
+<div class="offer" style="border-top-color:var(--teal)"><p><b>Prefer to talk to the build team directly?</b> Digital One Agency builds custom AI automations, apps and websites for businesses worldwide.</p><a class="btn ghost" href="{go_path("digital-one", "site")}" rel="sponsored nofollow noopener">Contact Digital One</a><p class="small">Referral link: we may earn a fee if you become a client, at no cost to you.</p></div>"""
 
 
 def build_tile_pages():
@@ -319,9 +325,9 @@ def md_link(m):
     """Markdown link. /go/<slug> partner links must exist in go_links and carry rel="sponsored"."""
     text, href = m.group(1), m.group(2)
     if href.startswith("/go/"):
-        slug = href[4:].strip("/")
+        slug = href[4:].split("?")[0].strip("/")
         assert slug in CFG.get("go_links", {}), f"guide links to unknown /go/ slug: {href}"
-        return f'<a href="/go/{slug}" rel="sponsored nofollow noopener">{text}</a>'
+        return f'<a href="{go_path(slug, "guide")}" rel="sponsored nofollow noopener">{text}</a>'
     if href.startswith(("http://", "https://")) and not href.startswith(URL):
         return f'<a href="{href}" rel="noopener">{text}</a>'
     return f'<a href="{href}">{text}</a>'
@@ -678,7 +684,7 @@ def build_checklist():
 <p>Your website&rsquo;s home page should say, in plain words near the top:</p>
 {boxes(["Your trade (&ldquo;Plumber and heating engineer&rdquo;, not just a logo)", "The towns and areas you cover, by name", "Your main services, as a short list", "Your phone number written as text, not only inside an image", "Your opening hours, and emergency hours if you offer them", "Your business name, spelled exactly as on your listings"])}
 <p class="cl-tip"><b>Copy-paste prompt:</b> &ldquo;Rewrite this text for my website&rsquo;s home page so a stranger knows in 10 seconds what I do, which towns I cover, my main services, my phone number and my hours. Plain English, under 120 words. Here is my current text: [paste it]&rdquo;</p>
-<p class="cl-tip"><b>No website?</b> One simple page is enough. Systeme.io&rsquo;s free plan includes pages and one custom domain (checked 25 Nov 2026): <a href="{URL}/go/systeme" rel="sponsored nofollow noopener">try Systeme.io free</a> <span class="cl-disc">(affiliate link: we may earn a commission at no extra cost to you)</span>.</p>
+<p class="cl-tip"><b>No website?</b> One simple page is enough. Systeme.io&rsquo;s free plan includes pages and one custom domain (checked 25 Nov 2026): <a href="{URL}{go_path("systeme", "checklist")}" rel="sponsored nofollow noopener">try Systeme.io free</a> <span class="cl-disc">(affiliate link: we may earn a commission at no extra cost to you)</span>.</p>
 </div>
 
 <div class="cl-step"><h2><span>3</span> The same details everywhere <small>5 min</small></h2>
