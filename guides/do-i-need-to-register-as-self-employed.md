@@ -66,6 +66,8 @@ Answer yes or no for the current tax year (6 April to 5 April):
 
 Tell HMRC by 5 October after the end of the tax year in which you first needed to register. For example, if you started trading in the 2025 to 2026 tax year, HMRC's deadline was 5 October 2026, and the return and any tax are due by 31 January 2027.
 
+Registered late, or not yet? The [31 January countdown](/self-assessment-countdown/) shows what to do this week, including what GOV.UK says happens when you register after 5 October.
+
 ### What if I'm late?
 
 GOV.UK says you may get a penalty if you register late or don't register when you need to, and HMRC charges interest on tax paid late. The page doesn't give a fixed amount, so the honest advice is simple: register as soon as you realise, and don't wait for the January rush. Missing the filing deadline itself starts at a £100 penalty (see our guide on [whether you need an accountant as a sole trader](/guides/do-i-need-an-accountant-as-a-sole-trader/) for the full list).
