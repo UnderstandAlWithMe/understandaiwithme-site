@@ -97,6 +97,8 @@ A categorised bank list does not replace receipts and invoices. Our guide to [en
 
 Elsewhere, check your local tax authority.
 
+Once your totals are ready, [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) shows which boxes they go in and gives a free AI check to run before you submit.
+
 ## When to hand it to an accountant
 
 If your list has lots of "Personal or unclear" lines, you bought equipment, or you are unsure about mixed use, a second pair of eyes is worth it before 31 January. Our [5-minute check: do I need an accountant as a sole trader?](/guides/do-i-need-an-accountant-as-a-sole-trader/) helps you decide, and [how to choose an accountant for a small business](/guides/how-to-choose-an-accountant-for-a-small-business/) lists the questions to ask before you sign. If you want a fixed monthly fee, [Caroola Accountancy](/go/caroola) is the UK online accountant we recommend for sole traders (affiliate link: we may earn a commission at no extra cost to you). More options are on our [receipts and expenses](/fix/receipts-and-expenses/) page.

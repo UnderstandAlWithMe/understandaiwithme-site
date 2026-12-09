@@ -62,6 +62,8 @@ Answer yes or no for the current tax year (6 April to 5 April):
 4. **Start a simple record of money in and out** (see the next section).
 5. **File online and pay by 31 January** after the tax year ends.
 
+Filing for the first time this winter? [Your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) walks through the eight steps, the boxes that matter and what a first bill can look like.
+
 ### The deadline: 5 October
 
 Tell HMRC by 5 October after the end of the tax year in which you first needed to register. For example, if you started trading in the 2025 to 2026 tax year, HMRC's deadline was 5 October 2026, and the return and any tax are due by 31 January 2027.
