@@ -3,6 +3,8 @@ title: How to Get Your Business Recommended by ChatGPT: A Free 2-Minute Test and
 description: How to get your business recommended by ChatGPT: a free 2-minute test in three AI tools, then three fixes you control. No paid tools, no promises.
 date: 2026-12-07
 tile: build-ai-automation
+video: 9JNWZEt-NtM
+video_live: 2026-12-10T19:00:00Z
 ---
 Picture a plumber whose neighbour says, "I asked ChatGPT for a plumber and it gave me three names." None of them were hers. This guide shows **how to get your business recommended by ChatGPT** and other AI tools, honestly: a free two-minute test to see what ChatGPT, Gemini and Google's AI Mode say about you today, then three fixes you control, using free tools. The test needs only your phone, and the first fix can be done tonight.
 
