@@ -10,6 +10,8 @@ You are up a ladder or under a floor when a new customer tries to reach you. You
 
 It works in any country and for any trade. (In the US you may call it a job inquiry form.)
 
+Worried AI will take your trade? Our honest look at [whether AI will replace tradespeople](/guides/will-ai-replace-tradespeople/) says it won't take the van, but it will take the office side, and a form like this is one of the first office jobs worth handing over.
+
 ## What you will build
 
 - A **form** with five questions plus an optional photo, so you can price most small jobs without a call.

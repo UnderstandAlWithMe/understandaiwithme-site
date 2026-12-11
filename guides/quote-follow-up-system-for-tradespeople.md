@@ -10,6 +10,8 @@ You send a quote, the customer sounds keen, and then nothing. You mean to chase 
 
 A quote that goes quiet is often not a no. It is a busy customer who needed one friendly nudge. This guide shows plumbers, electricians, cleaners, decorators and any other trade how to set the nudges up once, for free, without coding.
 
+Quotes and follow-ups are exactly the part of a trade business AI is getting good at. Our guide to [whether AI will replace tradespeople](/guides/will-ai-replace-tradespeople/) weighs both sides and has a free 10-minute test that turns your job notes into a quote.
+
 ## What you will build
 
 - A short **quote request page** where customers leave their name, email and what they need doing.
