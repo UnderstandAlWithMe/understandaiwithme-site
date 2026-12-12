@@ -77,7 +77,7 @@ A bank statement shows that you paid, but not always what you bought. GOV.UK lis
 
 ### What happens if I lose a receipt?
 
-GOV.UK says to get copies where you can, such as duplicate invoices from suppliers or copies of statements from your bank. If you cannot recreate a record, you can use estimated or provisional figures and say so in the "Any other information" box on your return, but you may pay interest and penalties if the figures turn out to be wrong.
+GOV.UK says to get copies where you can, such as duplicate invoices from suppliers or copies of statements from your bank. If you cannot recreate a record, you can use estimated or provisional figures and say so in the "Any other information" box on your return, but you may pay interest and penalties if the figures turn out to be wrong. Missing a whole year? [No receipts for your Self Assessment?](/guides/no-receipts-self-assessment/) shows how to rebuild it from bank statements in one evening.
 
 ### Do I need to keep receipts if I use the £1,000 trading allowance?
 

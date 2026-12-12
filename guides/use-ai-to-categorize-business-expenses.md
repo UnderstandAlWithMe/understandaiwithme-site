@@ -89,7 +89,7 @@ Keep the prompt, list and rules in a document, a Claude Project or a custom GPT.
 
 ## Keep the receipts as well
 
-A categorised bank list does not replace receipts and invoices. Our guide to [ending the month-end receipt hunt](/guides/end-the-month-end-receipt-hunt/) sets up a simple capture habit. Record-keeping rules:
+A categorised bank list does not replace receipts and invoices. If you never kept them, [no receipts for your Self Assessment?](/guides/no-receipts-self-assessment/) explains what GOV.UK allows and how to label estimated figures. Our guide to [ending the month-end receipt hunt](/guides/end-the-month-end-receipt-hunt/) sets up a simple capture habit. Record-keeping rules:
 
 - **UK:** keep records for at least 5 years after the 31 January submission deadline of the relevant tax year. See [GOV.UK: how long to keep your records](https://www.gov.uk/self-employed-records/how-long-to-keep-your-records).
 - **Australia:** the ATO says to keep most business records for 5 years. See the [ATO record-keeping overview](https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business/overview-of-record-keeping-rules-for-business).
