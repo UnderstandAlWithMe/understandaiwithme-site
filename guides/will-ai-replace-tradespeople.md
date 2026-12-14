@@ -63,6 +63,7 @@ If the test saved you time, the same thinking works across the rest of the offic
 - **Missed calls while you're on a job:** a [free job enquiry form](/guides/job-enquiry-form-for-electricians/) with an instant alert to your phone (built for an electrician, works for any trade).
 - **Customer calls you half-remember:** [turn customer calls into notes and a follow-up email](/guides/turn-customer-calls-into-notes-and-follow-up-emails/).
 - **Late payers:** [automatic invoice reminders](/guides/automate-invoice-reminders/).
+- **Write-ups after every job:** [cut paperwork for tradespeople](/guides/paperwork-for-tradespeople/) with one voice note that becomes a job log line, invoice lines and a customer message.
 
 Not sure which job costs you most? Put rough numbers into the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/). It turns hours a week into hours and money a year. If the answer is big and you'd rather not set it up yourself, our guide to [whether to hire someone to automate admin](/guides/hire-someone-to-automate-admin/) helps you decide, and you can describe the job on our [get an AI automation built](/fix/build-ai-automation/) page.
 

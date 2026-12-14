@@ -2,28 +2,28 @@
 title: Your First Tax Return by 31 January: What to Do This Week (UK)
 description: A week-by-week countdown to the 31 January 2027 Self Assessment deadline for UK sole traders and tradespeople: this week's checklist, the full plan and the free tools.
 deadline: 2027-01-31
-week_of: 2026-12-07
-updated: 2026-12-06
+week_of: 2026-12-14
+updated: 2026-12-14
 checked: 6 December 2026
 ---
-## This week: find out where you stand
+## This week: add up the money that came in
 
-Week of 7 December 2026. Three jobs, about 30 minutes in total.
+Week of 14 December 2026. Three jobs, about 30 minutes in total.
 
-- [ ] **Check you need to file.** If your trade earned more than £1,000 before expenses between 6 April 2025 and 5 April 2026, GOV.UK says you need to register and send a return. Our [5-minute check: do I need to register as self-employed?](/guides/do-i-need-to-register-as-self-employed/) walks you through it.
-- [ ] **Find your UTR.** It's the 10-digit Unique Taxpayer Reference on letters from HMRC. No UTR yet? You haven't registered: do that today (see "Not registered yet?" below).
-- [ ] **Sign in to your HMRC online account once.** Do it now, not on 30 January: if you're locked out or need a new sign-in, you want weeks to sort it, not hours.
+- [ ] **Download your bank statements for 6 April 2025 to 5 April 2026.** That's the 2025 to 2026 tax year your return covers. Get them for every account a customer ever paid into, including a personal one, as PDF or spreadsheet files from your banking app.
+- [ ] **List every payment from a customer.** Bank transfers, card-reader payouts and any cash you paid in. Leave out money that isn't trade income, like transfers between your own accounts, refunds or loans. Business and personal mixed in one account? Our guide [do I need a business bank account?](/guides/do-sole-traders-need-a-business-bank-account/) shows how to tag them.
+- [ ] **Write down one total: your turnover.** That's the money in before any costs. It goes on your return, and it tells you if the £1,000 trading allowance could matter for a small side income: see our [5-minute check: do I need to register as self-employed?](/guides/do-i-need-to-register-as-self-employed/)
 
-**AI tip for this week:** paste this into ChatGPT or Claude: *"I'm a UK sole trader [your trade]. List every document I'll need to fill in my first Self Assessment return for the 2025 to 2026 tax year, as a checklist. Don't give tax advice, just the paperwork."* Then tick off what you already have. AI can sort and explain; it doesn't file, and you sign the return, so check every rule on GOV.UK.
+**AI tip for this week:** copy the payments-in column from your statement (no names, account numbers or addresses) into ChatGPT or Claude with this: *"These are money-in lines from my bank statement for a UK sole trader [your trade], 6 April 2025 to 5 April 2026. Group them by month, total each month and the year, and list separately any line that looks like a transfer between my own accounts, a refund or a loan, so I can check it. Don't give tax advice."* Then check the totals against your statements yourself: AI can add up wrongly, and you sign the return.
 
 ## The whole plan, week by week
 
-- **7 December: where you stand.** Need to file? UTR? Signed in to HMRC? (This week's list above.)
-- **14 December: money in.** Download bank statements for 6 April 2025 to 5 April 2026 and list every payment from customers. Business and personal mixed in one account? See [do sole traders need a business bank account?](/guides/do-sole-traders-need-a-business-bank-account/)
-- **21 December: money out.** Gather receipts and costs: van, fuel, tools, materials, phone. Lost some? [End the receipt hunt](/guides/end-the-month-end-receipt-hunt/) shows how to rebuild a year from your bank statements.
+- **7 December: where you stand.** Need to file? Find your UTR (the 10-digit number on HMRC letters) and sign in to your HMRC online account once.
+- **14 December: money in.** Bank statements, every customer payment, one turnover total. (This week's list above.)
+- **21 December: money out.** Gather receipts and costs: van, fuel, tools, materials, phone. Lost some or never kept them? [No receipts for your Self Assessment?](/guides/no-receipts-self-assessment/) shows how to rebuild the year from your bank statements.
 - **28 December: sort it with AI.** Put every cost into HMRC's categories with one prompt: [use AI to categorise business expenses](/guides/use-ai-to-categorize-business-expenses/).
 - **4 January: DIY or get help?** Decide this week, while accountants still have room. Take our [5-minute check: do I need an accountant as a sole trader?](/guides/do-i-need-an-accountant-as-a-sole-trader/) and see [how to choose an accountant](/guides/how-to-choose-an-accountant-for-a-small-business/).
-- **11 January: fill in the return.** Online, section by section. You can save and come back.
+- **11 January: fill in the return.** Online, section by section. You can save and come back. Our step-by-step: [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/).
 - **18 January: submit it.** Read the calculation HMRC shows you, including any payments on account (see below), then press submit and keep the confirmation.
 - **25 January: pay.** Pay what you owe by 31 January 2027. Can't pay it all? Contact HMRC before the deadline (see below).
 
