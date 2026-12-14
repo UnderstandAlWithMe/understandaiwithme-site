@@ -17,19 +17,33 @@
 //
 // TEST CLICKS are stored under channel "test" so the Monday check can drop them:
 //   - ?src=test on the link, or
-//   - a browser marked once with /go/_test-on (sets a cookie on /go/ only; /go/_test-off removes it), or
-//   - a scripted client or link checker (curl, wget, python, node, Go, headless browsers, link checkers).
-// Known crawlers and preview bots are still not counted at all.
+//   - a browser marked once with /go/_test-on (sets a cookie on /go/ only; /go/_test-off removes it).
+//
+// BOT CLICKS (14 Dec 2026) are stored under channel "bot", with the reason in the page slot, so the
+// Monday check can drop them and report them on their own line. The redirect still works for them.
+//   bot|ua          user agent of a crawler, preview bot or monitor (Googlebot, bingbot,
+//                   facebookexternalhit, Twitterbot, LinkedInBot, Slackbot, WhatsApp, ...)
+//   bot|script      scripted client, headless browser or link checker (curl, wget, python, node,
+//                   Go, HeadlessChrome, Playwright, link checkers, SEO tools), or no user agent
+//   bot|no-lang     no Accept-Language header (every real browser sends one)
+//   bot|no-referer  no Referer AND no ?src= tag
+//   bot|own-no-ref  tagged src=guide or src=site (only our own pages carry these) but no Referer
+//                   from our site: a real click on our page always sends one, so this is a crawler
+//                   walking our links (the one-click-per-offer pattern seen on 7, 8 and 12 Dec 2026)
+// Our own checks run with ?src=test or a marked browser, so they stay "test", not "bot".
 //
 // Keys look like: 2026-12-07|caroola|youtube|-   or   2026-12-07|systeme|guide|/guides/salon-booking-system/
-//   date | offer | channel | page on our site, or referring host, or "-"
+//   date | offer | channel | page on our site, or referring host, or "-" (or the bot reason)
+// Keys written before 14 Dec 2026 have no "bot" channel: their bots sit mostly in guide/site with
+// page "-" and in "untagged".
 // Keys written before 7 Dec 2026 have three parts (date|offer|page): treat their channel as "untagged".
 // impact.com (sjv.io) links also get subId1=<channel or page tag> so commission reports show it.
 
 import LINKS from "../../lib/go-links.js";
 
-const BOTS = /bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse|pingdom|uptime/i;
-const SCRIPTED = /curl|wget|python|aiohttp|httpx|node-fetch|undici|axios|go-http-client|okhttp|java\/|libwww|httpie|postman|insomnia|headless|playwright|puppeteer|phantomjs|selenium|link-?check|lychee|w3c_validator|validator\.nu|screaming frog|ahrefs|semrush/i;
+const BOTS = /bot\b|bot\/|crawl|spider|slurp|preview|facebookexternalhit|facebookcatalog|meta-externalagent|embedly|lighthouse|pingdom|uptime|monitor|whatsapp\/|skypeuripreview|slack-imgproxy|vkshare|outbrain|quora link|gptbot|chatgpt-user|claude-|anthropic|perplexity|ccbot|ia_archiver|archive\.org|feedfetcher|google-inspectiontool|googleother|apis-google|mediapartners|adsbot|proofpoint|mimecast|barracuda|safelinks|urldefense|scanner|virustotal|netcraft|zgrab|masscan|nmap/i;
+const SCRIPTED = /curl|wget|python|aiohttp|httpx|node-fetch|undici|axios|go-http-client|okhttp|java\/|libwww|httpie|postman|insomnia|headless|playwright|puppeteer|phantomjs|selenium|link-?check|lychee|w3c_validator|validator\.nu|screaming frog|ahrefs|semrush|mj12|dotbot|rogerbot|serpstat|dataforseo/i;
+const OWN_TAGS = new Set(["guide", "site"]);
 const TAG = /^[a-z0-9][a-z0-9-]{0,23}$/;
 const TEST_COOKIE = "uaiwm_test";
 
@@ -56,7 +70,7 @@ export async function onRequest({ params, request, env, waitUntil }) {
 
   const ua = request.headers.get("User-Agent") || "";
   const click = classify(request, ua);
-  if (env.CLICKS && request.method === "GET" && !BOTS.test(ua)) {
+  if (env.CLICKS && request.method === "GET") {
     waitUntil(count(env.CLICKS, slug, click).catch(() => {}));
   }
 
@@ -72,9 +86,21 @@ function classify(request, ua) {
   const tag = (url.searchParams.get("src") || url.searchParams.get("from") || "").trim().toLowerCase();
   const ref = referer(request);
 
-  if (tag === "test" || isTestBrowser(request) || SCRIPTED.test(ua) || !ua) return { channel: "test", page: ref.page };
+  if (tag === "test" || isTestBrowser(request)) return { channel: "test", page: ref.page };
+  const why = botReason(request, ua, tag, ref);
+  if (why) return { channel: "bot", page: why };
   if (TAG.test(tag)) return { channel: tag, page: ref.page };
   return ref;
+}
+
+// Why this click looks automated, or "" for a click that looks like a person.
+function botReason(request, ua, tag, ref) {
+  if (!ua || SCRIPTED.test(ua)) return "script";
+  if (BOTS.test(ua)) return "ua";
+  if (!request.headers.get("Accept-Language")) return "no-lang";
+  if (!tag && ref.page === "-") return "no-referer";
+  if (OWN_TAGS.has(tag) && ref.channel !== "guide" && ref.channel !== "site") return "own-no-ref";
+  return "";
 }
 
 // Channel and page worked out from the Referer header alone.
