@@ -268,5 +268,20 @@
     "fliki": "https://fliki.ai/?via=constantin-obreja",
     "fillout": "https://try.fillout.com/understandaiwithme"
   },
-  "go_note": "Every outbound offer link goes through /go/<slug> (functions/go/[offer].js counts the click, then redirects). Add new offers here and point tiles/recommended items at them with \"go\"."
+  "go_note": "Every outbound offer link goes through /go/<slug> (functions/go/[offer].js counts the click, then redirects). Add new offers here and point tiles/recommended items at them with \"go\".",
+  "kit": {
+    "_note": "Own product (14 Dec 2026). The /kit/self-assessment/ page and the guide cards are only built once checkout_url is set (the Systeme.io order form URL). Empty = nothing shows anywhere.",
+    "checkout_url": "",
+    "price": "£7",
+    "guides": [
+      "first-self-assessment-as-a-sole-trader",
+      "no-receipts-self-assessment",
+      "payments-on-account-first-tax-bill",
+      "how-much-to-put-aside-for-tax-self-employed",
+      "what-can-a-self-employed-tradesperson-claim",
+      "use-ai-to-categorize-business-expenses",
+      "do-i-need-an-accountant-as-a-sole-trader",
+      "do-i-need-to-register-as-self-employed"
+    ]
+  }
 }
