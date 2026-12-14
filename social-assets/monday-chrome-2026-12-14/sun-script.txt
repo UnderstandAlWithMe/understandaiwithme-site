@@ -1,0 +1,61 @@
+You can't answer the phone from under a boiler. So should a robot answer it for you?
+
+That's the free fix we land on, and you'll have it by the end. Honest line: we're not selling an AI receptionist, and we haven't tested every one. This is the argument, both sides, with the facts we could check.
+
+Four parts: the case for AI, the case for a human, the free fix, and the step most people miss.
+
+Guess now: AI or human? The verdict's at the end.
+
+Step one. The case for letting AI answer.
+
+Picture a heating engineer, working on her own, the week before Christmas. Every boiler in town seems to break at once. She's on her back under one when the phone rings. Then again. By the time she's washed her hands, there are three missed calls, and one of them has no heating at all.
+
+That's the feeling: knowing work is ringing and you can't pick it up.
+
+This is what an AI receptionist promises. It answers every call, day or night, asks for the caller's name, postcode and problem, and texts her a summary. Search interest in AI receptionists is growing, according to vidIQ's keyword data. For a one-person business, that's the pitch: you never miss a call again.
+
+And it's not a silly pitch. A customer with no heat in December may well ring the next name on the list.
+
+Step two. The case for a human.
+
+That's the strongest case for AI. Now the strongest case against. First, what callers want. In a YouGov piece from April 2025, only one percent of Britons said chatbots were their preferred way to contact customer service. Phone was preferred by thirty-one percent. People ring a heating engineer because they want a person.
+
+Second, emergencies. If a caller smells gas, they shouldn't be waiting for anyone, human or robot, to call back. They should ring the National Gas Emergency Service on 0800 111 999. It's free and open twenty-four hours.
+
+Third, privacy. If a system records or writes down calls, UK data protection law says callers have to be told when their details are collected. And it's a monthly bill, for a business of one.
+
+Comment AI or HUMAN: when you ring a tradesperson, would you rather get a robot or a voicemail?
+
+Step three. The free fix.
+
+So here's what she does instead, tonight, for nothing. She asks ChatGPT: "Write a 20-second voicemail greeting for a sole-trader heating engineer in the UK. Ask the caller to leave their name, postcode and what's wrong, and to text a photo of the boiler if they can. Tell them that if they smell gas, they must call 0800 111 999 now. Say I'll call back the same day."
+
+You don't need to write that down: the exact prompt and greeting are in the free guide, link below.
+
+And here's what the AI missed.
+
+The greeting never says who they've called. A caller with no heating may have rung four numbers in a row. If your greeting doesn't say your name, they're not sure they've got the right person. So she tells it: "Start with my business name." Now it opens with the name, then the details, then the gas number.
+
+By the way, the free step-by-step version, with the greeting and a missed-call text you can copy, is linked below. If it's useful, go and grab it. Back to the boiler.
+
+If you're finding this useful, give it a like. It helps other trades find it.
+
+Step four. The step most people miss: the call back.
+
+The greeting's done. But a greeting only buys you time. The thing that wins the job is calling back. So she blocks two short slots in her day, one at lunch and one at the end, just for missed calls and messages. And when she can't talk yet, she sends one text: "Sorry I missed you, I'm on a job. I'll ring you this afternoon. If you smell gas, call 0800 111 999."
+
+That's the free fix from the start, closed: a greeting that gets the details, and a call back that wins the job.
+
+Some owners say a robot is fine because customers only want a quick answer. Fair, for booking a service months ahead. For a broken boiler in December, they want to hear a person.
+
+Verdict: human wins. For a business of one, the human should answer and call back, with a good greeting covering the gap. An AI receptionist only makes sense once you know missed calls are costing more than its monthly fee, and our free admin time calculator helps you find out. Did you call it? Comment AI or HUMAN.
+
+That's AI one, human two, both three so far.
+
+Quick recap. AI answers every call, but people prefer people. Emergencies need the gas number, not a robot. Set a free greeting, send a missed-call text, and call back fast. The free guide is at understandaiwithme.com, link below.
+
+Tonight, take ten minutes: rewrite your voicemail greeting with that prompt and record it.
+
+Watch our electrician missed enquiries video next, and Thursday's electrician paperwork video.
+
+Like, comment AI or HUMAN, share this with one tradesperson who never gets to the phone in time, and subscribe.

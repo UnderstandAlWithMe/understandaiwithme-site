@@ -1,0 +1,63 @@
+Your first tax return isn't the hard part. The bill that comes with it is.
+
+That's a plumber's whole first year on one page, sorted by ChatGPT. Honest line: the AI doesn't file anything, and it isn't an accountant. You still check it and press submit.
+
+Four parts: your login, the year's numbers, the boxes, and the step most first-timers miss.
+
+Guess now: AI or human? The verdict's at the end.
+
+Step one. Your login and your number.
+
+Picture a plumber who went self-employed in the summer of 2025. It's December, and she hasn't logged in to HMRC once. People on forums describe this exact feeling: full of worry that they'll do it wrong. It's common, and it's fixable.
+
+So this is the first thing she does, this week, not in January. She finds two things. Her UTR, the ten-digit number HMRC sends when you register. And her sign-in for the HMRC online account. Some of this comes by post, which is why it goes first.
+
+If you never registered at all, do it today on GOV.UK. HMRC then gives you three months from their letter to file, but the tax is still due on 31 January 2027.
+
+Step two. The year's numbers, sorted by AI.
+
+She can sign in. Now let's find out what her year actually looks like. The tax year runs from 6 April 2025 to 5 April 2026. She downloads her bank statements for those dates as a spreadsheet file. Before pasting anything into an AI, she deletes customer names and account numbers. The AI only needs dates, amounts and descriptions.
+
+Then she pastes this into ChatGPT: "Here is my bank export for the UK tax year 6 April 2025 to 5 April 2026. I'm a self-employed plumber. Sort every line into income from jobs, materials, van and fuel, tools, phone, insurance, and personal or unsure. Give a total for each, and list every line you're unsure about separately."
+
+You don't need to write that down: the exact prompt is in the free guide, link below.
+
+Now check the first answer, because here's where it needs her.
+
+Twelve payments of a thousand pounds to her own name. The AI couldn't tell what they were. Wages? A subcontractor? It flagged them as unsure, which is the right call. They're her own transfers. As a sole trader, what you pay yourself comes out of your profit; it's not an expense. So she tells it: "These are transfers to my own account. They're personal." Now the totals are right.
+
+Comment AI or HUMAN: would you trust AI to sort your bank statement?
+
+By the way, if you'd rather hand the whole thing over, the link in the description is Caroola, an online accountant for UK sole traders. The first month's free, and your Self Assessment is included. If that's useful, have a look. Back to the plumber.
+
+Step three. The boxes.
+
+The totals are ready. Now, where do they go? Most first-year sole traders with simple accounts and turnover under ninety thousand pounds use the short self-employment pages. Turnover is everything customers paid her. Expenses go in as totals. Profit is what's left.
+
+Two things to know. If your trade is a small side income, you can claim the trading allowance instead: the first thousand pounds is tax-free, but then you can't claim expenses as well. And if builders took twenty percent off under CIS, the total of those deductions goes in its own box, and it counts towards your bill.
+
+If you're finding this useful, give it a like. It helps other sole traders find it.
+
+Some people say just pay an accountant for year one. Fair, if you're under CIS, VAT registered or your records are a mess. For a simple first year, plenty of people do it themselves on GOV.UK.
+
+Step four. The step most first-timers miss: the bill.
+
+The boxes are filled. Now for the number that surprises people. This is a worked example with round numbers. Her profit is twenty thousand pounds. Using GOV.UK's rates for this tax year, outside Scotland, income tax and Class 4 National Insurance come to about one thousand nine hundred and thirty-two pounds.
+
+But in the first year, January usually brings that bill plus half of it again, paid in advance towards next year. That's called a payment on account.
+
+So about two thousand eight hundred and ninety-eight pounds in January, and about nine hundred and sixty-six in July. That's the promise from the start, closed: the bill is the surprise, not the form.
+
+You can ask HMRC to reduce the advance payment if you expect to earn less next year. Reduce it too far and you pay interest on the difference. So she does one simple thing today: a separate pot for tax, and some of every job goes into it.
+
+Verdict: AI plus human. AI sorted a year of bank lines, but it can't file, and it couldn't tell her own transfers from business costs until she told it. General information, not financial advice. Did you call it? Comment AI or HUMAN.
+
+That's AI nil, human one, both three so far.
+
+Quick recap. Find your login and UTR. Sort the year with AI and check it. Fill the short pages. Plan for the January bill. The free step-by-step guide is at understandaiwithme.com, link below, with the week-by-week countdown page. The accountant option is linked below too.
+
+Tonight, take ten minutes: log in to your HMRC account and find your UTR. If you can't, that's your first job this week.
+
+Watch last Tuesday's video next: can ChatGPT replace your accountant? And Thursday's, on the paperwork that eats an electrician's evenings.
+
+Like, comment AI or HUMAN, share this with one sole trader doing their first return, and subscribe.

@@ -1,0 +1,63 @@
+Running yourself into the ground with paperwork? Here's how electricians cut it, free.
+
+One voice note in, three pieces of paperwork out. Honest line: there's no coding, and you still check everything before it goes anywhere.
+
+Four parts: find your worst paperwork job, one voice note, one prompt, and the step most people miss.
+
+Guess now: AI or human? The verdict's at the end.
+
+Step one. Find your worst paperwork job.
+
+Picture a solo electrician. Days are fine. It's eight at night, kitchen table, three jobs to write up, two invoices to send, and a customer waiting to hear what she found. An electrician on a trade forum put it this way: "I'm running myself into the ground with paperwork." That's the feeling, and it's fixable.
+
+So she starts with our free admin time calculator. She types in how long each paperwork job takes her in a normal week. Not our numbers: hers.
+
+Whatever comes out biggest is where she starts. For a lot of electricians it's the write-up after each job: what was done, what was used, what to tell the customer. That's the one we'll fix.
+
+Step two. One voice note, in the van.
+
+She knows the job. Now let's catch it before she forgets it. Straight after the job, still in the van, she opens her phone's notes app and taps the microphone on the keyboard. Then she just talks for about forty seconds. What she did. Parts used. Time on site. The certificate number. Anything to quote for next time.
+
+One rule: no full names or addresses in the note. A job number and the town are enough. The customer's details stay in her invoicing app.
+
+Step three. One prompt, three pieces.
+
+The note's written. Now let's turn it into paperwork. She pastes it into ChatGPT with this: "I'm a self-employed electrician in the UK. From the job note below, write three things. One: a single line for my job log, with date, job number, town, work done, parts, hours and certificate number, separated by tabs. Two: invoice line items with prices I give you. Three: a short, friendly message to the customer saying what I did and any advice. Only use facts from my note."
+
+You don't need to write that down: the exact prompt is in the free guide, link below.
+
+Now look closely at the job log line, because here's where it went wrong.
+
+The date says fourteenth of December. No year. In a sheet, that's a problem: come January, she needs to know which tax year every job belongs to. So she adds one line to the prompt: "Always write the date as day, month, year." The second answer is right.
+
+Then she copies the job log line into a free Google Sheet. Because it's separated by tabs, it drops into the right columns on its own.
+
+That's the promise from the start: one voice note in, three pieces out, and a log she can search when a customer rings back in six months. And when your tax return's due on 31 January 2027, that sheet is a record of every job.
+
+Comment AI or HUMAN: would you let AI write your job sheets?
+
+By the way, if you'd rather this ran by itself, voice note in, invoice and log out with no copy and paste, the build form is in the description. It goes to the build team we work with, and we may earn a referral fee. Back to the van.
+
+Step four. The step most people miss: two taps, not a paragraph.
+
+The system works. Now let's make it something she'll still use in March. Nobody retypes a long prompt in a van. So she saves it as a keyboard shortcut.
+
+On an iPhone: Settings, General, Keyboard, Text Replacement. Paste the whole prompt as the phrase, and type a short code, like "jjob", as the shortcut. On Android with Gboard: Gboard settings, Dictionary, Personal dictionary, then add it the same way.
+
+Now she types "jjob", the whole prompt appears, and she pastes her note under it.
+
+If you're finding this useful, give it a like. It helps other electricians find it.
+
+Some electricians say setting up software is never as simple as the videos make it look. Fair. That's why this is one prompt and one sheet, not a new app. If it doesn't save time in a week, stop.
+
+Verdict: AI wins. Writing up a job is exactly what AI is good at, and her only job is to check it before it goes. Did you call it? Comment AI or HUMAN.
+
+That's AI one, human one, both three so far.
+
+Quick recap. Find your worst paperwork job. Talk it into a voice note. Run one prompt for three pieces. Save the prompt as a shortcut. The free guide and the admin time calculator are at understandaiwithme.com, link below. If you'd rather have it built, that form's below too.
+
+Tonight, take ten minutes: save the prompt as a text shortcut, so your first job tomorrow takes two taps.
+
+Watch our electrician missed enquiries video next, and Tuesday's first Self Assessment video, because this sheet makes that one easier.
+
+Like, comment AI or HUMAN, share this with one electrician who's buried in paperwork, and subscribe.
