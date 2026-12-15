@@ -389,7 +389,7 @@ def build_guides():
 <p class="meta">By <a href="/about/">Constantin</a> &middot; {e(d)} &middot; {mins} min read</p>
 {video_block(meta)}
 {md_to_html(md)}
-{signup_card()}
+{(kit_card() + chr(10)) if kit_live() and slug in CFG.get('kit', {}).get('guides', []) else ''}{signup_card()}
 {cta}
 <p class="small">Want numbers for your own business? Try the <a href="/tools/admin-time-calculator/">admin time calculator</a> or the <a href="/tools/ai-readiness-quiz/">AI readiness quiz</a>.</p>
 <h2>More guides</h2>
@@ -595,6 +595,70 @@ def build_about():
     return [page("/about/", "About UnderstandAIwithMe | Practical AI for small businesses", "Who is behind UnderstandAIwithMe, how the site works and how it makes money.", body, [person, crumbs(("About", "/about/"))])]
 
 
+KIT_PATH = "/kit/self-assessment/"
+
+
+def kit_live():
+    return bool(CFG.get("kit", {}).get("checkout_url"))
+
+
+def kit_card():
+    """Own-product card (14 Dec 2026): shown on the Self Assessment guides listed in
+    site.json kit.guides and on the countdown page, only once kit.checkout_url is set."""
+    if not kit_live():
+        return ""
+    price = e(CFG["kit"].get("price", ""))
+    return f'''<div class="card signup kit"><p class="eyebrow">Our own kit &middot; {price}</p><h3>Your box numbers, worked out for you</h3><p>The Tradesperson&rsquo;s Self Assessment Kit: one spreadsheet that turns your income and costs into the numbers for each box on the form, shows roughly what you&rsquo;ll pay on 31 January and 31 July (payments on account included), and comes with copy-paste AI prompts to sort a year of bank lines. Excel or Google Sheets.</p><a class="btn" href="{KIT_PATH}">See what&rsquo;s inside</a><p class="small">{price} one-off. 14-day money back. Not tax advice.</p></div>'''
+
+
+def build_kit():
+    """Sales page for our own product (14 Dec 2026, CEO replacement bet R1). Built only when
+    site.json kit.checkout_url is set, so merging this changes nothing until checkout works."""
+    if not kit_live():
+        return []
+    k = CFG["kit"]
+    price = e(k.get("price", ""))
+    buy = e(k["checkout_url"])
+    body = f"""<article class="wrap narrow guide" style="padding-top:44px">
+<p class="eyebrow">For UK sole-trader tradespeople &middot; 2025-26 return, due 31 January 2027</p>
+<h1>The Tradesperson&rsquo;s Self Assessment Kit</h1>
+<p class="lead">A shoebox of receipts, a bank app full of Screwfix lines, and a form full of box numbers. This kit turns that into the numbers you type in, and tells you roughly what leaves your account in January before HMRC does.</p>
+<p><a class="btn" href="{buy}" rel="nofollow">Get the kit for {price}</a></p>
+<p class="small">One-off payment. Instant download. 14-day money back: email hello@understandaiwithme.com and you get a full refund.</p>
+<h2>What&rsquo;s inside</h2>
+<ul>
+<li><b>Income log</b> with a column for CIS deductions, so subcontractors get the right turnover and box 38.</li>
+<li><b>Expenses log</b> with a drop-down that matches the boxes on the short self-employment page (SA103S 2025-26): materials, van and travel, phone, insurance, professional fees and the rest. Part-personal costs (like your phone) take a business-use %.</li>
+<li><b>Mileage log</b> for the flat-rate method (45p a mile for the first 10,000 business miles, 25p after), with the rule about not also claiming fuel.</li>
+<li><b>Your box numbers</b>: boxes 9 to 22 and 38 filled in for you, plus a list of anything you still need to sort (lines with no category, big buys to check).</li>
+<li><b>Tax estimate</b>: income tax and Class 4 National Insurance at 2025-26 rates, minus CIS already taken, then payments on account: what you pay on 31 January 2027 and 31 July 2027. This is the bit that surprises first-year filers.</li>
+<li><b>Tax pot</b>: how much of every &pound;100 to put aside from now on.</li>
+<li><b>Copy-paste AI prompts</b> for free ChatGPT, Gemini or Copilot: sort a bank export into the kit&rsquo;s categories, spot missing costs, explain your bill, and write the note HMRC asks for when figures are estimated.</li>
+<li><b>January checklist</b>: what to have ready before you log in, and the dates and penalties from GOV.UK.</li>
+</ul>
+<h2>Who it&rsquo;s for</h2>
+<p>Plumbers, electricians, decorators, joiners, cleaners and other sole traders filing their own return, especially the first one. It works in Excel and Google Sheets.</p>
+<h2>Who it isn&rsquo;t for</h2>
+<p>If you&rsquo;re VAT registered, a limited company or a partnership, use Scottish income tax rates, bought a van or expensive kit you need to work out allowances for, or have a job or rental income on top, the kit gives you tidy numbers but the tax estimate won&rsquo;t be the whole picture. Get those checked. If you&rsquo;d rather hand it all over, our <a href="/guides/do-i-need-an-accountant-as-a-sole-trader/">accountant guide</a> explains the options honestly.</p>
+<h2>Honest small print</h2>
+<p>This is a spreadsheet and a set of instructions, not tax advice, and we are not accountants or financial advisers. Rates and box numbers were checked on GOV.UK on 14 December 2026. You file your own return on GOV.UK. Prefer to do it free? Our <a href="/guides/first-self-assessment-as-a-sole-trader/">first Self Assessment guide</a> walks through the same steps without the spreadsheet.</p>
+<p><a class="btn" href="{buy}" rel="nofollow">Get the kit for {price}</a></p>
+</article>"""
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "The Tradesperson's Self Assessment Kit (2025-26)",
+            "description": "Spreadsheet kit for UK sole-trader tradespeople: income, expenses and mileage logs, SA103S box numbers, tax and payments on account estimate, AI prompts.",
+            "brand": {"@type": "Organization", "name": CFG["site_name"]},
+            "offers": {"@type": "Offer", "price": k.get("price", "").lstrip("£"), "priceCurrency": "GBP", "availability": "https://schema.org/InStock", "url": URL + KIT_PATH},
+        },
+        crumbs(("Self Assessment Kit", KIT_PATH)),
+    ]
+    return [page(KIT_PATH, "The Tradesperson's Self Assessment Kit (UK, 2025-26) | UnderstandAIwithMe",
+                 "One spreadsheet for UK sole-trader tradespeople: your SA103S box numbers, what you'll pay on 31 January and 31 July, and AI prompts to sort a year of bank lines. " + k.get("price", "") + ", 14-day money back.", body, schema)]
+
+
 CHECKLIST_PATH = "/free/ai-visibility-checklist/"
 
 
@@ -640,7 +704,7 @@ def build_countdown():
 <p><em>We are not financial advisers. This page explains the UK rules and a plan; it is not tax advice. Check GOV.UK for your own situation.</em></p>
 <p><em>Disclosure: this page contains an affiliate link. If you sign up through it, we may earn a commission at no extra cost to you. See our <a href="/disclosure/">disclosure</a>.</em></p>
 {html_body}
-{signup_card()}
+{(kit_card() + chr(10)) if kit_live() else ''}{signup_card()}
 <p class="small">How many hours does your admin take now? The free <a href="/tools/admin-time-calculator/">admin time calculator</a> shows it in two minutes.</p>
 </article>"""
     schema = [
@@ -717,7 +781,7 @@ def main():
         if f.is_file():
             shutil.copy(f, OUT / f.name)
     load_guides()
-    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown()
+    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit()
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
     page("/fix/build-ai-automation/error/", "Something went wrong | UnderstandAIwithMe", "The enquiry could not be sent.", '<section class="wrap narrow hero"><h1>Sorry, that did not go through</h1><p class="lead">Please go back and try again in a minute. If it keeps failing, <a href="'+CFG["email_signup_url"]+'">join the list</a> and reply to the first email with your task.</p></section>')
