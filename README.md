@@ -41,10 +41,11 @@ Every partner link on the site points to `/go/<slug>` instead of the raw affilia
 - Every affiliate link keeps `rel="sponsored"` and the disclosure line.
 - Never promote finance offers on TikTok; on the site, keep the "not financial advisers" note.
 
+## £1 prompt packs (/packs/)
+
+Own product (15 Dec 2026): "10 AI Prompts for <trade>" one-page PDFs, £1 each, sold through Systeme.io order forms. Settings live in `site.json` under `packs`. A `/packs/<slug>/` page, the `/packs/` list and the small card on the guides named in each item's `guides` are built only when that item's `checkout_url` is set; with every URL empty the build output is unchanged. The PDFs themselves are paid files and are never committed here (source: products/trade-packs/ in the project folder).
+
 ## Self Assessment countdown (/self-assessment-countdown/)
 
 `countdown/self-assessment-countdown.md` holds the page copy. The weeks-left line is worked out by `build.py` and again live in the browser. Every Monday until 31 January 2027 the Daily website article run rewrites only the first `##` section ("This week: ...") plus `week_of` and `updated` in the front matter, using the week-by-week plan further down the page. `- [ ] ` list items become tick boxes. One `/go/caroola` link only. After 31 January the page switches to "The deadline has passed"; the content then needs a rewrite (next deadline 31 January 2028) or a redirect.
 
-## £1 prompt packs (/packs/)
-
-Own product (15 Dec 2026): "10 AI Prompts for <trade>" one-page PDFs, £1 each, sold through Systeme.io order forms. Settings live in `site.json` under `packs`. A `/packs/<slug>/` page, the `/packs/` list and the small card on the guides named in each item's `guides` are built only when that item's `checkout_url` is set; with every URL empty the build output is unchanged. The PDFs themselves are paid files and are never committed here (source: products/trade-packs/ in the project folder).
