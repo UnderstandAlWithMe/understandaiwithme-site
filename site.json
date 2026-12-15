@@ -6,6 +6,21 @@
   "tiktok": "https://www.tiktok.com/@understandaiwithme",
   "email_signup_url": "https://mindriseco88.systeme.io/admin-fix",
   "enquiry_form_action": "/api/enquiry",
+  "packs": {
+    "_note": "Own £1 product (15 Dec 2026): '10 AI Prompts for <trade>' one-page PDFs, sold through Systeme.io order forms. A /packs/<slug>/ page (and the card on its guides) is built only when that item's checkout_url is set; /packs/ is built when at least one is. Empty = nothing shows anywhere. The PDFs are never in this repo.",
+    "price": "£1",
+    "items": [
+      {"slug": "plumbers", "trade": "Plumbers", "one": "plumber", "checkout_url": "",
+       "guides": ["quote-follow-up-system-for-tradespeople", "does-chatgpt-recommend-your-business", "email-past-customers-for-repeat-work"],
+       "prompts": ["Quote gone quiet: a 2-line check-in text", "Missed call: the text back, asking for a photo", "Messy enquiry into job details and the 3 questions to ask", "Van notes into a clear quote (you add the prices)", "Explain the fix to a homeowner in plain English", "Reply to a Google review", "Holiday out-of-office with emergency steps", "Polite payment reminder", "Service reminder to past customers", "Calm reply to a complaint"]},
+      {"slug": "electricians", "trade": "Electricians", "one": "electrician", "checkout_url": "",
+       "guides": ["job-enquiry-form-for-electricians", "paperwork-for-tradespeople"],
+       "prompts": ["Voice note into job log, invoice lines and a customer message", "5 enquiry-form questions that stop 10-minute pricing calls", "Quote gone quiet: a 2-line check-in text", "Your report findings in plain English for a homeowner or landlord", "Booking confirmation with the power-off warning", "Ask for a Google review", "Polite payment reminder", "Job ad for an apprentice or mate", "January admin plan in 15-minute slots", "Price rise note to regulars"]},
+      {"slug": "builders", "trade": "Builders", "one": "builder", "checkout_url": "",
+       "guides": ["will-ai-replace-tradespeople"],
+       "prompts": ["Site visit notes into a quote (you add the prices)", "Extra work confirmed in writing before you start", "Friday progress update for the client", "Materials list from measurements, with the assumptions shown", "Brief a subcontractor", "Honest reply to 'why is it taking longer?'", "Stage payment request", "Courtesy note to the neighbours", "Before and after Facebook post", "Quote follow-up and review ask"]}
+    ]
+  },
   "tiles": [
     {
       "slug": "build-ai-automation",

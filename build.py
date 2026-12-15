@@ -391,7 +391,7 @@ def build_guides():
 {md_to_html(md)}
 {(kit_card() + chr(10)) if kit_live() and slug in CFG.get('kit', {}).get('guides', []) else ''}{signup_card()}
 {cta}
-<p class="small">Want numbers for your own business? Try the <a href="/tools/admin-time-calculator/">admin time calculator</a> or the <a href="/tools/ai-readiness-quiz/">AI readiness quiz</a>.</p>
+{pack_card(slug)}<p class="small">Want numbers for your own business? Try the <a href="/tools/admin-time-calculator/">admin time calculator</a> or the <a href="/tools/ai-readiness-quiz/">AI readiness quiz</a>.</p>
 <h2>More guides</h2>
 <ul class="guides">{more}</ul>
 </article>"""
@@ -773,6 +773,84 @@ def build_checklist():
     f.write_text(f.read_text(encoding="utf-8").replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"', 1), encoding="utf-8")
 
 
+PACKS = CFG.get("packs", {})
+
+
+def live_packs():
+    return [p for p in PACKS.get("items", []) if p.get("checkout_url")]
+
+
+def pack_card(guide_slug):
+    """£1 prompt pack card (15 Dec 2026) on the guides listed in site.json packs.items[].guides,
+    only for packs whose checkout_url is set."""
+    for p in live_packs():
+        if guide_slug in p.get("guides", []):
+            return (f'<div class="card signup"><p class="eyebrow">For {e(p["trade"].lower())} &middot; {e(PACKS.get("price", ""))}</p>'
+                    f'<h3>10 AI prompts for {e(p["trade"].lower())}</h3><p>Ten copy-paste prompts for the texts, quotes and replies that eat your evenings, '
+                    f'each with the one thing to check before you send. One printable page for the van.</p>'
+                    f'<a class="btn" href="/packs/{p["slug"]}/">See all ten</a><p class="small">{e(PACKS.get("price", ""))} one-off. Instant download. 14-day money back.</p></div>\n')
+    return ""
+
+
+def build_packs():
+    """Sales pages for the £1 trade prompt packs (15 Dec 2026). Each page is built only when its
+    checkout_url is set, so merging this changes nothing until the Systeme order forms exist."""
+    live = live_packs()
+    if not live:
+        return []
+    price = e(PACKS.get("price", ""))
+    paths = []
+    for p in live:
+        path = f"/packs/{p['slug']}/"
+        buy = e(p["checkout_url"])
+        items = "".join(f"<li>{e(x)}</li>" for x in p["prompts"])
+        trade = e(p["trade"].lower())
+        body = f"""<article class="wrap narrow guide" style="padding-top:44px">
+<p class="eyebrow"><a href="/packs/">Prompt packs</a> &middot; for UK {trade}</p>
+<h1>10 AI prompts for {trade}</h1>
+<p class="lead">The texts, quotes and replies you write at the kitchen table after a long day. Ten prompts you copy into free ChatGPT, Gemini or Copilot, fill in the brackets, and get a first draft in seconds. You still read and send it yourself.</p>
+<p><a class="btn" href="{buy}" rel="nofollow">Get the pack for {price}</a></p>
+<p class="small">One-off payment. Instant PDF download. 14-day money back: email hello@understandaiwithme.com and you get a full refund.</p>
+<h2>The ten prompts</h2>
+<ol>{items}</ol>
+<h2>What every prompt comes with</h2>
+<ul>
+<li><b>Square brackets</b> for your own details, so the answer fits your job, not a generic one.</li>
+<li><b>A &ldquo;Your check&rdquo; line</b>: the one thing to look at before you send, because AI can be wrong.</li>
+<li><b>A privacy rule</b>: what to keep out of the chat (customers&rsquo; addresses, phone numbers and bank details).</li>
+</ul>
+<p>It all fits on one printable A4 page you can keep in the van.</p>
+<h2>Honest small print</h2>
+<p>These are templates to adapt, not professional, legal or tax advice. Nothing here needs a paid AI account. Want to try the idea free first? Our <a href="/guides/">guides</a> each include a working prompt.</p>
+<p><a class="btn" href="{buy}" rel="nofollow">Get the pack for {price}</a></p>
+</article>"""
+        schema = [
+            {
+                "@context": "https://schema.org",
+                "@type": "Product",
+                "name": f"10 AI Prompts for {p['trade']}",
+                "description": f"One-page PDF: ten copy-paste AI prompts for UK {p['trade'].lower()}, each with a check before you send.",
+                "brand": {"@type": "Organization", "name": CFG["site_name"]},
+                "offers": {"@type": "Offer", "price": PACKS.get("price", "").lstrip("£"), "priceCurrency": "GBP", "availability": "https://schema.org/InStock", "url": URL + path},
+            },
+            crumbs(("Prompt packs", "/packs/"), (f"10 AI prompts for {p['trade'].lower()}", path)),
+        ]
+        paths.append(page(path, f"10 AI Prompts for {p['trade']} (UK, {PACKS.get('price', '')}) | UnderstandAIwithMe",
+                          f"Ten copy-paste AI prompts for UK {p['trade'].lower()}: quotes, missed calls, reminders, reviews and more, each with the one thing to check. One printable page, {PACKS.get('price', '')}.", body, schema))
+    cards = "".join(
+        f'<li><a class="g" href="/packs/{p["slug"]}/"><b>10 AI prompts for {e(p["trade"].lower())}</b><span>{e(", ".join(p["prompts"][:3]))} and seven more.</span></a></li>'
+        for p in live)
+    body = f"""<article class="wrap narrow guide" style="padding-top:44px">
+<h1>AI prompt packs for tradespeople</h1>
+<p class="lead">One printable page per trade: ten copy-paste prompts for the admin that eats your evenings, each with the one thing to check before you send. {price} each.</p>
+<ul class="guides">{cards}</ul>
+<p class="small">Your trade not here yet? Tell us at hello@understandaiwithme.com.</p>
+</article>"""
+    paths.append(page("/packs/", "AI prompt packs for tradespeople | UnderstandAIwithMe",
+                      f"Printable packs of ten copy-paste AI prompts for UK tradespeople, one per trade, {PACKS.get('price', '')} each.", body, crumbs(("Prompt packs", "/packs/"))))
+    return paths
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -783,6 +861,7 @@ def main():
     load_guides()
     paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit()
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
+    paths += build_packs()  # £1 prompt packs, only once a checkout_url is set
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
     page("/fix/build-ai-automation/error/", "Something went wrong | UnderstandAIwithMe", "The enquiry could not be sent.", '<section class="wrap narrow hero"><h1>Sorry, that did not go through</h1><p class="lead">Please go back and try again in a minute. If it keeps failing, <a href="'+CFG["email_signup_url"]+'">join the list</a> and reply to the first email with your task.</p></section>')
     page("/404.html", "Page not found | UnderstandAIwithMe", "Page not found.", '<section class="wrap narrow hero"><h1>Page not found</h1><p class="lead">That page has moved or never existed.</p><p><a class="btn" href="/">Back to the start</a></p></section>')

@@ -21,6 +21,10 @@ When a partner approves, change that tile in `site.json`:
 
 Then run `python3 build.py` and push. Tiles marked `pending` send visitors to the email list until then.
 
+## £1 prompt packs (/packs/)
+
+Own product (15 Dec 2026): "10 AI Prompts for <trade>" one-page PDFs, £1 each, sold through Systeme.io order forms. Settings live in `site.json` under `packs`. A `/packs/<slug>/` page, the `/packs/` list and the small card on the guides named in each item's `guides` are built only when that item's `checkout_url` is set; with every URL empty the build output is unchanged. The PDFs themselves are paid files and are never committed here (source: products/trade-packs/ in the project folder).
+
 ## Tracked partner links (/go/)
 
 Every partner link on the site points to `/go/<slug>` instead of the raw affiliate URL. `functions/go/[offer].js` counts the click and redirects to the real link from `site.json` → `go_links` (copied into `lib/go-links.js` by `build.py`).
