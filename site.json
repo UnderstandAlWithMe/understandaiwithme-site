@@ -281,7 +281,12 @@
     "leadpages": "https://try.leadpages.com/v5qk5qgej33j",
     "caroola": "https://caroolaaccountancy.sjv.io/VO9dQj",
     "fliki": "https://fliki.ai/?via=constantin-obreja",
-    "fillout": "https://try.fillout.com/understandaiwithme"
+    "fillout": "https://try.fillout.com/understandaiwithme",
+    "pack-plumbers": "https://understandaiwithme.com/packs/plumbers/",
+    "pack-electricians": "https://understandaiwithme.com/packs/electricians/",
+    "pack-builders": "https://understandaiwithme.com/packs/builders/",
+    "packs": "https://understandaiwithme.com/packs/",
+    "kit": "https://understandaiwithme.com/kit/self-assessment/"
   },
   "go_note": "Every outbound offer link goes through /go/<slug> (functions/go/[offer].js counts the click, then redirects). Add new offers here and point tiles/recommended items at them with \"go\".",
   "kit": {
