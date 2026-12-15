@@ -25,7 +25,7 @@ What you cannot skip are the deadlines (GOV.UK, checked 28 November 2026):
 
 Filing late starts with a £100 penalty, then £10 a day after three months (up to £900), with more at six and twelve months. Paying late adds 5% penalties and interest. See the [Self Assessment penalties page](https://www.gov.uk/self-assessment-tax-returns/penalties).
 
-Filing your first return this winter? The [31 January countdown](/self-assessment-countdown/) gives you one small job a week until the deadline.
+Filing your first return this winter? Follow [your first Self Assessment as a sole trader in 8 steps](/guides/first-self-assessment-as-a-sole-trader/), and the [31 January countdown](/self-assessment-countdown/) gives you one small job a week until the deadline.
 
 ## When doing it yourself is usually fine
 

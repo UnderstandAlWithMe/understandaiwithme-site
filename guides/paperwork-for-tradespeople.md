@@ -3,6 +3,8 @@ title: How to Cut Paperwork for Tradespeople: One Voice Note, Three Jobs Done (F
 description: Cut paperwork for tradespeople with free AI: one voice note in the van becomes a job log line, invoice lines and a customer message. No coding.
 date: 2026-12-14
 tile: build-ai-automation
+video: 0-HzgtujT9o
+video_live: 2026-12-17T19:00:00Z
 ---
 The job itself is fine. It's what comes after: eight at night, kitchen table, three jobs to write up, two invoices to send and a customer waiting to hear what you found. One electrician on a trade forum summed it up: "I'm running myself into the ground with paperwork!" This guide shows a free way to cut **paperwork for tradespeople**: one voice note recorded in the van becomes a job log line, invoice lines and a customer message, using free ChatGPT and a free Google Sheet. No new app, no coding, and you check everything before it goes anywhere.
 
