@@ -21,6 +21,10 @@ When a partner approves, change that tile in `site.json`:
 
 Then run `python3 build.py` and push. Tiles marked `pending` send visitors to the email list until then.
 
+## £1 prompt packs (/packs/)
+
+Own product (15 Dec 2026): "10 AI Prompts for <trade>" one-page PDFs, £1 each, sold through Systeme.io order forms. Settings live in `site.json` under `packs`. A `/packs/<slug>/` page, the `/packs/` list and the small card on the guides named in each item's `guides` are built only when that item's `checkout_url` is set; with every URL empty the build output is unchanged. The PDFs themselves are paid files and are never committed here (source: products/trade-packs/ in the project folder).
+
 ## Tracked partner links (/go/)
 
 Every partner link on the site points to `/go/<slug>` instead of the raw affiliate URL. `functions/go/[offer].js` counts the click and redirects to the real link from `site.json` → `go_links` (copied into `lib/go-links.js` by `build.py`).
@@ -44,3 +48,7 @@ Every partner link on the site points to `/go/<slug>` instead of the raw affilia
 ## Self Assessment countdown (/self-assessment-countdown/)
 
 `countdown/self-assessment-countdown.md` holds the page copy. The weeks-left line is worked out by `build.py` and again live in the browser. Every Monday until 31 January 2027 the Daily website article run rewrites only the first `##` section ("This week: ...") plus `week_of` and `updated` in the front matter, using the week-by-week plan further down the page. `- [ ] ` list items become tick boxes. One `/go/caroola` link only. After 31 January the page switches to "The deadline has passed"; the content then needs a rewrite (next deadline 31 January 2028) or a redirect.
+
+## Own product: the Self Assessment Kit (14 Dec 2026)
+
+`site.json` → `kit` controls our own £7 spreadsheet kit. While `kit.checkout_url` is empty nothing is built or shown. Paste the Systeme.io order-form URL there and run `python3 build.py`: that builds `/kit/self-assessment/` (sales page, in the sitemap) and adds a small kit card above the email card on the guides listed in `kit.guides` and on the countdown page. The product file itself lives in the project folder (`products/sa-kit/`), not in this repo.
