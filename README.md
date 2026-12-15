@@ -48,4 +48,3 @@ Every partner link on the site points to `/go/<slug>` instead of the raw affilia
 ## Self Assessment countdown (/self-assessment-countdown/)
 
 `countdown/self-assessment-countdown.md` holds the page copy. The weeks-left line is worked out by `build.py` and again live in the browser. Every Monday until 31 January 2027 the Daily website article run rewrites only the first `##` section ("This week: ...") plus `week_of` and `updated` in the front matter, using the week-by-week plan further down the page. `- [ ] ` list items become tick boxes. One `/go/caroola` link only. After 31 January the page switches to "The deadline has passed"; the content then needs a rewrite (next deadline 31 January 2028) or a redirect.
-
