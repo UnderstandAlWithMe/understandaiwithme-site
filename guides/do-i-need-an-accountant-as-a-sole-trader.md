@@ -80,7 +80,7 @@ Then read every line yourself before a figure goes on your return.
 
 Your first January bill can be bigger than the tax for the year. GOV.UK (checked 8 December 2026) says you usually make two **payments on account**: advance payments towards next year's tax, each one half of the tax you owed for the year just gone, due by 31 January and 31 July.
 
-So in your first January you can owe the year's tax plus the first payment on account, which is half as much again. They do not apply if the tax you owed was less than £1,000, or if you paid more than 80% of it outside Self Assessment (for example through PAYE on a job). Put money aside now, and see GOV.UK's [payments on account page](https://www.gov.uk/understand-self-assessment-bill/payments-on-account) for a worked example.
+So in your first January you can owe the year's tax plus the first payment on account, which is half as much again. They do not apply if the tax you owed was less than £1,000, or if you paid more than 80% of it outside Self Assessment (for example through PAYE on a job). Put money aside now. Our guide to [payments on account in your first year self-employed](/guides/payments-on-account-first-tax-bill/) walks through a tradesperson's first two years, and GOV.UK's [payments on account page](https://www.gov.uk/understand-self-assessment-bill/payments-on-account) has its own example.
 
 ## If you decide to get an accountant
 
