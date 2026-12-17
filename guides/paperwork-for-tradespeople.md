@@ -68,7 +68,7 @@ Menu names can differ slightly between phone models and versions. If your phone 
 
 ## Paperwork for tradespeople at tax time
 
-If you're a UK sole trader, your first or next Self Assessment return for the 2025 to 2026 tax year is due online by 31 January 2027. A job log doesn't replace your bank statements, invoices and receipts, but it makes matching payments to jobs much quicker. Our step-by-step guide to [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) and the week-by-week [Self Assessment countdown](/self-assessment-countdown/) show what to do and when. We are not financial advisers: check the rules for your situation with GOV.UK or an accountant.
+If you're a UK sole trader, your first or next Self Assessment return for the 2025 to 2026 tax year is due online by 31 January 2027. A job log doesn't replace your bank statements, invoices and receipts, but it makes matching payments to jobs much quicker. When you sort the year's spending, [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) shows what you can claim, including the right mileage rate for this return. Our step-by-step guide to [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) and the week-by-week [Self Assessment countdown](/self-assessment-countdown/) show what to do and when. We are not financial advisers: check the rules for your situation with GOV.UK or an accountant.
 
 ## When it's worth getting this built for you
 

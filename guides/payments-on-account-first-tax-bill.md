@@ -41,7 +41,7 @@ That's the full bill plus half of it again: one and a half times the year's tax,
 
 ### Worked example: a plumber's first two years
 
-Round numbers, for illustration only. A plumber in England with no other income makes a profit of £20,000 in 2025 to 2026. Using GOV.UK's rates for that year (£12,570 Personal Allowance, 20% basic rate, 6% Class 4 National Insurance on profits above £12,570), the tax for the year is about **£1,932**. Our guide to [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) shows that sum step by step.
+Round numbers, for illustration only. A plumber in England with no other income makes a profit of £20,000 in 2025 to 2026. Using GOV.UK's rates for that year (£12,570 Personal Allowance, 20% basic rate, 6% Class 4 National Insurance on profits above £12,570), the tax for the year is about **£1,932**. Our guide to [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) shows that sum step by step. Profit means takings minus allowable expenses, so every cost you can rightly claim lowers every number below: see [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/).
 
 1. **31 January 2027:** £1,932 for the year, plus the first payment on account of £966 = about **£2,898**.
 2. **31 July 2027:** the second payment on account = about **£966**.
