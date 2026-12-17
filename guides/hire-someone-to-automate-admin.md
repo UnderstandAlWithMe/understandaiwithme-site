@@ -81,6 +81,10 @@ Also: give them their own login rather than your password, and remove their acce
 
 If your answers point to a build, describe the task on our [get an AI automation built](/fix/build-ai-automation/) page. It asks for the task, the hours per week and a rough budget, and a vetted build partner replies with whether it fits and a rough estimate. There is no obligation. If you would rather talk to the build team directly, you can contact [Digital One Agency](/go/digital-one) (affiliate link: we may earn a commission at no extra cost to you). We don't publish prices: every build is quoted on the task.
 
+### Need something bigger built?
+
+If you have staff and the job is bigger than one automation (several processes at once, a custom AI agent, or AI training for your team), we can introduce you to [Kirako](https://kirako.ai/en), an AI solutions company that does AI audits, custom AI agents, process automation and team training. Email hello@understandaiwithme.com with the subject BUILD, a few lines on the job and a rough budget. We only pass your details to Kirako after you say yes, and Kirako pays us a referral commission if you go ahead with them.
+
 ## FAQ
 
 ### Is it worth paying someone to automate my admin?
