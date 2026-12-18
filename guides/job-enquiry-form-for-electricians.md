@@ -89,7 +89,7 @@ Only ask for what you need, delete old enquiries, and add a line saying you will
 
 ## After the enquiry comes in
 
-Once you have priced the job, our [quote follow-up system](/guides/quote-follow-up-system-for-tradespeople/) stops quotes going quiet. For customers who ring, [turn customer calls into notes and follow-up emails](/guides/turn-customer-calls-into-notes-and-follow-up-emails/), and our [AI email templates](/guides/ai-email-templates-for-small-business/) help you reply in your own voice. Once the job is done, [cut the paperwork after it](/guides/paperwork-for-tradespeople/): one voice note in the van becomes your job log, invoice lines and customer message.
+Once you have priced the job, our [quote follow-up system](/guides/quote-follow-up-system-for-tradespeople/) stops quotes going quiet. Thinking of paying for an [AI receptionist](/guides/ai-receptionist-for-small-business/) to catch calls instead? Read both sides and try the free fix first. For customers who ring, [turn customer calls into notes and follow-up emails](/guides/turn-customer-calls-into-notes-and-follow-up-emails/), and our [AI email templates](/guides/ai-email-templates-for-small-business/) help you reply in your own voice. Once the job is done, [cut the paperwork after it](/guides/paperwork-for-tradespeople/): one voice note in the van becomes your job log, invoice lines and customer message.
 
 To see how much time missed calls and evening admin cost you each week, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/). If you would rather have the form connected to your diary, quoting software or CRM, see [get an AI automation built](/fix/build-ai-automation/).
 
