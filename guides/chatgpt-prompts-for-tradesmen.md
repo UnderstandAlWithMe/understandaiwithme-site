@@ -17,6 +17,8 @@ The ideas run as a short daily video series too, "Day N of 100", on TikTok and F
 
 One rule for every idea: never paste in a customer's full name, address or phone number unless you need to. Give AI only what the job needs.
 
+Want the ideas working together? Our free setup guide, [six free AI employees for a one-person trade business](/guides/six-ai-employees-for-tradespeople/), puts five of them into a daily routine where you approve every message.
+
 ## Days 1 to 14
 
 ### Day 1: Plumbers: a quote that's gone quiet
