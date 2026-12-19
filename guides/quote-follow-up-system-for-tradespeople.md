@@ -104,3 +104,5 @@ Name the job, confirm the quote arrived or answer something they asked, offer to
 - Each message names the job and answers something they asked; no fake urgency.
 - AI drafts and reminds; you (or a rule that stops on reply) do the sending.
 - Free route: two calendar reminders and the prompt. Automatic route: one form, three emails, one rule, and take repliers out at once.
+
+**Rather have it written for you?** Email your current after-quote text to hello@understandaiwithme.com with FIX in the subject and we'll rewrite it free, with two follow-ups. Or get the whole set (quotes, chasers, payment reminders, review replies and your Google profile text) in our [Trade Admin Setup](/setup/).
