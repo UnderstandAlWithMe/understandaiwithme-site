@@ -286,9 +286,16 @@
     "pack-electricians": "https://understandaiwithme.com/packs/electricians/",
     "pack-builders": "https://understandaiwithme.com/packs/builders/",
     "packs": "https://understandaiwithme.com/packs/",
-    "kit": "https://understandaiwithme.com/kit/self-assessment/"
+    "kit": "https://understandaiwithme.com/kit/self-assessment/",
+    "setup": "https://understandaiwithme.com/setup/"
   },
   "go_note": "Every outbound offer link goes through /go/<slug> (functions/go/[offer].js counts the click, then redirects). Add new offers here and point tiles/recommended items at them with \"go\".",
+  "setup": {
+    "_note": "Own service (15 Dec 2026, Owner approved). /setup/ is always built (the free FIX by email is live). The paid button shows only once checkout_url is set (Systeme order form). Change price to the later_price after the first 5 sales (and the Systeme price plan + order page text).",
+    "checkout_url": "https://mindriseco88.systeme.io/trade-setup",
+    "price": "£97",
+    "later_price": "£197"
+  },
   "kit": {
     "_note": "Own product (14 Dec 2026). The /kit/self-assessment/ page and the guide cards are only built once checkout_url is set (the Systeme.io order form URL). Empty = nothing shows anywhere.",
     "checkout_url": "https://mindriseco88.systeme.io/sa-kit",

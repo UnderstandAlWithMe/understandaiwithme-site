@@ -659,6 +659,49 @@ def build_kit():
                  "One spreadsheet for UK sole-trader tradespeople: your SA103S box numbers, what you'll pay on 31 January and 31 July, and AI prompts to sort a year of bank lines. " + k.get("price", "") + ", 14-day money back.", body, schema)]
 
 
+SETUP_PATH = "/setup/"
+
+
+def build_setup():
+    """Trade Admin Setup page (15 Dec 2026, Owner approved via card; plan ceo-notes/10k-plan.md).
+    The free fix (email FIX to hello@) is live, so the page is always built. The paid button only
+    appears once site.json setup.checkout_url is set; until then the page offers the free fix and
+    a 'reply SETUP for first look' line."""
+    st = CFG.get("setup", {})
+    price = e(st.get("price", "£97"))
+    later = e(st.get("later_price", "£197"))
+    buy = st.get("checkout_url", "")
+    mail = "hello@understandaiwithme.com"
+    if buy:
+        cta = f'<p><a class="btn" href="{e(buy)}" rel="nofollow">Get your setup for {price}</a></p><p class="small">{price} for the first 5 tradespeople (in return for honest feedback), then {later}. One-off. 14-day money back: email {mail} and you get a full refund.</p>'
+    else:
+        cta = f'<p class="small">Opening in January: {price} for the first 5 tradespeople (in return for honest feedback), then {later}, one-off, 14-day money back. Want first look? Email <a href="mailto:{mail}?subject=SETUP">{mail}</a> with SETUP in the subject.</p>'
+    body = f"""<article class="wrap narrow guide" style="padding-top:44px">
+<p class="eyebrow">For UK sole-trader tradespeople</p>
+<h1>Your customer messages, written for you</h1>
+<p class="lead">The text after a quote. The chase when it goes quiet. The polite &ldquo;your invoice is overdue&rdquo;. The reply to a one-star review. You write them in the van at 9pm, and they cost you jobs. We write the whole set once, for your trade, in your voice.</p>
+<div class="card signup" id="free-fix"><p class="eyebrow">Free, start here</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back.</p></div>
+<h2>The full Trade Admin Setup</h2>
+<p>One document, written for your trade and your area from 12 quick questions, emailed within 5 working days:</p>
+<ul>
+<li><b>Quotes:</b> the message that goes with your quote, plus two follow-ups that make &ldquo;no&rdquo; easy to say.</li>
+<li><b>Enquiries:</b> a missed-call text back and three replies, including &ldquo;can you send a photo?&rdquo;.</li>
+<li><b>Getting paid:</b> three payment reminders: friendly, firm, final.</li>
+<li><b>Reviews:</b> a review request and five replies (good, mixed and bad).</li>
+<li><b>Google Business Profile:</b> your description, services list and ten questions and answers, ready to paste in.</li>
+<li><b>20 AI prompts</b> for your trade, for free ChatGPT, Gemini or Copilot.</li>
+<li><b>Our Self Assessment Kit</b> (2025-26 return) included.</li>
+<li><b>A one-page routine:</b> your admin in 30 minutes a week.</li>
+</ul>
+{cta}
+<h2>Honest small print</h2>
+<p>You get written messages and text to paste in yourself. We never log in to your accounts or hold your customers&rsquo; details, and we can&rsquo;t promise more jobs or a higher Google ranking: nobody honestly can. Nothing here is tax, legal or financial advice. Prefer to do it yourself? Our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> and the <a href="/packs/">&pound;1 prompt packs</a> cover part of it.</p>
+</article>"""
+    return [page(SETUP_PATH, "Trade Admin Setup: customer messages written for your trade | UnderstandAIwithMe",
+                 "For UK sole-trader tradespeople: free rewrite of your after-quote text, or the full set of quote, chaser, payment, review and Google profile messages written for your trade.", body,
+                 [crumbs(("Trade Admin Setup", SETUP_PATH))])]
+
+
 CHECKLIST_PATH = "/free/ai-visibility-checklist/"
 
 
@@ -859,7 +902,7 @@ def main():
         if f.is_file():
             shutil.copy(f, OUT / f.name)
     load_guides()
-    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit()
+    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit() + build_setup()
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     paths += build_packs()  # £1 prompt packs, only once a checkout_url is set
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
