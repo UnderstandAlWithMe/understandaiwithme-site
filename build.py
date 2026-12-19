@@ -625,6 +625,12 @@ def build_kit():
 <p class="lead">A shoebox of receipts, a bank app full of Screwfix lines, and a form full of box numbers. This kit turns that into the numbers you type in, and tells you roughly what leaves your account in January before HMRC does.</p>
 <p><a class="btn" href="{buy}" rel="nofollow">Get the kit for {price}</a></p>
 <p class="small">One-off payment. Instant download. 14-day money back: email hello@understandaiwithme.com and you get a full refund.</p>
+<h2>How it works</h2>
+<ol>
+<li><b>Download it</b> straight after checkout. Open it in Excel or Google Sheets.</li>
+<li><b>Add your year.</b> Type in your income and costs, or paste a bank export and let the copy-paste AI prompts sort it into categories.</li>
+<li><b>Copy the numbers across.</b> The kit shows the number for each box on the form. You type them into your return on GOV.UK.</li>
+</ol>
 <h2>What&rsquo;s inside</h2>
 <ul>
 <li><b>Income log</b> with a column for CIS deductions, so subcontractors get the right turnover and box 38.</li>
@@ -640,6 +646,13 @@ def build_kit():
 <p>Plumbers, electricians, decorators, joiners, cleaners and other sole traders filing their own return, especially the first one. It works in Excel and Google Sheets.</p>
 <h2>Who it isn&rsquo;t for</h2>
 <p>If you&rsquo;re VAT registered, a limited company or a partnership, use Scottish income tax rates, bought a van or expensive kit you need to work out allowances for, or have a job or rental income on top, the kit gives you tidy numbers but the tax estimate won&rsquo;t be the whole picture. Get those checked. If you&rsquo;d rather hand it all over, our <a href="/guides/do-i-need-an-accountant-as-a-sole-trader/">accountant guide</a> explains the options honestly.</p>
+<h2>Questions people ask</h2>
+<h3>I&rsquo;ve never done a tax return.</h3>
+<p>That&rsquo;s who it&rsquo;s built for. Each tab says what goes in it, and the January checklist tells you what to have ready before you log in.</p>
+<h3>I&rsquo;ve lost some receipts.</h3>
+<p>Your bank statement covers most of them. The prompts help you sort it, and the kit flags lines you still need to check. Our <a href="/guides/no-receipts-self-assessment/">no-receipts guide</a> explains what HMRC expects.</p>
+<h3>What if it&rsquo;s not for me?</h3>
+<p>Email hello@understandaiwithme.com within 14 days for a full refund.</p>
 <h2>Honest small print</h2>
 <p>This is a spreadsheet and a set of instructions, not tax advice, and we are not accountants or financial advisers. Rates and box numbers were checked on GOV.UK on 14 December 2026. You file your own return on GOV.UK. Prefer to do it free? Our <a href="/guides/first-self-assessment-as-a-sole-trader/">first Self Assessment guide</a> walks through the same steps without the spreadsheet.</p>
 <p><a class="btn" href="{buy}" rel="nofollow">Get the kit for {price}</a></p>
@@ -676,24 +689,50 @@ def build_setup():
         cta = f'<p><a class="btn" href="{e(buy)}" rel="nofollow">Get your setup for {price}</a></p><p class="small">{price} for the first 5 tradespeople (in return for honest feedback), then {later}. One-off. 14-day money back: email {mail} and you get a full refund.</p>'
     else:
         cta = f'<p class="small">Opening in January: {price} for the first 5 tradespeople (in return for honest feedback), then {later}, one-off, 14-day money back. Want first look? Email <a href="mailto:{mail}?subject=SETUP">{mail}</a> with SETUP in the subject.</p>'
+    # Copy rebuilt 19 Dec 2026 for the ten-books rules (toolkit 17): one-liner first (B4), the
+    # customer as hero with a 3-step plan and two calls to action (B3, StoryBrand), every item next
+    # to the problem it removes, with time and effort stated (B1/B2, $100M Offers), honest FAQ.
     body = f"""<article class="wrap narrow guide" style="padding-top:44px">
 <p class="eyebrow">For UK sole-trader tradespeople</p>
 <h1>Skip the writing: every customer message, done for you</h1>
-<p class="lead">We write the whole set once, for your trade, in your voice, so you copy and send instead of staring at a blank text in the van at 9pm. The message after a quote. The chase when it goes quiet. The polite &ldquo;your invoice is overdue&rdquo;. The reply to a one-star review.</p>
-<div class="card signup" id="free-fix"><p class="eyebrow">Free, start here</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back.</p></div>
-<h2>The full Trade Admin Setup</h2>
-<p>One document, written for your trade and your area from 12 quick questions, emailed within 5 working days:</p>
-<ul>
-<li><b>Quotes:</b> the message that goes with your quote, plus two follow-ups that make &ldquo;no&rdquo; easy to say.</li>
-<li><b>Enquiries:</b> a missed-call text back and three replies, including &ldquo;can you send a photo?&rdquo;.</li>
-<li><b>Getting paid:</b> three payment reminders: friendly, firm, final.</li>
-<li><b>Reviews:</b> a review request and five replies (good, mixed and bad).</li>
-<li><b>Google Business Profile:</b> your description, services list and ten questions and answers, ready to paste in.</li>
-<li><b>20 AI prompts</b> for your trade, for free ChatGPT, Gemini or Copilot.</li>
-<li><b>Our Self Assessment Kit</b> (2025-26 return) included.</li>
-<li><b>A one-page routine:</b> your admin in 30 minutes a week.</li>
-</ul>
+<p class="lead">Writing customer texts in the van at 9pm? We write the whole set for your trade once, so you copy, paste and get your evenings back.</p>
 {cta}
+<h2>How it works</h2>
+<ol>
+<li><b>Answer 12 questions, once.</b> Your trade, your area, how you quote today, what you hate writing. Straight after checkout.</li>
+<li><b>We write your set.</b> Every message below, for your trade and in your tone, checked against your answers twice. By email within 5 working days.</li>
+<li><b>Copy, paste, send.</b> Save them on your phone. Next time a quote goes quiet, the chase is already written.</li>
+</ol>
+<h2>Sound familiar?</h2>
+<p>The work is the easy part. It&rsquo;s everything around it: the text after a quote, the nudge when it goes quiet, the awkward &ldquo;your invoice is overdue&rdquo;, the reply to a review that stings. You know what you want to say. Finding the words after a ten-hour day is the hard bit, so it waits, and some of it never gets sent. It shouldn&rsquo;t take your evenings to get paid for work you&rsquo;ve already done.</p>
+<h2>What you get, and the problem each part fixes</h2>
+<ul>
+<li><b>The quote goes out and nothing comes back.</b> Your quote message, plus two follow-ups that make &ldquo;no&rdquo; easy to say, so you find out either way.</li>
+<li><b>You miss calls on the job.</b> A missed-call text back and three enquiry replies, including &ldquo;can you send a photo?&rdquo;.</li>
+<li><b>Chasing money feels awkward.</b> Three payment reminders: friendly, firm, final. You pick, you send.</li>
+<li><b>Reviews: you never ask, or don&rsquo;t know how to answer.</b> A review request and five replies for good, mixed and bad reviews.</li>
+<li><b>Your Google profile is half empty.</b> Your description, services list and ten questions and answers, ready to paste into your Google Business Profile.</li>
+<li><b>A blank AI chat box.</b> 20 copy-paste prompts for your trade, for free ChatGPT, Gemini or Copilot, each with the one thing to check.</li>
+<li><b>January.</b> Our &pound;7 Self Assessment Kit (2025-26 return) is included.</li>
+<li><b>Keeping it going.</b> A one-page routine to keep your admin to about 30 minutes a week.</li>
+</ul>
+<h2>If nothing changes, and after</h2>
+<p>Carry on as now and the same texts get written from scratch, late, or not at all. With the set, the next quiet quote, late payer or new review takes a minute: open your notes, copy, send.</p>
+{cta}
+<div class="card signup" id="free-fix"><p class="eyebrow">Not sure yet? Start free</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back.</p></div>
+<h2>Questions people ask</h2>
+<h3>Will it sound like me?</h3>
+<p>You tell us your tone in the questions (formal or friendly) and paste in a message you already send. We write to match it. Change any word you like: it&rsquo;s yours.</p>
+<h3>I&rsquo;m not good with tech.</h3>
+<p>You don&rsquo;t need to be. It arrives as plain text in an email. If you can copy a text message, you can use it.</p>
+<h3>What about my customers&rsquo; details?</h3>
+<p>We never ask for them and never log in to anything of yours. The messages have gaps like [name] and [price] that you fill in.</p>
+<h3>Is it written by AI?</h3>
+<p>Drafted with AI, then checked against your answers twice before it goes out. That&rsquo;s how we keep the price low.</p>
+<h3>Why {price}?</h3>
+<p>It&rsquo;s the price for the first 5 tradespeople, in return for honest feedback. After that it&rsquo;s {later}. That&rsquo;s the only limit, and it&rsquo;s real.</p>
+<h3>What if it&rsquo;s not for me?</h3>
+<p>Email {mail} within 14 days and you get a full refund. No questions, no forms.</p>
 <h2>Honest small print</h2>
 <p>You get written messages and text to paste in yourself. We never log in to your accounts or hold your customers&rsquo; details, and we can&rsquo;t promise more jobs or a higher Google ranking: nobody honestly can. Nothing here is tax, legal or financial advice. Prefer to do it yourself? Our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> and the <a href="/packs/">&pound;1 prompt packs</a> cover part of it.</p>
 </article>"""
@@ -854,6 +893,12 @@ def build_packs():
 <p class="lead">The texts, quotes and replies you write at the kitchen table after a long day. Ten prompts you copy into free ChatGPT, Gemini or Copilot, fill in the brackets, and get a first draft in seconds. You still read and send it yourself.</p>
 <p><a class="btn" href="{buy}" rel="nofollow">Get the pack for {price}</a></p>
 <p class="small">One-off payment. Instant PDF download. 14-day money back: email hello@understandaiwithme.com and you get a full refund.</p>
+<h2>How it works</h2>
+<ol>
+<li><b>Download the page</b> straight after checkout. Print it for the van or keep it on your phone.</li>
+<li><b>Copy a prompt</b> into free ChatGPT, Gemini or Copilot and fill in the square brackets.</li>
+<li><b>Check the one thing</b> the prompt tells you to check, then send it yourself.</li>
+</ol>
 <h2>The ten prompts</h2>
 <ol>{items}</ol>
 <h2>What every prompt comes with</h2>
