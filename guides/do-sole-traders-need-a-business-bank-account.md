@@ -47,7 +47,7 @@ Legally, a UK sole trader never has to open one. You need a business bank accoun
 
 **Prompt:** *"I'm a UK sole trader [your trade]. Tag each transaction as Business, Personal or Not sure, then tell me how many of each there are. Don't guess: put anything unclear under Not sure."*
 
-If a third or more of the lines are business, or the "Not sure" pile is long, that is your answer. AI tools can mislabel things, so check the "Business" list yourself before you rely on it.
+If a third or more of the lines are business, or the "Not sure" pile is long, that is your answer. AI tools can mislabel things, so check the "Business" list yourself before you rely on it. Once business money has its own home, add a tax pot next to it: here's [how much to put aside for tax when self-employed](/guides/how-much-to-put-aside-for-tax-self-employed/).
 
 If you're doing this ahead of the 31 January deadline, our [Self Assessment countdown](/self-assessment-countdown/) breaks the remaining weeks into short jobs.
 

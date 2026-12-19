@@ -63,7 +63,7 @@ We can't tell you which is right for you. An honest guess beats a hopeful one: r
 ## Four ways to stop the January shock
 
 1. **Know your number early.** File as soon as your figures are ready (you don't have to wait for January), so you know the bill weeks before it's due.
-2. **Start a tax pot.** Open a separate savings pot and move a slice of every job into it as it's paid. A [business bank account](/guides/do-sole-traders-need-a-business-bank-account/) makes this easier to see.
+2. **Start a tax pot.** Open a separate savings pot and move a slice of every job into it as it's paid. A [business bank account](/guides/do-sole-traders-need-a-business-bank-account/) makes this easier to see. Not sure how big a slice? Our guide to [how much to put aside for tax when self-employed](/guides/how-much-to-put-aside-for-tax-self-employed/) gives a simple pot rule with worked examples.
 3. **Pay in instalments before the deadline.** GOV.UK lets you set up weekly or monthly payments towards your bill ahead of the due date, with a budget payment plan.
 4. **If you can't pay on time, say so before the deadline.** GOV.UK says you may be able to set up a payment plan to pay in instalments. Late payment otherwise brings interest and penalties.
 
