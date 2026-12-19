@@ -230,3 +230,37 @@ footer .cols p a { display: inline; }
 .cd-sub { margin: 8px 0 0; color: rgba(255,255,255,.85); font-size: 15px; }
 .cd-sub a { color: #7dd3c8; }
 .cd-week { border-left: 5px solid #ffd400; }
+
+/* Quote follow-up writer (19 Dec 2026) */
+.qf .field { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.qf .field:last-of-type { border-bottom: 0; }
+.qf .field > label, .qf legend { display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px; padding: 0; }
+.qf .field label span.hint, .qf legend span.hint { display: block; font-weight: 400; font-size: 14px; color: var(--ink-2); }
+.qf input[type=text], .qf select, .qf textarea { display: block; width: 100%; padding: 12px 13px; font: 16px/1.5 var(--font); border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); }
+.qf input[type=text]:focus, .qf select:focus, .qf textarea:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 4px var(--teal-soft); background: #fff; }
+.qf .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.qf fieldset { border: 0; margin: 0; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.qf .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.qf .chips label { display: inline-flex; gap: 8px; align-items: center; padding: 10px 14px; border: 1.5px solid var(--line); border-radius: 12px; cursor: pointer; background: var(--bg); font-weight: 600; font-size: 15px; }
+.qf .chips label:has(input:checked) { border-color: var(--teal); background: var(--teal-soft); }
+.qf .chips input, .qf .check input { accent-color: var(--teal); width: 18px; height: 18px; margin: 0; }
+.qf .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 15px; cursor: pointer; }
+.qf details { margin: 6px 0 4px; }
+.qf details summary { cursor: pointer; font-weight: 600; color: var(--teal); }
+.qf .err { color: #b42318; font-size: 14px; font-weight: 600; margin: 6px 0 0; }
+.qf .note { font-size: 14px; color: var(--teal-2); margin: 6px 0 0; min-height: 1em; }
+.qf-msg { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: 16px; margin: 14px 0; }
+.qf-msg h3 { color: #fff; font-size: 17px; margin: 0 0 8px; }
+.qf-msg .subj { font-size: 14px; color: #7dd3c8; margin: 0 0 6px; font-weight: 600; }
+.qf-msg textarea { width: 100%; min-height: 96px; overflow: hidden; padding: 12px 13px; font: 16px/1.55 var(--font); border: 0; border-radius: 10px; background: #fff; color: var(--ink); resize: vertical; }
+.qf-msg .acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.qf-msg .acts .btn { margin: 0; padding: 10px 16px; font-size: 15px; }
+.qf-msg .acts .btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+.qf-msg .acts .count { margin-left: auto; font-size: 13px; color: rgba(255,255,255,.65); }
+.qf-tools { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 4px; }
+.qf-tools .btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+.qf-habit { background: rgba(232,120,26,.14); border-left: 4px solid var(--accent); border-radius: 10px; padding: 12px 14px; margin: 16px 0 8px; }
+@media (max-width: 560px) { .qf .two { grid-template-columns: 1fr; } .tool.qf { padding: 18px 14px; } .qf .result { padding: 16px 12px; } .qf-msg { padding: 12px; } .qf-msg textarea { padding: 10px; } }
+.result .card.signup p { color: var(--ink-2); }
+.result .card.signup .eyebrow { color: var(--teal); }
+.result .card.signup h3 { color: var(--ink); }

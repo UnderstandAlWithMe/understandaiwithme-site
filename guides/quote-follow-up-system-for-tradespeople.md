@@ -2,7 +2,7 @@
 title: How to Follow Up on a Quote Without Being Pushy: A Free AI System for Tradespeople
 description: How to follow up on a quote without sounding pushy: the day 3 and day 10 rule, a pushy vs good message, an AI prompt and a free automatic system.
 date: 2026-11-22
-updated: 2026-12-13
+updated: 2026-12-19
 tile: build-ai-automation
 video: O0B5osLToSE
 video_live: 2026-12-13T19:00:00Z
@@ -45,7 +45,7 @@ Check every fact the AI writes. It can invent prices, dates and promises.
 
 For big or expensive jobs, customers often compare several quotes, so stretch the gaps rather than adding more messages. Our original [plumber build video](https://youtu.be/P3cHgHd8Ufs) used day 7 for the last email; we now suggest day 10, which gives people more time to decide.
 
-**Prefer to press send yourself?** Set two phone calendar reminders when you send the quote ("Day 3: check in on back door quote", then day 10) and use the prompt above. That costs nothing and takes ten seconds.
+**Prefer to press send yourself?** Set two phone calendar reminders when you send the quote ("Day 3: check in on back door quote", then day 10) and use the prompt above. That costs nothing and takes ten seconds. Or type the job and price into our free [quote follow-up writer](/tools/quote-follow-up/): it gives you all three messages ready to copy, and adds the two reminders to your phone calendar for you.
 
 ## Build a free quote follow-up system in five steps
 
