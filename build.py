@@ -107,7 +107,7 @@ def page(path, title, description, body, schema=None, og_type="website", extra="
 <div><b>UnderstandAIwithMe</b><p>{e(CFG['tagline'])} Practical fixes for the admin that eats your week.</p>
 <p><a href="{CFG['youtube']}" rel="noopener">YouTube</a> &middot; <a href="{CFG['tiktok']}" rel="noopener">TikTok</a></p></div>
 <div><b>Fix a problem</b>{foot_problems}<a href="/">All problems</a></div>
-<div><b>Site</b><a href="/tools/admin-time-calculator/">Admin time calculator</a><a href="/tools/ai-readiness-quiz/">AI readiness quiz</a><a href="/guides/">Guides</a><a href="/recommended-tools/">Recommended tools</a><a href="/about/">About</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></div>
+<div><b>Site</b><a href="/tools/quote-follow-up/">Quote follow-up writer</a><a href="/tools/admin-time-calculator/">Admin time calculator</a><a href="/tools/ai-readiness-quiz/">AI readiness quiz</a><a href="/guides/">Guides</a><a href="/recommended-tools/">Recommended tools</a><a href="/about/">About</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></div>
 </div>
 <p class="small">Some links on this site are affiliate or referral links: we may earn a commission at no cost to you. We are not financial advisers. &copy; {date.today().year} UnderstandAIwithMe</p>
 </div></footer>
@@ -264,6 +264,7 @@ def build_home():
 <p class="eyebrow">Free tools</p>
 <h2>Two minutes, real numbers</h2>
 <div class="tools">
+<a class="tool-card" href="/tools/quote-follow-up/"><span class="kicker">New &middot; Writer</span><h3>Quote follow-up writer</h3><p>Sent a quote and heard nothing? Get three ready-to-send messages: with the quote, day 3 and a polite last note.</p><span class="go">Write my messages &rarr;</span></a>
 <a class="tool-card" href="/tools/admin-time-calculator/"><span class="kicker">Calculator</span><h3>Admin time calculator</h3><p>Enter rough hours for invoicing, payroll, receipts and emails. See what admin costs you each year and what to fix first.</p><span class="go">Work it out &rarr;</span></a>
 <a class="tool-card" href="/tools/ai-readiness-quiz/"><span class="kicker">Quiz</span><h3>Is your business ready for AI?</h3><p>Eight quick questions. Get a readiness score and the single next step that makes sense for you.</p><span class="go">Take the quiz &rarr;</span></a>
 </div>
@@ -391,7 +392,7 @@ def build_guides():
 {md_to_html(md)}
 {(kit_card() + chr(10)) if kit_live() and slug in CFG.get('kit', {}).get('guides', []) else ''}{signup_card()}
 {cta}
-{pack_card(slug)}<p class="small">Want numbers for your own business? Try the <a href="/tools/admin-time-calculator/">admin time calculator</a> or the <a href="/tools/ai-readiness-quiz/">AI readiness quiz</a>.</p>
+{pack_card(slug)}<p class="small">Quote gone quiet? The <a href="/tools/quote-follow-up/">free quote follow-up writer</a> gives you three ready-to-send messages in a minute. Want numbers for your own business? Try the <a href="/tools/admin-time-calculator/">admin time calculator</a> or the <a href="/tools/ai-readiness-quiz/">AI readiness quiz</a>.</p>
 <h2>More guides</h2>
 <ul class="guides">{more}</ul>
 </article>"""
@@ -429,7 +430,7 @@ def build_legal():
 <p><b>What we collect:</b> if you join our email list or send an enquiry, we store the details you give us (such as your name, email address and the task you describe).</p>
 <p><b>Why:</b> to send you the emails you asked for, or to respond to your enquiry (legal basis: your consent and our legitimate interest in answering you). For build enquiries we may introduce you to a vetted partner, such as Digital One Agency; we only share your contact details with your agreement.</p>
 <p><b>Who processes it:</b> email sign-ups and enquiries are stored with our email provider, systeme.io. The site is hosted on Cloudflare. Some of these providers may process data outside your country under their own safeguards.</p>
-<p><b>Analytics:</b> we use Cloudflare Web Analytics, which counts visits without cookies and without tracking you across sites. When you click a partner link we count the click (the date, which link and which page of this site it was on). We do not store your IP address or anything that identifies you.</p>
+<p><b>Analytics:</b> we use Cloudflare Web Analytics, which counts visits without cookies and without tracking you across sites. When you click a partner link we count the click (the date, which link and which page of this site it was on). We do not store your IP address or anything that identifies you. On the quote follow-up writer, what you type stays in your browser; we only count how many times its button is pressed each day.</p>
 <p><b>How long:</b> we keep your details until you unsubscribe or ask us to delete them.</p>
 <p><b>Your rights:</b> you can unsubscribe at any time from any email, and ask us to see, correct or delete your data by emailing hello@understandaiwithme.com. If you are in the UK or EU you can also complain to your data protection authority (in the UK, the ICO).</p>
 <p>This site does not use advertising cookies. Affiliate partners may set their own cookies when you click through to their sites.</p></section>"""
@@ -550,15 +551,96 @@ def build_tools():
                       "Free quiz for small businesses: get an AI readiness score and the one practical next step that fits your business.",
                       quiz_body, [app("AI readiness quiz", "Score how ready your business is to use AI and get one practical next step.", "/tools/ai-readiness-quiz/"), crumbs(("Free tools", "/tools/"), ("AI readiness quiz", "/tools/ai-readiness-quiz/"))],
                       extra='<script src="/tools.js?v=' + VERSION + '" defer></script>'))
+    paths.append(build_quote_tool())
 
     index = """<section class="hero narrow"><div class="wrap"><p class="eyebrow">Free tools</p><h1>Free tools to find your time back</h1><p class="lead">Quick, private, no sign-up. Everything runs in your browser.</p></div></section>
 <section class="wrap narrow"><div class="tools">
+<a class="tool-card" href="/tools/quote-follow-up/"><span class="kicker">New &middot; Writer</span><h3>Quote follow-up writer</h3><p>Sent a quote and heard nothing? Get three ready-to-send messages: with the quote, day 3 and a polite last note.</p><span class="go">Write my messages &rarr;</span></a>
 <a class="tool-card" href="/tools/admin-time-calculator/"><span class="kicker">Calculator</span><h3>Admin time calculator</h3><p>See how many hours and how much money admin costs you each year, and which task to fix first.</p><span class="go">Work it out &rarr;</span></a>
 <a class="tool-card" href="/tools/ai-readiness-quiz/"><span class="kicker">Quiz</span><h3>Is your business ready for AI?</h3><p>A readiness score and the one next step that makes sense for you.</p><span class="go">Take the quiz &rarr;</span></a>
 <a class="tool-card" href="/recommended-tools/"><span class="kicker">Shortlist</span><h3>Recommended tools</h3><p>One tool or partner per job: AI, marketing, money and done-for-you builds.</p><span class="go">See the list &rarr;</span></a>
 </div></section>"""
-    paths.append(page("/tools/", "Free tools for small business admin | UnderstandAIwithMe", "Free, private tools for small businesses: an admin time calculator and an AI readiness quiz.", index, crumbs(("Free tools", "/tools/"))))
+    paths.append(page("/tools/", "Free tools for small business admin | UnderstandAIwithMe", "Free, private tools for small businesses: a quote follow-up writer for tradespeople, an admin time calculator and an AI readiness quiz.", index, crumbs(("Free tools", "/tools/"))))
     return paths
+
+
+QF_PATH = "/tools/quote-follow-up/"
+
+
+def build_quote_tool():
+    """Quote follow-up writer (19 Dec 2026, Owner approved; thread "Build the free quote follow-up
+    writer tool"). Three ready-to-send messages (with the quote, day 3, day 7 or 10) filled in from
+    tried wording in the browser (assets/quote-follow-up.js). No AI call, no sign-up, nothing typed
+    leaves the browser; /api/tool-use counts button presses only. Soft next step: the free fix
+    email, then the Trade Admin Setup via /go/setup?src=tool."""
+    mail = "hello@understandaiwithme.com"
+    st = CFG.get("setup", {})
+    price, later = e(st.get("price", "£97")), e(st.get("later_price", "£197"))
+    msg = lambda i: f'''<div class="qf-msg" data-msg="{i}"><h3 data-when></h3><p class="subj" data-subject hidden></p>
+<textarea aria-label="Message {i + 1}, edit it if you like" rows="5"></textarea>
+<div class="acts"><button class="btn" type="button" data-copy>Copy</button><a class="btn ghost" href="#" data-open>Open in WhatsApp</a><span class="count" data-count></span></div></div>'''
+    body = f"""<section class="hero narrow"><div class="wrap">
+<p class="eyebrow"><a href="/tools/">Free tools</a> &middot; For UK tradespeople</p>
+<h1>Quote follow-up writer</h1>
+<p class="lead">Sent a quote and heard nothing? Type the job and price, pick a tone, and get three ready-to-send messages: one to go with the quote, a day 3 check-in and a polite last note. Free, no sign-up, and nothing you type leaves your phone.</p>
+</div></section>
+<section class="wrap narrow">
+<form id="qf" class="tool qf" novalidate>
+<div class="field"><label for="qf-job">What's the job?<span class="hint">A few words, as you'd say it to the customer. For example: new combi boiler, back door replacement, rewire of a 3-bed house.</span></label>
+<input id="qf-job" name="job" type="text" maxlength="80" autocomplete="off" placeholder="e.g. bathroom refit">
+<p class="err" id="qf-job-err" hidden>Add the job first, then press the button again.</p></div>
+<div class="field"><details><summary>Got the quote written already? Paste it and we'll pick out the total</summary>
+<label for="qf-paste" class="hint" style="margin-top:8px;font-weight:400;font-size:14px">Paste the quote text. It stays on this page: only the &pound; total is used. Leave out names and addresses anyway.</label>
+<textarea id="qf-paste" name="paste" rows="4" placeholder="Paste your quote here"></textarea><p class="note" id="qf-paste-note" aria-live="polite"></p></details></div>
+<div class="field"><label for="qf-price">Price<span class="hint">Optional. e.g. 2450 or &pound;2,450 inc VAT</span></label><input id="qf-price" name="price" type="text" maxlength="40" autocomplete="off" inputmode="text" placeholder="e.g. 2450"></div>
+<div class="field"><label for="qf-add">Anything to add in the day 3 message?<span class="hint">Optional, and only if it's true. For example: the grey finish is no extra cost, or I can start the week of 11 January.</span></label><input id="qf-add" name="add" type="text" maxlength="140" autocomplete="off" placeholder="e.g. the grey finish is no extra cost"></div>
+<div class="two">
+<div class="field"><label for="qf-name">Customer's first name<span class="hint">Optional. Stays on this page; leave blank for [name]</span></label><input id="qf-name" name="name" type="text" maxlength="40" autocomplete="off" placeholder="[name]"></div>
+<div class="field"><label for="qf-sign">Sign off as<span class="hint">Optional. Your first name or business name</span></label><input id="qf-sign" name="sign" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Dan, DJ Plumbing"></div>
+</div>
+<fieldset><legend>Tone</legend><div class="chips">
+<label><input type="radio" name="tone" value="friendly" checked> Friendly</label>
+<label><input type="radio" name="tone" value="direct"> Short and direct</label>
+<label><input type="radio" name="tone" value="formal"> Formal</label></div></fieldset>
+<fieldset><legend>How do you send quotes?</legend><div class="chips">
+<label><input type="radio" name="channel" value="text" checked> Text or WhatsApp</label>
+<label><input type="radio" name="channel" value="email"> Email</label></div></fieldset>
+<div class="field"><label class="check"><input type="checkbox" name="big"> <span>Big job (people often compare a few quotes): send the last note on day 10 instead of day 7</span></label></div>
+<button class="btn" type="submit" style="margin-top:14px">Write my messages</button>
+<div id="qf-out" class="result hidden" aria-live="polite">
+<p style="margin-top:0">Here are your three messages. Edit any word, then copy and send.</p>
+{msg(0)}{msg(1)}{msg(2)}
+<div class="qf-tools"><button class="btn ghost" type="button" id="qf-again">Another wording</button><a class="btn ghost" href="#" id="qf-ics">Add both reminders to my calendar</a></div>
+<p class="small" style="color:rgba(255,255,255,.75)"><b>Your check before sending:</b> the price, the job name and any date are right, and nothing promises what you can&rsquo;t do. The moment they reply, stop the follow-ups and answer them yourself.</p>
+<div class="qf-habit"><p style="margin:0;color:#fff"><b>One habit that makes this work:</b> after you send a quote, set a phone reminder for day 3 and day <span data-o="lastday2">7</span>. Do it now for the last quote that went quiet.</p></div>
+<div class="card signup" style="margin-top:18px;color:var(--ink)"><p class="eyebrow">Rather not write any of this yourself?</p><h3>Every customer message, written for your trade</h3><p>Writing customer texts in the van at 9pm? We write the whole set for your trade once: quote chasers, payment reminders, review replies and your Google profile text. You answer 12 questions once, and it arrives by email within 5 working days.</p><a class="btn" href="{go_path('setup', 'tool')}">See the Trade Admin Setup</a><p class="small">{price} for the first 5 tradespeople, then {later}. One-off, 14-day money back. Not ready? Email your own after-quote text to <a href="mailto:{mail}?subject=FIX" style="color:var(--teal)">{mail}</a> with FIX in the subject and we&rsquo;ll rewrite it free within one working day.</p></div>
+</div>
+</form>
+<h2>How the three messages work</h2>
+<ol class="tips">
+<li><b>With the quote (today):</b> thank them, give the total and make it easy to ask questions.</li>
+<li><b>Day 3:</b> check the quote arrived, or answer something they asked. Never just &ldquo;following up&rdquo;.</li>
+<li><b>Day 7 (day 10 for a big job):</b> one last note that makes &ldquo;no thanks&rdquo; easy to say. Then stop.</li>
+</ol>
+<p>A quote that goes quiet is often not a no. It&rsquo;s a busy customer who forgot. A short, polite reminder is service, not pressure, as long as it names the job, has no fake deadlines and stops the moment they reply. Our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> explains the timing, shows a pushy message next to a good one, and sets up a free automatic version by email.</p>
+<h2>Questions</h2>
+<h3>Is this AI?</h3>
+<p>No AI runs on this page. It fills your details into tried wording from our guide and the messages we rewrite for tradespeople, so it&rsquo;s instant and works on a phone with a weak signal. Want AI to go further? The prompt in the <a href="/guides/quote-follow-up-system-for-tradespeople/">guide</a> writes it in your own voice.</p>
+<h3>Do you keep what I type?</h3>
+<p>No. Everything stays in your browser and is gone when you close the page. We only count how many times the button is pressed each day, as a number, so we know if the tool is worth improving.</p>
+<h3>Text or email?</h3>
+<p>Send it the way you sent the quote. Pick Email and you also get a subject line for each message; &ldquo;Open in email&rdquo; starts a new email with the text filled in.</p>
+<h3>Does the calendar button work on my phone?</h3>
+<p>It downloads a small calendar file with two reminders (day 3 and the last note), each with the message inside. On an iPhone, tap it to add both to Calendar. On Android, open it with your calendar app.</p>
+</section>"""
+    app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Quote follow-up writer",
+           "description": "Free tool for UK tradespeople: three ready-to-send quote follow-up messages (with the quote, day 3, day 7) in your tone.",
+           "url": URL + QF_PATH, "applicationCategory": "BusinessApplication", "operatingSystem": "Any",
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}}
+    return page(QF_PATH, "Quote Follow-Up Message Writer for Tradespeople (Free) | UnderstandAIwithMe",
+                "Free quote follow-up writer for UK tradespeople: type the job and price, pick a tone, get three ready-to-send messages (with the quote, day 3, day 7). No sign-up.",
+                body, [app, crumbs(("Free tools", "/tools/"), ("Quote follow-up writer", QF_PATH))],
+                extra='<script src="/quote-follow-up.js?v=' + VERSION + '" defer></script>')
 
 
 def build_recommended():
@@ -719,7 +801,7 @@ def build_setup():
 <h2>If nothing changes, and after</h2>
 <p>Carry on as now and the same texts get written from scratch, late, or not at all. With the set, the next quiet quote, late payer or new review takes a minute: open your notes, copy, send.</p>
 {cta}
-<div class="card signup" id="free-fix"><p class="eyebrow">Not sure yet? Start free</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back.</p></div>
+<div class="card signup" id="free-fix"><p class="eyebrow">Not sure yet? Start free</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back. Want them right now instead? Try the <a href="/tools/quote-follow-up/">free quote follow-up writer</a>.</p></div>
 <h2>Questions people ask</h2>
 <h3>Will it sound like me?</h3>
 <p>You tell us your tone in the questions (formal or friendly) and paste in a message you already send. We write to match it. Change any word you like: it&rsquo;s yours.</p>
@@ -734,7 +816,7 @@ def build_setup():
 <h3>What if it&rsquo;s not for me?</h3>
 <p>Email {mail} within 14 days and you get a full refund. No questions, no forms.</p>
 <h2>Honest small print</h2>
-<p>You get written messages and text to paste in yourself. We never log in to your accounts or hold your customers&rsquo; details, and we can&rsquo;t promise more jobs or a higher Google ranking: nobody honestly can. Nothing here is tax, legal or financial advice. Prefer to do it yourself? Our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> and the <a href="/packs/">&pound;1 prompt packs</a> cover part of it.</p>
+<p>You get written messages and text to paste in yourself. We never log in to your accounts or hold your customers&rsquo; details, and we can&rsquo;t promise more jobs or a higher Google ranking: nobody honestly can. Nothing here is tax, legal or financial advice. Prefer to do it yourself? The <a href="/tools/quote-follow-up/">free quote follow-up writer</a> does the quote chasers in a minute, and our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> and the <a href="/packs/">&pound;1 prompt packs</a> cover part of it.</p>
 </article>"""
     return [page(SETUP_PATH, "Trade Admin Setup: every customer message, done for you | UnderstandAIwithMe",
                  "For UK sole-trader tradespeople: free rewrite of your after-quote text, or the full set of quote, chaser, payment, review and Google profile messages written for your trade.", body,

@@ -54,3 +54,13 @@ Every partner link on the site points to `/go/<slug>` instead of the raw affilia
 ## Own product: the Self Assessment Kit (14 Dec 2026)
 
 `site.json` → `kit` controls our own £7 spreadsheet kit. While `kit.checkout_url` is empty nothing is built or shown. Paste the Systeme.io order-form URL there and run `python3 build.py`: that builds `/kit/self-assessment/` (sales page, in the sitemap) and adds a small kit card above the email card on the guides listed in `kit.guides` and on the countdown page. The product file itself lives in the project folder (`products/sa-kit/`), not in this repo.
+
+## Quote follow-up writer (/tools/quote-follow-up/, 19 Dec 2026)
+
+Free tool for UK tradespeople: type the job and price (or paste the quote to pick out the total), pick a tone and text/email, and get three ready-to-send messages: with the quote, day 3, and day 7 (day 10 for a big job). Built by `build_quote_tool()` in `build.py`; the wording lives in `assets/quote-follow-up.js`.
+
+- No AI call, no API key, no sign-up: tried wording is filled in inside the browser, so it is free to run and nothing typed leaves the page. "Another wording" swaps between two versions per tone.
+- Extras: Copy, Open in WhatsApp / Open in email (subject filled in), and a calendar file with the day 3 and last-note reminders (made in the browser).
+- Next step on the result: `/go/setup?src=tool` (Trade Admin Setup) plus the free FIX email. Clicks show under channel `tool`.
+- Use count: the first press of "Write my messages" per page load sends `{"tool":"quote-follow-up"}` to `functions/api/tool-use.js`, which adds 1 to `date|tool-quote-follow-up|use|-` in the CLICKS KV (bots and scripts go to `...|bot|-`). Nothing typed is sent. The Monday check reads these keys with the /go/ clicks.
+- Linked from: /tools/, the home page tools section, the footer, every guide's footer line, the quote follow-up guide and /setup/.
