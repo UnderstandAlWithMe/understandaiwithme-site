@@ -678,8 +678,8 @@ def build_setup():
         cta = f'<p class="small">Opening in January: {price} for the first 5 tradespeople (in return for honest feedback), then {later}, one-off, 14-day money back. Want first look? Email <a href="mailto:{mail}?subject=SETUP">{mail}</a> with SETUP in the subject.</p>'
     body = f"""<article class="wrap narrow guide" style="padding-top:44px">
 <p class="eyebrow">For UK sole-trader tradespeople</p>
-<h1>Your customer messages, written for you</h1>
-<p class="lead">The text after a quote. The chase when it goes quiet. The polite &ldquo;your invoice is overdue&rdquo;. The reply to a one-star review. You write them in the van at 9pm, and they cost you jobs. We write the whole set once, for your trade, in your voice.</p>
+<h1>Skip the writing: every customer message, done for you</h1>
+<p class="lead">We write the whole set once, for your trade, in your voice, so you copy and send instead of staring at a blank text in the van at 9pm. The message after a quote. The chase when it goes quiet. The polite &ldquo;your invoice is overdue&rdquo;. The reply to a one-star review.</p>
 <div class="card signup" id="free-fix"><p class="eyebrow">Free, start here</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back.</p></div>
 <h2>The full Trade Admin Setup</h2>
 <p>One document, written for your trade and your area from 12 quick questions, emailed within 5 working days:</p>
@@ -697,7 +697,7 @@ def build_setup():
 <h2>Honest small print</h2>
 <p>You get written messages and text to paste in yourself. We never log in to your accounts or hold your customers&rsquo; details, and we can&rsquo;t promise more jobs or a higher Google ranking: nobody honestly can. Nothing here is tax, legal or financial advice. Prefer to do it yourself? Our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> and the <a href="/packs/">&pound;1 prompt packs</a> cover part of it.</p>
 </article>"""
-    return [page(SETUP_PATH, "Trade Admin Setup: customer messages written for your trade | UnderstandAIwithMe",
+    return [page(SETUP_PATH, "Trade Admin Setup: every customer message, done for you | UnderstandAIwithMe",
                  "For UK sole-trader tradespeople: free rewrite of your after-quote text, or the full set of quote, chaser, payment, review and Google profile messages written for your trade.", body,
                  [crumbs(("Trade Admin Setup", SETUP_PATH))])]
 
