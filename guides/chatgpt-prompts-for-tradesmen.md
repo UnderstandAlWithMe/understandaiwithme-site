@@ -17,6 +17,8 @@ The ideas run as a short daily video series too, "Day N of 100", on TikTok and F
 
 One rule for every idea: never paste in a customer's full name, address or phone number unless you need to. Give AI only what the job needs.
 
+**Short on time? Say the outcome and let AI ask you.** You don't need a long, perfect prompt. Say what you want in one line, then add: "Ask me what you need to know first, one question at a time, with A, B and C options." For example: "I'm a handyman in the UK. I want a simple price list for my small jobs. Ask me 5 questions first, one at a time, each with A, B and C options." You tap answers instead of typing an essay, and the draft fits your business. The prices and promises in it are still yours to check.
+
 Want the ideas working together? Our free setup guide, [six free AI employees for a one-person trade business](/guides/six-ai-employees-for-tradespeople/), puts five of them into a daily routine where you approve every message.
 
 ## Days 1 to 14
