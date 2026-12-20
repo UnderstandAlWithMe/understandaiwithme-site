@@ -64,3 +64,7 @@ Free tool for UK tradespeople: type the job and price (or paste the quote to pic
 - Next step on the result: `/go/setup?src=tool` (Trade Admin Setup) plus the free FIX email. Clicks show under channel `tool`.
 - Use count: the first press of "Write my messages" per page load sends `{"tool":"quote-follow-up"}` to `functions/api/tool-use.js`, which adds 1 to `date|tool-quote-follow-up|use|-` in the CLICKS KV (bots and scripts go to `...|bot|-`). Nothing typed is sent. The Monday check reads these keys with the /go/ clicks.
 - Linked from: /tools/, the home page tools section, the footer, every guide's footer line, the quote follow-up guide and /setup/.
+
+## Free fix page and cards (/free-fix/, 20 Dec 2026)
+
+The free fix (email your after-quote text to hello@ with FIX in the subject, rewritten within a working day) is the lead offer for the Trade Admin Setup. `build_free_fix()` builds `/free-fix/` (a short URL to say in videos and posts: link it as `/free-fix/?src=<channel>`), and `fix_card()` puts the same offer on every guide, the countdown page and /setup/. The "Email us your text" button opens the visitor's email with the subject and questions already filled in; "Copy our email address" is the fallback for in-app browsers that can't open a mail app. `assets/free-fix.js` counts one button press per page load in KV as `date|tool-free-fix|use|<src>` (src = the page's `?src=` channel, else where the button sits: guide, countdown, setup, page). Nothing typed is read or sent.
