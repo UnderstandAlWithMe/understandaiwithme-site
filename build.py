@@ -786,8 +786,8 @@ def fix_buttons(where):
             f'<button type="button" class="btn ghost" data-copy="{FIX_MAIL}" data-where="{where}" hidden>Copy our email address</button>')
 
 
-def fix_card(where, eyebrow="Free, by a real reply"):
-    return f'''<div class="card signup fix-card" id="free-fix"><p class="eyebrow">{eyebrow}</p><h3>Quote gone quiet? Send us the text you sent.</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Leave out customer names, addresses and phone numbers.</p>{fix_buttons(where)}<p class="small">No list and no sales emails unless you ask. We draft with AI and check every message before it goes back. <a href="{FIX_PATH}">How the free fix works</a>.</p></div>'''
+def fix_card(where, eyebrow="Free, by email"):
+    return f'''<div class="card signup fix-card" id="free-fix"><p class="eyebrow">{eyebrow}</p><h3>Quote gone quiet? Send us the text you sent.</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Leave out customer names, addresses and phone numbers.</p>{fix_buttons(where)}<p class="small">No mailing list. We draft with AI and check it against what you sent before it goes back; one line at the end mentions our paid setup, nothing after. <a href="{FIX_PATH}">How the free fix works</a>.</p></div>'''
 
 
 FIX_JS = '<script src="/free-fix.js?v=' + VERSION + '" defer></script>'
@@ -816,8 +816,8 @@ def build_free_fix():
 <h2>Why free?</h2>
 <p>Because it&rsquo;s the fastest way to show you what we do. If you like it, we also write the whole set of customer messages for your trade (quote chasers, payment reminders, review replies, Google profile text) as the <a href="{SETUP_PATH}">Trade Admin Setup</a>. You&rsquo;ll hear about it once, at the end of your reply, and never again unless you ask.</p>
 <h2>Questions</h2>
-<h3>Is a person involved?</h3>
-<p>We draft with AI, then check every message against what you sent before it goes back. You get a real email reply, not an automated one.</p>
+<h3>Is it written by AI?</h3>
+<p>Drafted with AI, then checked against what you sent before it goes back. It arrives as a normal email reply from {FIX_MAIL}, written for your message, not a template.</p>
 <h3>What happens to my message?</h3>
 <p>We use it only to write your reply. We don&rsquo;t add you to a mailing list or share it. See <a href="/privacy/">Privacy</a>.</p>
 <h3>Want it right now instead?</h3>
