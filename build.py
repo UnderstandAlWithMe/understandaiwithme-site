@@ -7,6 +7,7 @@ import html
 import json
 import re
 import shutil
+from urllib.parse import quote
 from datetime import date
 from pathlib import Path
 
@@ -390,7 +391,8 @@ def build_guides():
 <p class="meta">By <a href="/about/">Constantin</a> &middot; {e(d)} &middot; {mins} min read</p>
 {video_block(meta)}
 {md_to_html(md)}
-{(kit_card() + chr(10)) if kit_live() and slug in CFG.get('kit', {}).get('guides', []) else ''}{signup_card()}
+{(kit_card() + chr(10)) if kit_live() and slug in CFG.get('kit', {}).get('guides', []) else ''}{fix_card('guide')}
+{signup_card()}
 {cta}
 {pack_card(slug)}<p class="small">Quote gone quiet? The <a href="/tools/quote-follow-up/">free quote follow-up writer</a> gives you three ready-to-send messages in a minute. Want numbers for your own business? Try the <a href="/tools/admin-time-calculator/">admin time calculator</a> or the <a href="/tools/ai-readiness-quiz/">AI readiness quiz</a>.</p>
 <h2>More guides</h2>
@@ -411,7 +413,7 @@ def build_guides():
             },
             crumbs(("Guides", "/guides/"), (meta["title"], f"/guides/{slug}/")),
         ]
-        paths.append(page(f"/guides/{slug}/", meta["title"] + " | UnderstandAIwithMe", meta.get("description", ""), body, schema, og_type="article"))
+        paths.append(page(f"/guides/{slug}/", meta["title"] + " | UnderstandAIwithMe", meta.get("description", ""), body, schema, og_type="article", extra=FIX_JS))
     items = "".join(
         f'<li><a class="g" href="/guides/{s}/"><b>{e(mt["title"])}</b><span>{e(mt.get("description",""))} &middot; {e(d)}</span></a></li>'
         for d, s, mt, _ in GUIDES
@@ -613,7 +615,7 @@ def build_quote_tool():
 <div class="qf-tools"><button class="btn ghost" type="button" id="qf-again">Another wording</button><a class="btn ghost" href="#" id="qf-ics">Add both reminders to my calendar</a></div>
 <p class="small" style="color:rgba(255,255,255,.75)"><b>Your check before sending:</b> the price, the job name and any date are right, and nothing promises what you can&rsquo;t do. The moment they reply, stop the follow-ups and answer them yourself.</p>
 <div class="qf-habit"><p style="margin:0;color:#fff"><b>One habit that makes this work:</b> after you send a quote, set a phone reminder for day 3 and day <span data-o="lastday2">7</span>. Do it now for the last quote that went quiet.</p></div>
-<div class="card signup" style="margin-top:18px;color:var(--ink)"><p class="eyebrow">Rather not write any of this yourself?</p><h3>Every customer message, written for your trade</h3><p>Writing customer texts in the van at 9pm? We write the whole set for your trade once: quote chasers, payment reminders, review replies and your Google profile text. You answer 12 questions once, and it arrives by email within 5 working days.</p><a class="btn" href="{go_path('setup', 'tool')}">See the Trade Admin Setup</a><p class="small">{price} for the first 5 tradespeople, then {later}. One-off, 14-day money back. Not ready? Email your own after-quote text to <a href="mailto:{mail}?subject=FIX" style="color:var(--teal)">{mail}</a> with FIX in the subject and we&rsquo;ll rewrite it free within one working day.</p></div>
+<div class="card signup" style="margin-top:18px;color:var(--ink)"><p class="eyebrow">Rather not write any of this yourself?</p><h3>Every customer message, written for your trade</h3><p>Writing customer texts in the van at 9pm? We write the whole set for your trade once: quote chasers, payment reminders, review replies and your Google profile text. You answer 12 questions once, and it arrives by email within 5 working days.</p><a class="btn" href="{go_path('setup', 'tool')}">See the Trade Admin Setup</a><p class="small">{price} for the first 5 tradespeople, then {later}. One-off, 14-day money back. Not ready? Send us your own after-quote text and we&rsquo;ll <a href="{FIX_PATH}" style="color:var(--teal)">rewrite it free</a> within one working day.</p></div>
 </div>
 </form>
 <h2>How the three messages work</h2>
@@ -757,6 +759,75 @@ def build_kit():
 SETUP_PATH = "/setup/"
 
 
+# ---- Free fix (20 Dec 2026, thread "Push the best growth ideas forward") ----
+# The free fix (email your after-quote text, get it rewritten within a working day) is the lead
+# magnet for the £10k plan (ceo-notes/10k-plan.md), and nobody had asked for one by 20 Dec. Fixes
+# from $100M Leads / Atomic Habits (make it easy): one short page to say out loud in videos
+# (/free-fix/), an email that opens already filled in, a copy-the-address fallback for in-app
+# browsers, the card on every guide, and each button press counted by source in KV
+# (date|tool-free-fix|use|<src>) so the Monday check can see intent, not just requests.
+FIX_PATH = "/free-fix/"
+FIX_MAIL = "hello@understandaiwithme.com"
+FIX_BODY = (
+    "Hi, here is the text I send after a quote. Please rewrite it and add two follow-ups.\n\n"
+    "My trade: \n"
+    "Text or email: \n\n"
+    "My message (no customer names, addresses or phone numbers):\n\n\n\n"
+    "What usually happens after I send it: \n"
+)
+
+
+def fix_mailto():
+    return f"mailto:{FIX_MAIL}?subject=FIX&body={quote(FIX_BODY)}"
+
+
+def fix_buttons(where):
+    return (f'<a class="btn" href="{e(fix_mailto())}" data-fix="{where}">Email us your text</a> '
+            f'<button type="button" class="btn ghost" data-copy="{FIX_MAIL}" data-where="{where}" hidden>Copy our email address</button>')
+
+
+def fix_card(where, eyebrow="Free, by email"):
+    return f'''<div class="card signup fix-card" id="free-fix"><p class="eyebrow">{eyebrow}</p><h3>Quote gone quiet? Send us the text you sent.</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Leave out customer names, addresses and phone numbers.</p>{fix_buttons(where)}<p class="small">No mailing list. We draft with AI and check it against what you sent before it goes back; one line at the end mentions our paid setup, nothing after. <a href="{FIX_PATH}">How the free fix works</a>.</p></div>'''
+
+
+FIX_JS = '<script src="/free-fix.js?v=' + VERSION + '" defer></script>'
+
+
+def build_free_fix():
+    body = f"""<article class="wrap narrow guide" style="padding-top:44px">
+<p class="eyebrow">Free for UK tradespeople</p>
+<h1>Send us your after-quote text. We&rsquo;ll make it the one they answer.</h1>
+<p class="lead">You priced the job, sent the quote, and heard nothing. Send us the message you sent with it. We rewrite it and add two polite follow-ups, free, by email within one working day.</p>
+<p>{fix_buttons("page")}</p>
+<p class="small">Email <b>{FIX_MAIL}</b> with <b>FIX</b> in the subject. The button opens your email with the questions already filled in.</p>
+<h2>How it works</h2>
+<ol>
+<li><b>Paste your message.</b> The text or email you send with a quote, as it is. Two minutes.</li>
+<li><b>We rewrite it.</b> Clearer, friendlier, and easy to say yes (or no) to, plus a day-3 and a day-7 follow-up.</li>
+<li><b>Copy, paste, send.</b> Save them on your phone for the next quote.</li>
+</ol>
+<h2>What we need from you</h2>
+<ul>
+<li>Your trade (plumber, sparky, builder, decorator...).</li>
+<li>Whether you send it by text or email.</li>
+<li>The message itself, with no customer names, addresses or phone numbers.</li>
+<li>What usually happens after you send it (silence, &ldquo;we&rsquo;ll let you know&rdquo;, haggling).</li>
+</ul>
+<h2>Why free?</h2>
+<p>Because it&rsquo;s the fastest way to show you what we do. If you like it, we also write the whole set of customer messages for your trade (quote chasers, payment reminders, review replies, Google profile text) as the <a href="{SETUP_PATH}">Trade Admin Setup</a>. You&rsquo;ll hear about it once, at the end of your reply, and never again unless you ask.</p>
+<h2>Questions</h2>
+<h3>Is it written by AI?</h3>
+<p>Drafted with AI, then checked against what you sent before it goes back. It arrives as a normal email reply from {FIX_MAIL}, written for your message, not a template.</p>
+<h3>What happens to my message?</h3>
+<p>We use it only to write your reply. We don&rsquo;t add you to a mailing list or share it. See <a href="/privacy/">Privacy</a>.</p>
+<h3>Want it right now instead?</h3>
+<p>The <a href="/tools/quote-follow-up/">free quote follow-up writer</a> gives you three ready-to-send messages in a minute, in your browser.</p>
+</article>"""
+    return [page(FIX_PATH, "Free fix: we rewrite your after-quote text | UnderstandAIwithMe",
+                 "UK tradespeople: send us the text you send after a quote and we rewrite it free, plus two polite follow-ups, within one working day.",
+                 body, [crumbs(("Free fix", FIX_PATH))], extra=FIX_JS)]
+
+
 def build_setup():
     """Trade Admin Setup page (15 Dec 2026, Owner approved via card; plan ceo-notes/10k-plan.md).
     The free fix (email FIX to hello@) is live, so the page is always built. The paid button only
@@ -801,7 +872,7 @@ def build_setup():
 <h2>If nothing changes, and after</h2>
 <p>Carry on as now and the same texts get written from scratch, late, or not at all. With the set, the next quiet quote, late payer or new review takes a minute: open your notes, copy, send.</p>
 {cta}
-<div class="card signup" id="free-fix"><p class="eyebrow">Not sure yet? Start free</p><h3>Send us the text you send after a quote</h3><p>We&rsquo;ll rewrite it free, plus two polite follow-ups, and email them back within one working day. Email it to <a href="mailto:{mail}?subject=FIX">{mail}</a> with <b>FIX</b> in the subject. Leave out names, addresses and phone numbers.</p><a class="btn" href="mailto:{mail}?subject=FIX">Email us your text</a><p class="small">No list, no follow-up sales emails unless you ask. We use AI to draft and check every message before it goes back. Want them right now instead? Try the <a href="/tools/quote-follow-up/">free quote follow-up writer</a>.</p></div>
+{fix_card('setup', 'Not sure yet? Start free')}
 <h2>Questions people ask</h2>
 <h3>Will it sound like me?</h3>
 <p>You tell us your tone in the questions (formal or friendly) and paste in a message you already send. We write to match it. Change any word you like: it&rsquo;s yours.</p>
@@ -820,7 +891,7 @@ def build_setup():
 </article>"""
     return [page(SETUP_PATH, "Trade Admin Setup: every customer message, done for you | UnderstandAIwithMe",
                  "For UK sole-trader tradespeople: free rewrite of your after-quote text, or the full set of quote, chaser, payment, review and Google profile messages written for your trade.", body,
-                 [crumbs(("Trade Admin Setup", SETUP_PATH))])]
+                 [crumbs(("Trade Admin Setup", SETUP_PATH))], extra=FIX_JS)]
 
 
 CHECKLIST_PATH = "/free/ai-visibility-checklist/"
@@ -868,7 +939,8 @@ def build_countdown():
 <p><em>We are not financial advisers. This page explains the UK rules and a plan; it is not tax advice. Check GOV.UK for your own situation.</em></p>
 <p><em>Disclosure: this page contains an affiliate link. If you sign up through it, we may earn a commission at no extra cost to you. See our <a href="/disclosure/">disclosure</a>.</em></p>
 {html_body}
-{(kit_card() + chr(10)) if kit_live() else ''}{signup_card()}
+{(kit_card() + chr(10)) if kit_live() else ''}{fix_card('countdown')}
+{signup_card()}
 <p class="small">How many hours does your admin take now? The free <a href="/tools/admin-time-calculator/">admin time calculator</a> shows it in two minutes.</p>
 </article>"""
     schema = [
@@ -885,7 +957,7 @@ def build_countdown():
         },
         crumbs(("Self Assessment countdown", COUNTDOWN_PATH)),
     ]
-    return [page(COUNTDOWN_PATH, meta["title"] + " | UnderstandAIwithMe", meta.get("description", ""), body, schema, og_type="article")]
+    return [page(COUNTDOWN_PATH, meta["title"] + " | UnderstandAIwithMe", meta.get("description", ""), body, schema, og_type="article", extra=FIX_JS)]
 
 
 def build_checklist():
@@ -1029,7 +1101,7 @@ def main():
         if f.is_file():
             shutil.copy(f, OUT / f.name)
     load_guides()
-    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit() + build_setup()
+    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit() + build_setup() + build_free_fix()
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     paths += build_packs()  # £1 prompt packs, only once a checkout_url is set
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
