@@ -48,7 +48,7 @@ For illustration only, adapt it to your facts: *"Some expense receipts for 2025-
 
 ## The fallback for small side income: the £1,000 trading allowance
 
-For a side line with very few costs, you can take the £1,000 trading allowance instead of claiming expenses, so missing cost receipts stop mattering. It's one or the other, and you still need income records. For a full-time trade with a van and materials, real costs are usually higher.
+For a side line with very few costs, you can take the £1,000 trading allowance instead of claiming expenses, so missing cost receipts stop mattering. It's one or the other, and you still need income records. For a full-time trade with a van and materials, real costs are usually higher. The government plans to raise this allowance to £3,000 from 6 April 2027; it doesn't change the 2025-26 return. Our guide [do I need to register as self-employed](/guides/do-i-need-to-register-as-self-employed/) explains the change.
 
 ## When to hand it over
 

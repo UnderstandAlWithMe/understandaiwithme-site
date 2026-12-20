@@ -54,6 +54,8 @@ In your first year, the first 31 January bill usually includes the year's tax **
 
 So in year one, aim for a pot of about **one and a half times** the pot rule figure by your first January. Our guide to [payments on account in your first year](/guides/payments-on-account-first-tax-bill/) shows the full timeline and when they don't apply (for example, a bill under £1,000).
 
+Just started and not registered yet? Check [do I need to register as self-employed](/guides/do-i-need-to-register-as-self-employed/) first: registering online gets you your tax reference in about 10 days.
+
 ## How to set up a tax pot in five steps
 
 1. **Open a separate savings pot.** Many banking apps let you add a savings pot or a second account. A [business bank account](/guides/do-sole-traders-need-a-business-bank-account/) makes the money easier to see, but any separate pot works.
