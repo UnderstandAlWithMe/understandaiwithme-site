@@ -87,7 +87,7 @@ To see how much time chasing quotes and other admin costs you each week, try the
 
 ### How soon should you follow up on a quote?
 
-Send a thank-you straight away and the first check-in about three days later. That is soon enough that the job is still fresh, and long enough that the customer has had time to read the quote.
+Send a thank-you straight away and the first check-in about three days later. That is soon enough that the job is still fresh, and long enough that the customer has had time to read the quote. Finished the quote late at night? Our guide on [when to send a quote](/guides/when-to-send-a-quote/) shows how to reply fast with a holding text and send the prices after a morning check.
 
 ### How many times should you follow up on a quote?
 

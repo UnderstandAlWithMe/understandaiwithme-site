@@ -2,25 +2,25 @@
 title: Your First Tax Return by 31 January: What to Do This Week (UK)
 description: A week-by-week countdown to the 31 January 2027 Self Assessment deadline for UK sole traders and tradespeople: this week's checklist, the full plan and the free tools.
 deadline: 2027-01-31
-week_of: 2026-12-14
-updated: 2026-12-14
-checked: 6 December 2026
+week_of: 2026-12-21
+updated: 2026-12-21
+checked: 21 December 2026
 ---
-## This week: add up the money that came in
+## This week: gather the money that went out
 
-Week of 14 December 2026. Three jobs, about 30 minutes in total.
+Week of 21 December 2026. Three jobs, about 45 minutes in total, and a good one for a quiet day between Christmas jobs.
 
-- [ ] **Download your bank statements for 6 April 2025 to 5 April 2026.** That's the 2025 to 2026 tax year your return covers. Get them for every account a customer ever paid into, including a personal one, as PDF or spreadsheet files from your banking app.
-- [ ] **List every payment from a customer.** Bank transfers, card-reader payouts and any cash you paid in. Leave out money that isn't trade income, like transfers between your own accounts, refunds or loans. Business and personal mixed in one account? Our guide [do I need a business bank account?](/guides/do-sole-traders-need-a-business-bank-account/) shows how to tag them.
-- [ ] **Write down one total: your turnover.** That's the money in before any costs. It goes on your return, and it tells you if the £1,000 trading allowance could matter for a small side income: see our [5-minute check: do I need to register as self-employed?](/guides/do-i-need-to-register-as-self-employed/)
+- [ ] **Gather every business cost from 6 April 2025 to 5 April 2026.** Receipts, supplier invoices and your bank statements: materials, tools, fuel, van costs, phone, insurance, workwear and protective kit, trade subscriptions. Lost some or never kept them? [No receipts for your Self Assessment?](/guides/no-receipts-self-assessment/) shows how to rebuild the year from your bank statements.
+- [ ] **Pick your van method, then stick with it.** Either the actual costs (fuel, insurance, repairs) or GOV.UK's flat rate per business mile. For this return, the 2025 to 2026 tax year, the flat rate for cars and goods vehicles is **45p a mile** for the first 10,000 miles, then 25p. The 55p rate you may have seen starts from 6 April 2026, so it's for next year's return. Once you use the flat rate for a vehicle, you must keep using it for that vehicle. Our [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) guide explains both.
+- [ ] **Write down one rough total: your costs.** Turnover (last week's total) minus costs gives a first idea of your profit, and so of your tax. To see roughly what the bill could be, use the worked examples in [how much to put aside for tax](/guides/how-much-to-put-aside-for-tax-self-employed/).
 
-**AI tip for this week:** copy the payments-in column from your statement (no names, account numbers or addresses) into ChatGPT or Claude with this: *"These are money-in lines from my bank statement for a UK sole trader [your trade], 6 April 2025 to 5 April 2026. Group them by month, total each month and the year, and list separately any line that looks like a transfer between my own accounts, a refund or a loan, so I can check it. Don't give tax advice."* Then check the totals against your statements yourself: AI can add up wrongly, and you sign the return.
+**AI tip for this week:** copy the money-out lines from your statement (no names, account numbers or addresses) into ChatGPT or Claude with this: *"These are money-out lines from my bank statement for a UK sole trader [your trade], 6 April 2025 to 5 April 2026. Mark each line Business, Personal or Not sure, and total the Business lines by month. Don't guess: anything you can't tell goes under Not sure. Don't give tax advice."* Then go through the Not sure list yourself: you know which fuel was for work, AI doesn't.
 
 ## The whole plan, week by week
 
 - **7 December: where you stand.** Need to file? Find your UTR (the 10-digit number on HMRC letters) and sign in to your HMRC online account once.
-- **14 December: money in.** Bank statements, every customer payment, one turnover total. (This week's list above.)
-- **21 December: money out.** Gather receipts and costs: van, fuel, tools, materials, phone. Lost some or never kept them? [No receipts for your Self Assessment?](/guides/no-receipts-self-assessment/) shows how to rebuild the year from your bank statements.
+- **14 December: money in.** Bank statements, every customer payment, one turnover total. Business and personal money in one account? [Do I need a business bank account?](/guides/do-sole-traders-need-a-business-bank-account/) shows how to tag them.
+- **21 December: money out.** Gather receipts and costs: van, fuel, tools, materials, phone. (This week's list above.)
 - **28 December: sort it with AI.** Put every cost into HMRC's categories with one prompt: [use AI to categorise business expenses](/guides/use-ai-to-categorize-business-expenses/).
 - **4 January: DIY or get help?** Decide this week, while accountants still have room. Take our [5-minute check: do I need an accountant as a sole trader?](/guides/do-i-need-an-accountant-as-a-sole-trader/) and see [how to choose an accountant](/guides/how-to-choose-an-accountant-for-a-small-business/).
 - **11 January: fill in the return.** Online, section by section. You can save and come back. Our step-by-step: [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/).
@@ -41,7 +41,7 @@ Filing late starts with a £100 penalty, then £10 a day after three months (up 
 
 ## Rather hand it over?
 
-Doing your own return is fine for many simple first years, and every step above is free. It suits you less if you work under CIS, are VAT registered, have income from several places, or your records are a mess. If you'd rather someone else did it, [Caroola Accountancy](/go/caroola) is the UK online accountant we recommend for sole traders (affiliate link: we may earn a commission at no extra cost to you). Its pricing page (checked 6 December 2026) lists a sole trader plan at £28 + VAT a month for the first 12 months after a free first month, with Self Assessment filing included. Check the current terms before you sign up, and leave them time: accountants get busy in January.
+Doing your own return is fine for many simple first years, and every step above is free. It suits you less if you work under CIS, are VAT registered, have income from several places, or your records are a mess. If you'd rather someone else did it, [Caroola Accountancy](/go/caroola) is the UK online accountant we recommend for sole traders (affiliate link: we may earn a commission at no extra cost to you). Its pricing page (checked 19 December 2026) lists a sole trader plan at £28 + VAT a month for the first 12 months after a free first month, with Self Assessment filing included. Check the current terms before you sign up, and leave them time: accountants get busy in January.
 
 ## FAQ
 

@@ -64,7 +64,7 @@ Before you send it:
 2. **Set the price yourself.** AI should never decide what you charge.
 3. **Read it out loud.** If it sounds like a robot, ask the AI to make it "plainer" or "more like a text message".
 
-Repeating the customer's own words back is what makes the email feel personal. If you take bookings online, the end of this email is the best place for your link: our [salon booking system](/guides/salon-booking-system/) guide shows how to set one up. If the customer goes quiet after you quote, a [quote follow-up system](/guides/quote-follow-up-system-for-tradespeople/) sends polite reminders for you.
+Repeating the customer's own words back is what makes the email feel personal. If you take bookings online, the end of this email is the best place for your link: our [salon booking system](/guides/salon-booking-system/) guide shows how to set one up. Writing the quote late after a long day? See [when to send a quote](/guides/when-to-send-a-quote/) for a holding text and three checks before the prices go out. If the customer goes quiet after you quote, a [quote follow-up system](/guides/quote-follow-up-system-for-tradespeople/) sends polite reminders for you.
 
 ### Step 5: The privacy check most people skip
 
