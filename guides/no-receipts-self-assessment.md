@@ -3,6 +3,8 @@ title: No Receipts for Your Self Assessment? Rebuild the Year From Bank Statemen
 description: No receipts for your Self Assessment? What GOV.UK allows, how to rebuild a year from bank statements with free AI, and what to write on the return.
 date: 2026-12-12
 tile: receipts-and-expenses
+video: U3ebnqeteIY
+video_live: 2026-12-22T19:00:00Z
 ---
 *We are not financial advisers. This guide explains the UK rules in plain English; it is not tax advice. Check GOV.UK or your local tax authority for your own situation.*
 
@@ -30,7 +32,7 @@ This return covers 6 April 2025 to 5 April 2026. Make a folder called "Tax year 
 2. **Grab the easy duplicates first.** Merchant trade accounts, fuel cards, phone, insurance, software and online shops usually let you download past invoices. Thirty minutes here turns "bank line only" into proper proof.
 3. **Strip private details.** Delete account numbers, card numbers and customer names before any AI sees the file.
 4. **Let AI sort and grade every line.** Paste the prompt below into ChatGPT, Claude or Gemini with your file.
-5. **Check the unsure lines yourself.** Review every Low line. For mixed costs such as your phone, claim only the business share and note how you worked it out.
+5. **Check the unsure lines yourself.** Review every Medium and Low line with your job diary open. In our test with made-up bank data, ChatGPT marked a £186 builders' merchant payment as materials but Low, and that was right: only you know if it was pipework for a job or a tap for your own kitchen. For mixed costs such as your phone, claim only the business share and note how you worked it out.
 6. **Rebuild your money in, too.** List every customer payment, then add cash jobs from your diary, texts and quotes. Leaving out income is the bigger risk.
 7. **Write your "Any other information" note.** Say which figures are provisional or estimated and how you worked them out. See the example below.
 
@@ -58,7 +60,7 @@ This method suits a simple year. If you're in the Construction Industry Scheme (
 
 ## So it never happens again
 
-Once the return is in, a photo of each receipt at the till and ten minutes a week stop next January's panic: our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) sets it up. To see what the receipt chase costs you in hours a year, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/).
+Once the return is in, a photo of each receipt at the till and ten minutes a week stop next January's panic. A separate account for work helps too: see [whether sole traders need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/). For receipts, our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) sets it up. To see what the receipt chase costs you in hours a year, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/).
 
 When your totals are ready, [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) shows which boxes they go in, and the [31 January countdown](/self-assessment-countdown/) gives you one small job a week until the deadline.
 

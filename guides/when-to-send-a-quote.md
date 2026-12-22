@@ -3,6 +3,8 @@ title: When to Send a Quote: Tonight or Tomorrow Morning? A Simple Rule for Trad
 description: When to send a quote: why a fast reply matters, why a tired quote can cost you, and a holding text, AI prompt and 3 morning checks that get both.
 date: 2026-12-21
 tile: build-ai-automation
+video: uq6AD4uRsoU
+video_live: 2026-12-27T19:00:00Z
 ---
 You get home from a survey, eat, put the kids to bed, and at 11pm the quote is finally done. Send it now, before someone faster gets the job? Or sleep on it? This guide answers **when to send a quote** with one simple rule: reply to the customer fast, but send the prices with fresh eyes. You get a one-line holding text, an AI prompt that drafts the quote without guessing, and three checks that take five minutes in the morning.
 

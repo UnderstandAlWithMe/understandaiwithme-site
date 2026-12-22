@@ -3,6 +3,8 @@ title: Christmas Out-of-Office Message for Tradesmen (Copy, Change, Done)
 description: A Christmas out-of-office message for tradesmen: free AI prompt, ready-made email and voicemail versions, and what to tell customers in an emergency.
 date: 2026-12-15
 tile: not-sure
+video: 864a_H9kCkw
+video_live: 2026-12-24T19:00:00Z
 ---
 Closing over Christmas? Tell people before they ring. A clear **Christmas out-of-office message for tradesmen** stops worried customers waiting for a call-back that isn't coming, and tells them what to do if something goes wrong while you're closed. This is Day 9 of our [100 AI ideas for tradespeople](/guides/chatgpt-prompts-for-tradesmen/).
 
