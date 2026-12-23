@@ -68,3 +68,7 @@ Free tool for UK tradespeople: type the job and price (or paste the quote to pic
 ## Free fix page and cards (/free-fix/, 20 Dec 2026)
 
 The free fix (email your after-quote text to hello@ with FIX in the subject, rewritten within a working day) is the lead offer for the Trade Admin Setup. `build_free_fix()` builds `/free-fix/` (a short URL to say in videos and posts: link it as `/free-fix/?src=<channel>`), and `fix_card()` puts the same offer on every guide, the countdown page and /setup/. The "Email us your text" button opens the visitor's email with the subject and questions already filled in; "Copy our email address" is the fallback for in-app browsers that can't open a mail app. `assets/free-fix.js` counts one button press per page load in KV as `date|tool-free-fix|use|<src>` (src = the page's `?src=` channel, else where the button sits: guide, countdown, setup, page). Nothing typed is read or sent.
+
+## Write It For Me (/setup/write-it-for-me/, 23 Dec 2026)
+
+Optional monthly plan for Trade Admin Setup buyers. `site.json` → `monthly` holds the price and the Systeme.io order-form URL. While `monthly.checkout_url` is empty, the page and the "Is there a monthly fee?" answer on `/setup/` are not built. The page also holds the terms and how to cancel, so keep it live for as long as anyone is subscribed. `/go/write?src=<channel>` is the link we send.

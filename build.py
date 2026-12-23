@@ -432,6 +432,7 @@ def build_legal():
 <p><b>What we collect:</b> if you join our email list or send an enquiry, we store the details you give us (such as your name, email address and the task you describe).</p>
 <p><b>Why:</b> to send you the emails you asked for, or to respond to your enquiry (legal basis: your consent and our legitimate interest in answering you). For build enquiries we may introduce you to a vetted partner, such as Digital One Agency; we only share your contact details with your agreement.</p>
 <p><b>Who processes it:</b> email sign-ups and enquiries are stored with our email provider, systeme.io. The site is hosted on Cloudflare. Some of these providers may process data outside your country under their own safeguards.</p>
+<p><b>Messages you email us to write or rewrite:</b> we use them only to write your reply. They sit in our email account (Google), and we draft with an AI assistant (Claude, made by Anthropic). Please take out your customers&rsquo; names, addresses and phone numbers first. Ask us to delete your messages at any time and we will.</p>
 <p><b>Analytics:</b> we use Cloudflare Web Analytics, which counts visits without cookies and without tracking you across sites. When you click a partner link we count the click (the date, which link and which page of this site it was on). We do not store your IP address or anything that identifies you. On the quote follow-up writer, what you type stays in your browser; we only count how many times its button is pressed each day.</p>
 <p><b>How long:</b> we keep your details until you unsubscribe or ask us to delete them.</p>
 <p><b>Your rights:</b> you can unsubscribe at any time from any email, and ask us to see, correct or delete your data by emailing hello@understandaiwithme.com. If you are in the UK or EU you can also complain to your data protection authority (in the UK, the ICO).</p>
@@ -846,6 +847,11 @@ def build_setup():
     # Copy rebuilt 19 Dec 2026 for the ten-books rules (toolkit 17): one-liner first (B4), the
     # customer as hero with a 3-step plan and two calls to action (B3, StoryBrand), every item next
     # to the problem it removes, with time and effort stated (B1/B2, $100M Offers), honest FAQ.
+    monthly = ""
+    if monthly_on():
+        monthly = f"""<h3>Is there a monthly fee?</h3>
+<p>No. The setup is one payment and it&rsquo;s yours to keep. If you&rsquo;d like us to write the odd replies too, there&rsquo;s an optional plan, <a href="{MONTHLY_PATH}">Write It For Me</a>, at {e(CFG["monthly"]["price"])} a month. It never starts unless you sign up for it.</p>
+"""
     body = f"""<article class="wrap narrow guide" style="padding-top:44px">
 <p class="eyebrow">For UK sole-trader tradespeople</p>
 <h1>Skip the writing: every customer message, done for you</h1>
@@ -887,12 +893,77 @@ def build_setup():
 <p>It&rsquo;s the price for the first 5 tradespeople, in return for honest feedback. After that it&rsquo;s {later}. That&rsquo;s the only limit, and it&rsquo;s real.</p>
 <h3>What if it&rsquo;s not for me?</h3>
 <p>Email {mail} within 14 days and you get a full refund. No questions, no forms.</p>
-<h2>Honest small print</h2>
+{monthly}<h2>Honest small print</h2>
 <p>You get written messages and text to paste in yourself. We never log in to your accounts or hold your customers&rsquo; details, and we can&rsquo;t promise more jobs or a higher Google ranking: nobody honestly can. Nothing here is tax, legal or financial advice. Prefer to do it yourself? The <a href="/tools/quote-follow-up/">free quote follow-up writer</a> does the quote chasers in a minute, and our <a href="/guides/quote-follow-up-system-for-tradespeople/">quote follow-up guide</a> and the <a href="/packs/">&pound;1 prompt packs</a> cover part of it.</p>
 </article>"""
     return [page(SETUP_PATH, "Trade Admin Setup: every customer message, done for you | UnderstandAIwithMe",
                  "For UK sole-trader tradespeople: free rewrite of your after-quote text, or the full set of quote, chaser, payment, review and Google profile messages written for your trade.", body,
                  [crumbs(("Trade Admin Setup", SETUP_PATH))], extra=FIX_JS)]
+
+
+MONTHLY_PATH = "/setup/write-it-for-me/"
+
+
+def monthly_on():
+    return bool(CFG.get("monthly", {}).get("checkout_url"))
+
+
+def build_monthly():
+    """Write It For Me, the optional monthly plan for Trade Admin Setup buyers (23 Dec 2026, Owner
+    approved; spec products/trade-admin-setup/write-it-for-me.md in the project folder). Holds the
+    offer, the terms and how to cancel. Built only when site.json monthly.checkout_url is set."""
+    if not monthly_on():
+        return []
+    m = CFG["monthly"]
+    price = e(m["price"])
+    mail = "hello@understandaiwithme.com"
+    cta = f'<p><a class="btn" href="{e(m["checkout_url"])}" rel="nofollow">Start for {price} a month</a></p><p class="small">{price} every month by PayPal until you cancel. No minimum term. Full refund if you change your mind in the first 14 days.</p>'
+    body = f"""<article class="wrap narrow guide" style="padding-top:44px">
+<p class="eyebrow">For Trade Admin Setup customers</p>
+<h1>Got a message you don&rsquo;t want to write? Send it to us.</h1>
+<p class="lead">Your setup covers the messages you send every week. Write It For Me covers the odd ones: the haggler, the complaint, the job that&rsquo;s running late. You send us the message, we send back the reply, ready to copy and paste.</p>
+{cta}
+<h2>How it works</h2>
+<ol>
+<li><b>Copy the message into an email to us.</b> Add a line on what you want to say. &ldquo;Tell him no, but nicely&rdquo; is plenty.</li>
+<li><b>We write the reply.</b> In your tone, using the answers you gave us for your setup. Send it by 3pm, Monday to Friday, and it&rsquo;s back by 6pm the same day. After 3pm, it&rsquo;s back by 11am the next working day.</li>
+<li><b>Read it, copy it, send it.</b> Want it firmer, softer or shorter? Reply and tell us.</li>
+</ol>
+<h2>What you can send</h2>
+<ul>
+<li>Awkward replies: hagglers, moaners, &ldquo;can you just do this while you&rsquo;re here?&rdquo;</li>
+<li>The words that go with a quote, and the chase when it goes quiet.</li>
+<li>Payment reminders, up to a firm final one.</li>
+<li>Bad news: running late, moving a date, a price going up, turning a job down.</li>
+<li>Replies to reviews.</li>
+</ul>
+<p>Up to 20 messages a month, and up to 3 in one day. One rewrite of each is included and doesn&rsquo;t count. If you send more than 3 in a day, the rest come back the next working day. Unused messages don&rsquo;t roll over.</p>
+<h2>What it doesn&rsquo;t cover</h2>
+<p>Legal letters, disputes that have gone to a solicitor, insurer or court, tax, contracts, working out your prices, and safety advice. We don&rsquo;t send messages for you, ring your customers, or log in to anything. If something you send needs a professional, we&rsquo;ll say so, and it won&rsquo;t count towards your 20.</p>
+<h2>If you don&rsquo;t need it</h2>
+<p>If you only get stuck once or twice a month, the messages and prompts in your setup will probably do. They&rsquo;re yours to keep either way, and this never starts unless you sign up for it.</p>
+{cta}
+<h2 id="cancel">How to cancel</h2>
+<p><b>Online, any time:</b> in PayPal, open Settings, then Payments, then Automatic payments (it may say Subscriptions and saved businesses). Choose the payment to us and cancel it. <b>Or email</b> <a href="mailto:{mail}?subject=CANCEL">{mail}</a> with CANCEL in the subject. We&rsquo;ll stop the payment for you and confirm by email.</p>
+<p>No more payments are taken, and you can keep sending messages until the end of the month you&rsquo;ve paid for. If a payment slips through after you&rsquo;ve cancelled, we refund it.</p>
+<h2>The terms, in plain English</h2>
+<ul>
+<li><b>Price:</b> {price} a month, taken by PayPal on the day you start and the same day each month until you cancel. No minimum term and no other fees.</li>
+<li><b>First 14 days:</b> change your mind for any reason and we refund the full {price}, even if you&rsquo;ve used it.</li>
+<li><b>If we&rsquo;re late:</b> tell us and we refund that month.</li>
+<li><b>Working days</b> are Monday to Friday, not counting bank holidays in England.</li>
+<li><b>Changes:</b> we email you at least 30 days before any price change, so you can cancel first. If we ever close the service, you get 30 days&rsquo; notice and money back for any days you&rsquo;ve paid for and can&rsquo;t use.</li>
+<li><b>Reminder:</b> we email you every six months to say you&rsquo;re still subscribed, what it costs and how to stop.</li>
+<li><b>Your customers&rsquo; details:</b> please take out names, addresses and phone numbers before you send. If any slip through, we use them only to write that reply. We delete your messages within 60 days of you leaving, or sooner if you ask.</li>
+<li><b>It&rsquo;s your message:</b> we draft with AI and check it against what you sent, but you know the job. Read it before you send it. We can&rsquo;t promise how your customer will answer.</li>
+<li><b>Who it&rsquo;s for:</b> UK tradespeople, for messages about their own trade work.</li>
+<li><b>Who we are:</b> name and postal address are on our <a href="/privacy/">Privacy</a> page and the order page.</li>
+</ul>
+<p class="small">Don&rsquo;t have a setup yet? <a href="{SETUP_PATH}">Start with the Trade Admin Setup</a>. It&rsquo;s how we learn your trade, your area and your tone.</p>
+</article>"""
+    return [page(MONTHLY_PATH, "Write It For Me: customer replies written for you | UnderstandAIwithMe",
+                 f"For Trade Admin Setup customers: send us any customer message you don't want to answer and get the reply back, ready to send. {m['price']} a month, cancel any time.",
+                 body, [crumbs(("Trade Admin Setup", SETUP_PATH), ("Write It For Me", MONTHLY_PATH))])]
 
 
 CHECKLIST_PATH = "/free/ai-visibility-checklist/"
@@ -1102,7 +1173,7 @@ def main():
         if f.is_file():
             shutil.copy(f, OUT / f.name)
     load_guides()
-    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit() + build_setup() + build_free_fix()
+    paths = [build_home()] + build_tools() + build_tile_pages() + build_guides() + build_recommended() + build_about() + build_legal() + build_countdown() + build_kit() + build_setup() + build_monthly() + build_free_fix()
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     paths += build_packs()  # £1 prompt packs, only once a checkout_url is set
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
