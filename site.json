@@ -288,6 +288,7 @@
     "packs": "https://understandaiwithme.com/packs/",
     "kit": "https://understandaiwithme.com/kit/self-assessment/",
     "setup": "https://understandaiwithme.com/setup/",
+    "write": "https://understandaiwithme.com/setup/write-it-for-me/",
     "ebook-ideas": "https://books2read.com/u/ZwxOpJ",
     "ebook-tax": "https://mindriseco88.systeme.io/sa-ebook"
   },
@@ -297,6 +298,11 @@
     "checkout_url": "https://mindriseco88.systeme.io/trade-setup",
     "price": "£97",
     "later_price": "£197"
+  },
+  "monthly": {
+    "_note": "Optional monthly plan for setup buyers (23 Dec 2026, Owner approved). /setup/write-it-for-me/ and the 'Is there a monthly fee?' answer on /setup/ are built only while checkout_url is set.",
+    "checkout_url": "https://mindriseco88.systeme.io/write-it-for-me",
+    "price": "\u00a349"
   },
   "kit": {
     "_note": "Own product (14 Dec 2026). The /kit/self-assessment/ page and the guide cards are only built once checkout_url is set (the Systeme.io order form URL). Empty = nothing shows anywhere.",
