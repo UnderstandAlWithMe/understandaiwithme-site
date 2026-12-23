@@ -33,7 +33,7 @@ Four rules catch people out:
 
 ### Tools, equipment and vehicles
 
-If you use cash basis (the default for sole traders since 6 April 2024: you record money when it actually comes in or goes out), GOV.UK says items you buy and keep for the business, such as tools and equipment, are claimed as allowable expenses in the normal way. A car is the exception: it goes under capital allowances (tax relief for bigger things you keep), as long as you are not using simplified expenses for it. For vans and other vehicles, the [GOV.UK travel page](https://www.gov.uk/expenses-if-youre-self-employed/travel) says to claim the cost as an allowable expense.
+If you use cash basis (the default for sole traders since 6 April 2024: you record money when it actually comes in or goes out), GOV.UK says items you buy and keep for the business, such as tools and equipment, are claimed as allowable expenses in the normal way. A car is the exception: it goes under capital allowances (tax relief for bigger things you keep), as long as you are not using simplified expenses for it. For vans and other vehicles, the [GOV.UK travel page](https://www.gov.uk/expenses-if-youre-self-employed/travel) says to claim the cost as an allowable expense. For a checklist by trade and the van, tools and clothing traps, see [what a self-employed tradesperson can claim](/guides/what-can-a-self-employed-tradesperson-claim/).
 
 ### What you can't claim
 
