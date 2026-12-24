@@ -44,3 +44,5 @@ Find a quiet spot (the van with the engine off works), hold the phone normally a
 When the photos start arriving, you can price small jobs before you call back, and you'll turn up with the right part more often. If you'd like the next step, a short enquiry form that asks the right questions before you call, see [job enquiry form for electricians](/guides/job-enquiry-form-for-electricians/): the same questions work for most trades.
 
 Wondering whether to let a robot answer instead? Our [AI receptionist for small business](/guides/ai-receptionist-for-small-business/) guide makes both cases, gives an honest verdict for a business of one, and adds a missed-call text and a call-back habit to this greeting.
+
+Closing for Christmas or a holiday? Swap in the closed-dates version for those days: our [Christmas out-of-office message for tradesmen](/guides/christmas-out-of-office-message-for-tradesmen/) has the voicemail, email and WhatsApp wording to copy.

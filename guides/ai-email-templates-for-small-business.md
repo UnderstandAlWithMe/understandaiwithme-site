@@ -53,7 +53,7 @@ AI assistants are useful, but treat them like any outside service:
 
 ## Step 6: Turn the best drafts into templates
 
-When a draft works well, save it as a template in your email tool. Over a month you will build a library that covers most of your everyday emails, and the AI handles the unusual ones.
+When a draft works well, save it as a template in your email tool. Over a month you will build a library that covers most of your everyday emails, and the AI handles the unusual ones. If you run a trade, a good one to save now is your [Christmas out-of-office message](/guides/christmas-out-of-office-message-for-tradesmen/), so next December it only needs new dates.
 
 ## When to go further
 
