@@ -48,7 +48,7 @@ In your form builder, create a new blank form and add each question:
 3. Use a **file upload field** for the photo.
 4. Make name, phone and the job description **required**. Leave the photo **optional**, so nobody gives up halfway.
 
-Don't add more questions: every extra box is another reason to stop.
+Don't add more questions: every extra box is another reason to stop. Not an electrician, or want to ask about budget and access too? Here are the [five questions to ask before quoting a job](/guides/questions-to-ask-before-quoting-a-job/), with extras for six kinds of trade.
 
 ### Step 3: Turn on the job alert
 

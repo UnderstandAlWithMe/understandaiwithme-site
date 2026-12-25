@@ -64,6 +64,8 @@ Then send it with your thank-you message, before you leave for the first job.
 
 ## Is a fast quote worth the risk on big jobs?
 
+If the enquiry was too vague to price in the first place, start with these [questions to ask before quoting a job](/guides/questions-to-ask-before-quoting-a-job/).
+
 For a small, simple job you know well, quoting on the spot or the same evening is often fine, as long as you are fresh and the price is one you've given many times. The holding text matters most for bigger jobs, jobs with several parts, and anything you're tired for. Customers comparing several quotes on a big job usually care more that the quote is clear than whether it arrived at 11pm or 8am.
 
 Not sure how much time quoting and chasing takes you each week? The free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/) shows it in a minute. Quotes coming in over the holidays? Our [Christmas out-of-office message for tradesmen](/guides/christmas-out-of-office-message-for-tradesmen/) tells customers when you'll reply.
