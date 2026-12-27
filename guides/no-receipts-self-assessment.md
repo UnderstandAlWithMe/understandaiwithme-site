@@ -38,7 +38,7 @@ This return covers 6 April 2025 to 5 April 2026. Make a folder called "Tax year 
 
 **Prompt:** *I'm a UK sole trader [your trade]. Attached is a year of bank transactions (6 April 2025 to 5 April 2026). Add three columns. Category: use only Office, Travel and vehicle, Clothing, Staff and subcontractors, Stock and materials, Insurance and bank charges, Premises, Advertising, Subscriptions, Training, Customer payment, Personal or unclear. Evidence: Invoice found, Bank line only, or Cash. Confidence: High, Medium or Low. Mark anything that could be personal as Personal or unclear and Low. Do not change dates or amounts. Total each category, then give the grand total so I can check it matches my bank export.*
 
-More on checking the AI's work: [sole trader allowable expenses: sort a year of spending with AI](/guides/use-ai-to-categorize-business-expenses/). AI sorts; you sign the return.
+Unsure whether a line counts at all? See [what a self-employed tradesperson can claim](/guides/what-can-a-self-employed-tradesperson-claim/). More on checking the AI's work: [sole trader allowable expenses: sort a year of spending with AI](/guides/use-ai-to-categorize-business-expenses/). AI sorts; you sign the return.
 
 ### No fuel receipts? Look at the mileage rate
 
@@ -54,13 +54,13 @@ For a side line with very few costs, you can take the £1,000 trading allowance 
 
 ## When to hand it over
 
-This method suits a simple year. If you're in the Construction Industry Scheme (CIS, where contractors take tax off your pay), VAT registered, or the "Personal or unclear" pile is huge, a professional is worth it before 31 January.
+This method suits a simple year. If you're in the Construction Industry Scheme (CIS, where contractors take tax off your pay), VAT registered, or the "Personal or unclear" pile is huge, a professional is worth it before 31 January. Simple CIS year? Our [CIS first tax return guide](/guides/cis-subcontractor-first-tax-return/) covers it, missing statements included.
 
 [Caroola Accountancy](/go/caroola) is the UK online accountant we recommend for sole traders whose records are a real mess (affiliate link: we may earn a commission at no extra cost to you). Its page (checked 12 December 2026) lists a sole trader plan at £28 + VAT a month for the first 12 months after a free first month, Self Assessment filing included, 30 days' notice to cancel. Not sure you need one? Take the [5-minute check: do I need an accountant as a sole trader?](/guides/do-i-need-an-accountant-as-a-sole-trader/) More options are on our [receipts and expenses](/fix/receipts-and-expenses/) page.
 
 ## So it never happens again
 
-Once the return is in, a photo of each receipt at the till and ten minutes a week stop next January's panic. A separate account for work helps too: see [whether sole traders need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/). For receipts, our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) sets it up. To see what the receipt chase costs you in hours a year, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/).
+Once the return is in, a photo of each receipt at the till and ten minutes a week stop next January's panic. A separate account for work helps too: see [whether sole traders need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/). Our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) has the weekly routine and the date each year's records can go. To see what the receipt chase costs you in hours a year, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/).
 
 When your totals are ready, [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) shows which boxes they go in, and the [31 January countdown](/self-assessment-countdown/) gives you one small job a week until the deadline.
 

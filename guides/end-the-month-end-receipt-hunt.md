@@ -1,93 +1,124 @@
 ---
-title: How Long to Keep Business Receipts (UK, US, Australia), Plus a 10-Minute System
-description: How long to keep business receipts in the UK, US and Australia (official rules, checked Dec 2026), and a free system that files each one in seconds.
+title: How Long to Keep Business Receipts When You're Self-Employed, and Which Years You Can Bin (UK)
+description: How long to keep business receipts if you're self-employed in the UK: which years can go, when a photo is enough, and the one paper you must keep.
 date: 2026-10-26
+updated: 2026-12-27
 tile: receipts-and-expenses
 ---
-How long to keep business receipts is one of the first questions people ask when they start working for themselves, and the second is "where on earth did I put them?". This guide answers both. First, the official keeping periods for the UK, the US and Australia (checked on GOV.UK, the IRS and the ATO on 3 December 2026). Then a free system that files each receipt in under a minute when you spend the money, plus ten minutes a week, so month end stops being a lost afternoon.
+*We are not financial advisers. This guide explains the UK rules in plain English; it is not tax advice. Check GOV.UK or your local tax authority for your own situation.*
 
-*We are not financial advisers.* This is general information, not tax advice. Rules change, so check your local tax authority for your situation.
+*Disclosure: this page contains an affiliate link. If you sign up through it, we may earn a commission at no extra cost to you. See our [disclosure](/disclosure/).*
 
-## How long to keep business receipts: the quick answer
+There's a carrier bag of old receipts in a lot of vans and a lot of lofts, kept because nobody's quite sure it's safe to throw them out. So, **how long to keep business receipts**? If you're a UK sole trader, at least 5 years after the 31 January deadline for that tax year. That means your 2020-21 bag can usually go once 31 January 2027 has passed, and a good photo can replace most of the paper you still have. One type of paper is the exception, and it catches subcontractors.
 
-- **UK sole trader or partner (Self Assessment):** at least 5 years after the 31 January filing deadline for that tax year.
-- **UK limited company:** 6 years from the end of the last company financial year the records relate to, and longer in some cases.
-- **US (IRS):** usually 3 years, but 6 or 7 years in some situations, and employment tax records for at least 4 years.
-- **Australia (ATO):** most records for 5 years.
-- **Canada and elsewhere:** check your tax authority's record-keeping page before you throw anything away.
+We checked the UK rules on GOV.UK on 27 December 2026.
 
-The details for each country are below.
+## How long to keep business receipts: which years can go
 
-### UK sole traders: 5 years after the 31 January deadline
+GOV.UK's [rule for the self-employed](https://www.gov.uk/self-employed-records/how-long-to-keep-your-records) counts from the filing deadline, not from the day you bought the thing. That's why "five years" turns into nearly seven for something you bought in April.
 
-GOV.UK says self-employed people must keep records "for at least 5 years after the 31 January submission deadline of the relevant tax year". So for the 2025 to 2026 tax year, the return is due by 31 January 2027, and you keep the records until at least the end of January 2032. In practice that means each receipt stays for nearly seven years from the day you bought something.
+If you sent each return on time:
 
-Filing your first return this winter? The [31 January countdown](/self-assessment-countdown/) gives you one small job a week until the deadline.
+- **2019-20 and older:** the five years are already up.
+- **2020-21:** keep until 31 January 2027, so it can go in February.
+- **2021-22:** keep until 31 January 2028.
+- **2022-23:** keep until 31 January 2029.
+- **2023-24:** keep until 31 January 2030.
+- **2024-25:** keep until 31 January 2031.
+- **2025-26** (the return due this January): keep until 31 January 2032.
 
-If you send a return more than 4 years after the deadline, GOV.UK says to keep the records for 15 months after you send it.
+### Stop before you fill the shredder
 
-What counts as a record? GOV.UK lists all sales and income, all business expenses, and proof such as receipts for goods and stock, bank statements, and sales invoices. If you are not sure which costs are business expenses in the first place, our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) explains HMRC's categories. And if you have only just started earning, check [whether you need to register as self-employed](/guides/do-i-need-to-register-as-self-employed/) first.
+Hang on to the older bags if any of these is you:
 
-### UK limited companies: 6 years, sometimes longer
+- **You're VAT registered.** VAT records have their own rule: [at least 6 years](https://www.gov.uk/charge-reclaim-record-vat/keeping-vat-records).
+- **You filed very late.** If a return went in more than 4 years after its deadline, keep the records for 15 months from the day you sent it.
+- **HMRC is asking questions about that year.** Keep everything until it's closed.
+- **You still own the thing.** This one is our advice, not a line from that GOV.UK page: keep the paperwork for a van or big kit for as long as you have it. You'll want the price and date when you sell.
 
-GOV.UK says a limited company must keep records for 6 years from the end of the last company financial year they relate to. It must keep them longer if a transaction covers more than one accounting period, if the company bought something it expects to last more than 6 years (like machinery), if the Company Tax Return was late, or if HMRC has started a compliance check. GOV.UK also says you can be fined £3,000 or disqualified as a director if you do not keep accounting records.
+It isn't only receipts, either. The same rule covers your sales invoices, bank statements and records of cash jobs.
 
-### US: 3 years for most people, longer in some cases
+## Can I keep photos instead of paper receipts?
 
-The IRS says to keep records that support income, deductions or credits on a return until the "period of limitations" for that return runs out. That is generally 3 years. It is 6 years if you leave out income that is more than 25% of the gross income on your return, and 7 years if you claim a loss from worthless securities or a bad debt deduction. If you never file a return, there is no end date. Employment tax records must be kept for at least 4 years after the tax was due or paid, whichever is later.
+For most receipts, yes. HMRC's own [staff manual](https://www.gov.uk/hmrc-internal-manuals/compliance-handbook/ch13400) says paper originals have to be kept unless they've been copied "in a way that provides an exact replica". In practice, your photo should:
 
-### Australia: 5 years
+- show the **whole** receipt, all four corners, not just the total;
+- be readable without guessing;
+- include the **back**, if there's anything useful printed or written on it.
 
-The ATO says "you need to keep most records for 5 years", counted from when you made or received the record or finished the transaction, whichever is later. Some records need longer, and the ATO notes that ASIC requires companies to keep records for 7 years.
+Then keep it somewhere that isn't only your phone. A photo on a phone that goes down a drain in Dudley is no better than the paper.
 
-## Can you keep photos instead of paper receipts?
+We'd photograph till receipts the same day. Thermal paper fades, and a blank strip proves nothing.
 
-GOV.UK says there are no rules on how you must keep records: "on paper, digitally or as part of a software program". What matters is that they are accurate, complete and readable, and HMRC can charge a penalty if they are not. So a clear photo of a receipt is a record, and a blurry one is not.
+### The paper you must not bin: CIS statements
 
-The ATO says records must be stored so they cannot be changed, and if they are digital you must be able to hand them over in a standard format. Two habits cover all of this: take a sharp photo of the whole receipt, and keep your files backed up somewhere other than your phone.
+If contractors take tax off your pay under the Construction Industry Scheme (CIS), keep the original payment and deduction statements. HMRC's [list of originals](https://www.gov.uk/hmrc-internal-manuals/compliance-handbook/ch13300) includes any written statement showing the gross amount, the sum deducted and what you were paid on a construction contract. The same goes for any statement showing income tax taken off a payment.
 
-## The 10-minute receipt system
+So photograph them for backup, by all means, but put the originals in a folder. If yours arrive as PDFs by email, save the actual file, not a screenshot. They're also how you get your money back: see [your first tax return as a CIS subcontractor](/guides/cis-subcontractor-first-tax-return/).
 
-The rules above only hurt when receipts are lost. Receipts get lost because they are dealt with weeks after the purchase. The fix is to file each one at the moment you spend the money.
+## A receipt photo isn't a "digital record"
 
-1. **Make one rule: photo the receipt before you leave the till.** Not later, not at the end of the week. If you have a team, the rule is the same for everyone. The habit matters more than the app.
-2. **Pay for business costs from one place.** Mixed personal and business spending is the main cause of mystery lines. If you are a sole trader still using a personal account, read [whether sole traders need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/). If others spend for you, give each person their own card, so every transaction has a name on it.
-3. **Make one folder per tax year.** In Google Drive, OneDrive or iCloud, create a folder such as "Receipts 2026-27" with one sub-folder per month. Most phones can save a photo straight into a cloud folder. If you use accounting software, its receipt capture does the same job and matches each photo to the bank line.
-4. **Send online receipts to one email address.** Create an address or a Gmail label such as "receipts" and change each supplier account to send invoices there. Subscriptions are where receipts go missing most.
-5. **Do a ten-minute check every week.** Open your bank feed, find business payments without a receipt and chase them while you still remember. Ask suppliers for duplicate invoices if needed (GOV.UK suggests the same if records are lost).
-6. **Set a deletion date, not a guess.** Write the keep-until date on each year's folder name, such as "Receipts 2025-26 (keep until Feb 2032)". Then nothing gets thrown away too early.
+This matters if you're in Making Tax Digital for Income Tax, HMRC's system of keeping records in software and sending an update every quarter. It started in April 2026 for sole traders and landlords with more than £50,000 coming in before costs, and drops to £30,000 in April 2027.
 
-Want to know what the receipt chase costs you now? Our free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/) turns your weekly minutes into hours and money a year.
+Under [those rules](https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/create-digital-records), each digital record needs three things: the amount, the date and a category. A camera roll full of receipts has none of that typed in. You need the line in your software *and* the receipt, or a copy of it, behind it. The five-year rule is the same.
 
-## Where AI helps
+## A 10-minute weekly system, so there's no bag next year
 
-Free AI assistants such as ChatGPT and Claude can read a photo. Upload a week of receipt photos and ask:
+1. **Photograph it before you leave the merchant's car park.** If you've got a lad working for you, same rule for him.
+2. **Pay for work things from one account.** It's the quickest way to spot what's missing. Still using your own account? See [whether sole traders need a business bank account](/guides/do-sole-traders-need-a-business-bank-account/).
+3. **Make one folder per tax year,** in Google Drive, OneDrive or iCloud, with the bin date in its name: "Receipts 2026-27, keep until 31 Jan 2033". You'll never have to work it out again.
+4. **Send online receipts to one place.** An email label called "receipts" will do. App subscriptions and online orders are easy to forget because there's never any paper.
+5. **Friday, ten minutes.** Open your bank app, look for payments with no receipt, and ask the supplier for a copy while you still remember what it was.
 
-"For each receipt, give me one line: date, supplier, total, VAT if shown, and the most likely business expense category. Mark anything you cannot read clearly as UNCLEAR."
+Not sure what counts as a cost at all? Start with [what a self-employed tradesperson can claim](/guides/what-can-a-self-employed-tradesperson-claim/).
 
-Paste the lines into your spreadsheet, then check every one against the photo. AI misreads faded till rolls and guesses categories, so treat its answer as a first draft. Never upload documents with full card numbers, bank log-ins or customers' personal details.
+## Let free AI type them up
 
-If a year of receipts is more than you want to sort yourself, our [5-minute check: do I need an accountant as a sole trader?](/guides/do-i-need-an-accountant-as-a-sole-trader/) helps you decide. For UK sole traders who want a fixed monthly fee, [Caroola Accountancy](/go/caroola) is the online accountant we recommend (affiliate link: we may earn a commission at no extra cost to you). More options are on our [receipts and expenses](/fix/receipts-and-expenses/) page.
+ChatGPT and Claude can both read a photo. Give it a week's worth at a time, not a year's.
+
+**Prompt:** *I'm a UK sole trader [your trade]. For each receipt photo, give me one line: date, supplier, what was bought, total, VAT if shown, and the most likely expense category. If you can't read something clearly, write UNCLEAR. Don't guess. Finish with the number of receipts and the total, so I can check them.*
+
+Count your receipts and compare with its number first; a skipped one is easy to miss. Then check each total against the photo. It can misread a faded receipt, and it can't know whether the tap was for a customer or your own kitchen. Cover card details and customer names before you upload anything.
+
+Copy the lines into a spreadsheet and you've got a running list for next January. Our guide to [sole trader allowable expenses](/guides/use-ai-to-categorize-business-expenses/) covers the categories.
+
+## If the bag is already full
+
+With 31 January coming, don't start by sorting seven years of paper. Pull out 2025-26 (6 April 2025 to 5 April 2026), do that return, and leave the rest until February. The [31 January countdown](/self-assessment-countdown/) breaks it into one small job a week.
+
+You can do this yourself for nothing. If the pile is the reason you haven't filed, [Caroola Accountancy](/go/caroola) is the UK online accountant we recommend for sole traders (affiliate link: we may earn a commission at no extra cost to you). Its page (checked 27 December 2026) lists a sole trader plan at £28 + VAT a month for the first 12 months after a free trial, Self Assessment filing included, with 30 days' notice to cancel. Not sure it's worth paying? Try the [5-question accountant check](/guides/do-i-need-an-accountant-as-a-sole-trader/).
+
+More help is on our [receipts and expenses](/fix/receipts-and-expenses/) page, and the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/) shows what the paperwork costs you in hours a year.
+
+## Limited companies, and outside the UK
+
+We checked these on the official pages on 3 December 2026.
+
+- **UK limited company:** 6 years from the end of the financial year the records relate to. Longer if, for example, you bought equipment meant to last more than 6 years or the tax return was late.
+- **US (IRS):** generally 3 years, 6 if you left out more than 25% of your income, and at least 4 for employment tax records. No time limit if you never filed.
+- **Australia (ATO):** 5 years for most records. Companies have a separate 7-year rule from ASIC.
+- **Canada and elsewhere:** check your local tax authority before you throw anything out.
 
 ## FAQ
 
 ### Do I need to keep receipts if I have bank statements?
 
-A bank statement shows that you paid, but not always what you bought. GOV.UK lists receipts, bank statements and invoices as proof you should keep, so keep both.
+Yes, keep both. A statement shows you paid a builders' merchant £186. It doesn't show whether that was pipe for a job or a tap for your kitchen.
 
-### What happens if I lose a receipt?
+### What happens if I've lost a receipt?
 
-GOV.UK says to get copies where you can, such as duplicate invoices from suppliers or copies of statements from your bank. If you cannot recreate a record, you can use estimated or provisional figures and say so in the "Any other information" box on your return, but you may pay interest and penalties if the figures turn out to be wrong. Missing a whole year? [No receipts for your Self Assessment?](/guides/no-receipts-self-assessment/) shows how to rebuild it from bank statements in one evening.
+Ask the supplier for a duplicate; trade accounts often have old invoices online. If you can't get one, GOV.UK lets you use an estimated or provisional figure, as long as you tell HMRC that's what it is. Lost most of a year? Here's [how to rebuild it from bank statements](/guides/no-receipts-self-assessment/).
 
-### Do I need to keep receipts if I use the £1,000 trading allowance?
+### Do I need receipts if I use the £1,000 trading allowance?
 
-If you use the trading allowance instead of claiming expenses, you cannot claim those expenses, so the receipts matter less for tax. You still need records of your income, so keep those for the same period.
+Not to claim costs, because you can't claim expenses as well as the allowance. You still need a record of the money that came in, kept for the same length of time.
 
 ## The short version
 
-- UK sole traders: keep records at least 5 years after the 31 January deadline. UK companies: 6 years. US: usually 3 years. Australia: 5 years. Elsewhere, check your tax authority.
-- Clear photos count as records in the UK, if they are complete and readable.
-- Photo the receipt at the till, one folder per tax year, one email address for online receipts.
-- Ten minutes a week to fill the gaps, and a keep-until date on every folder.
-- AI can type up a week of receipts for you, but check every line.
-- We are not financial advisers: check anything unclear with an accountant.
+- UK sole traders keep records for at least 5 years after the 31 January deadline. If you filed on time, 2020-21 can go in February 2027.
+- VAT registered? It's at least 6 years.
+- A full, readable photo can replace a paper receipt. Back it up.
+- Keep original CIS statements, even if you've photographed them.
+- We are not financial advisers. If HMRC has a question open on a year, bin nothing from it.
+
+**Tonight, ten minutes:** find the oldest bag, write its bin date on the front in marker pen, and do nothing else.

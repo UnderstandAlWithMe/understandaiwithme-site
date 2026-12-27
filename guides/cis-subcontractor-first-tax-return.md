@@ -49,7 +49,7 @@ On the short self-employment pages (called SA103S, [HMRC's notes here](https://a
 
 On the full pages, the Low Incomes Tax Reform Group (LITRG) says the CIS figure goes in [box 81](https://www.litrg.org.uk/working/self-employment/construction-industry-scheme-cis). Online, you may see the question rather than the box number: look for "CIS deductions".
 
-Don't send the statements with your return. Keep them somewhere safe for at least 5 years after the 31 January deadline.
+Don't send the statements with your return. Keep the originals, not just photos, for at least 5 years after the 31 January deadline. HMRC treats these differently from ordinary receipts, as our guide on [how long to keep business receipts](/guides/end-the-month-end-receipt-hunt/) explains.
 
 ## Free AI prompt: total your CIS statements
 

@@ -134,7 +134,7 @@ Usually not. An ordinary lunch on a normal working day isn't a business cost. GO
 
 ### Do I need to send receipts to HMRC?
 
-No, you don't send proof with your return. GOV.UK says to keep your records in case HMRC asks to see them, and for at least 5 years after the 31 January deadline for that tax year.
+No, you don't send proof with your return. GOV.UK says to keep your records in case HMRC asks to see them, and for at least 5 years after the 31 January deadline for that tax year. Here's [which years you can bin, and when a photo is enough](/guides/end-the-month-end-receipt-hunt/).
 
 ## The short version
 
