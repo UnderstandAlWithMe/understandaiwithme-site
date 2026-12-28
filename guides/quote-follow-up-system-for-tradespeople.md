@@ -91,7 +91,7 @@ Send a thank-you straight away and the first check-in about three days later. Th
 
 ### How many times should you follow up on a quote?
 
-Two check-ins after the thank-you is usually enough: day 3 and day 10. After that, one personal phone call can work better than another message. If there is still no answer, let it go politely.
+Two check-ins after the thank-you is usually enough: day 3 and day 10. After that, one personal phone call can work better than another message. If there is still no answer, let it go politely. If they do answer and the [customer says your quote is too expensive](/guides/customer-says-quote-is-too-expensive/), don't drop the price yet: ask one question first.
 
 ### What should you say in a quote follow-up message?
 

@@ -38,7 +38,7 @@ Our view: ask, but give your number first. A range does the job.
 
 **Try:** *"Jobs like this usually come in somewhere between £[low] and £[high] with me, depending on what we find. Is that roughly what you were expecting?"*
 
-Now you've shown your hand, so it doesn't feel like a trap. If they expected a quarter of that, you both find out today, from the sofa. Use your own past prices for the range. Don't let AI make one up, because it has no idea what you charge.
+Now you've shown your hand, so it doesn't feel like a trap. If they expected a quarter of that, you both find out today, from the sofa. Use your own past prices for the range. Don't let AI make one up, because it has no idea what you charge. And if they still come back with "that's a lot", here's [what to reply when a customer says your quote is too expensive](/guides/customer-says-quote-is-too-expensive/).
 
 Call it a rough guide, too. Citizens Advice tells customers a quote is a fixed price and an estimate is a rough guess, so be careful which word goes in the message. Hold back the word "quote" until you've seen enough to stand by the figure. Our guide on [when to send a quote](/guides/when-to-send-a-quote/) covers that last step.
 
