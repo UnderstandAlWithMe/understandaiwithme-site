@@ -10,7 +10,7 @@
 const TOOLS = new Set(["quote-follow-up", "free-fix"]);
 // free-fix (20 Dec 2026): one count per page load when a "Email us your text" / "Copy our email
 // address" button is pressed; "src" = the ?src= channel of the page visit or where the button sits
-// (guide, setup, countdown, page, tool). Key: date|tool-free-fix|use|<src>.
+// (home, guide, setup, countdown, page, tool). Key: date|tool-free-fix|use|<src>.
 const BOTS = /bot\b|bot\/|crawl|spider|slurp|preview|headless|playwright|puppeteer|selenium|curl|wget|python|node-fetch|undici|axios|go-http-client|okhttp|java\//i;
 
 export async function onRequestPost({ request, env, waitUntil }) {
