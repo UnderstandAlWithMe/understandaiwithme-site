@@ -51,7 +51,7 @@ export async function onRequestPost({ request, env }) {
       const found = await (await call(`/contacts?email=${encodeURIComponent(email)}`)).json();
       contact = (found.items || [])[0];
       if (!contact) return redirect(request, "error");
-      await fetch(`${API}/contacts/${contact.id}`, {
+      const updated = await fetch(`${API}/contacts/${contact.id}`, {
         method: "PATCH",
         headers: {
           "X-API-Key": env.SYSTEME_API_KEY,
@@ -59,6 +59,7 @@ export async function onRequestPost({ request, env }) {
         },
         body: JSON.stringify({ fields }),
       });
+      if (!updated.ok) return redirect(request, "error"); // the task text was not saved: ask for an email instead
     }
 
     // Tag the contact "build-enquiry" (tag already exists in Systeme; free plan allows one tag).

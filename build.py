@@ -100,7 +100,7 @@ def page(path, title, description, body, schema=None, og_type="website", extra="
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><img src="/favicon.svg" width="30" height="30" alt="" style="border-radius:8px"><span>Understand<b>AI</b>withMe</span></a>
-<nav aria-label="Main"><a href="/tools/">Free tools</a><a href="/guides/">Guides</a><a href="/about/">About</a><a class="nav-cta" href="/fix/build-ai-automation/">Get it built</a></nav>
+<nav aria-label="Main"><a href="/free-fix/">Free fix</a><a href="/tools/">Free tools</a><a href="/guides/">Guides</a><a class="nav-about" href="/about/">About</a><a class="nav-cta" href="/fix/build-ai-automation/">Get it built</a></nav>
 </div></header>
 <main>{body}</main>
 <footer><div class="wrap">
@@ -108,7 +108,7 @@ def page(path, title, description, body, schema=None, og_type="website", extra="
 <div><b>UnderstandAIwithMe</b><p>{e(CFG['tagline'])} Practical fixes for the admin that eats your week.</p>
 <p><a href="{CFG['youtube']}" rel="noopener">YouTube</a> &middot; <a href="{CFG['tiktok']}" rel="noopener">TikTok</a></p></div>
 <div><b>Fix a problem</b>{foot_problems}<a href="/">All problems</a></div>
-<div><b>Site</b><a href="/tools/quote-follow-up/">Quote follow-up writer</a><a href="/tools/admin-time-calculator/">Admin time calculator</a><a href="/tools/ai-readiness-quiz/">AI readiness quiz</a><a href="/guides/">Guides</a><a href="/recommended-tools/">Recommended tools</a><a href="/about/">About</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></div>
+<div><b>Site</b><a href="/free-fix/">Free fix: we rewrite your quote text</a><a href="/setup/">Trade Admin Setup</a><a href="/tools/quote-follow-up/">Quote follow-up writer</a><a href="/tools/admin-time-calculator/">Admin time calculator</a><a href="/tools/ai-readiness-quiz/">AI readiness quiz</a><a href="/guides/">Guides</a><a href="/recommended-tools/">Recommended tools</a><a href="/about/">About</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></div>
 </div>
 <p class="small">Some links on this site are affiliate or referral links: we may earn a commission at no cost to you. We are not financial advisers. &copy; {date.today().year} UnderstandAIwithMe</p>
 </div></footer>
@@ -247,12 +247,13 @@ def build_home():
         for _, s, m, _ in GUIDES[:3]
     )
     body = f"""<section class="hero home"><div class="wrap">
-<a class="pill" href="/tools/admin-time-calculator/"><span class="dot"></span>New: free admin time calculator &rarr;</a>
+<a class="pill" href="/free-fix/"><span class="dot"></span>UK trades: quote gone quiet? We&rsquo;ll rewrite your text free &rarr;</a>
 <h1>What&rsquo;s eating your <em>time</em> this week?</h1>
 <p class="lead">Pick your biggest admin headache. You&rsquo;ll get a short, practical fix: an AI workflow, the right tool, or the right person. Built for small businesses and solo founders.</p>
 <div class="actions"><a class="btn" href="/tools/admin-time-calculator/">Calculate my admin hours</a><a class="btn ghost" href="/tools/ai-readiness-quiz/">Take the 2-minute AI quiz</a></div>
 <div class="grid">{grid}</div>
 </div></section>
+<section class="wrap narrow">{fix_card("home", "Free for UK tradespeople")}</section>
 <section class="band"><div class="wrap">
 <p class="eyebrow">How it works</p>
 <h2>From &ldquo;where does my week go?&rdquo; to fixed, in three steps</h2>
@@ -286,7 +287,7 @@ def build_home():
         {"@context": "https://schema.org", "@type": "WebSite", "name": CFG["site_name"], "url": URL + "/"},
         ORG,
     ]
-    return page("/", "UnderstandAIwithMe | Practical AI and tools to cut admin", "Pick your biggest admin problem and get a practical fix: an AI workflow, the right software, or the right person. Free admin time calculator and AI readiness quiz for small businesses.", body, schema)
+    return page("/", "UnderstandAIwithMe | Practical AI and tools to cut admin", "Pick your biggest admin problem and get a practical fix: an AI workflow, the right software, or the right person. Free tools for small businesses.", body, schema, extra=FIX_JS)
 
 
 def md_to_html(md):
@@ -1106,7 +1107,7 @@ def main():
     build_checklist()  # noindex, not in the sitemap (opt-in delivery page)
     paths += build_packs()  # £1 prompt packs, only once a checkout_url is set
     page("/fix/build-ai-automation/thanks/", "Enquiry received | UnderstandAIwithMe", "Your enquiry has been received.", '<section class="wrap narrow hero"><h1>Thanks, your enquiry is in</h1><p class="lead">We will review it and send an anonymous summary to our AI automation partner. Expect a reply by email within two working days with whether it fits and a rough estimate.</p><p><a class="btn ghost" href="/guides/">Read the guides meanwhile</a></p></section>')
-    page("/fix/build-ai-automation/error/", "Something went wrong | UnderstandAIwithMe", "The enquiry could not be sent.", '<section class="wrap narrow hero"><h1>Sorry, that did not go through</h1><p class="lead">Please go back and try again in a minute. If it keeps failing, <a href="'+CFG["email_signup_url"]+'">join the list</a> and reply to the first email with your task.</p></section>')
+    page("/fix/build-ai-automation/error/", "Something went wrong | UnderstandAIwithMe", "The enquiry could not be sent.", '<section class="wrap narrow hero"><h1>Sorry, that did not go through</h1><p class="lead">Please go back and try again in a minute. If it keeps failing, email the task to <a href="mailto:'+FIX_MAIL+'?subject=BUILD">'+FIX_MAIL+'</a> and we will reply from there.</p></section>')
     page("/404.html", "Page not found | UnderstandAIwithMe", "Page not found.", '<section class="wrap narrow hero"><h1>Page not found</h1><p class="lead">That page has moved or never existed.</p><p><a class="btn" href="/">Back to the start</a></p></section>')
     for extra in ("/fix/build-ai-automation/thanks/", "/fix/build-ai-automation/error/"):
         f = OUT / extra.strip("/") / "index.html"
