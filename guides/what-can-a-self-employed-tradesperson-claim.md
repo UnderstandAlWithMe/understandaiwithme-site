@@ -77,7 +77,8 @@ A useful test: does it protect you, or is it a uniform? If the honest answer is 
 - The business share of your phone and internet
 - Materials you buy for jobs
 - Advertising, your website and trade memberships
-- Accounting software, accountant's fees and business bank charges
+- Accounting software and business bank charges
+- An accountant's fee for your bookkeeping or business accounts. GOV.UK says the cost of preparing and submitting your own Self Assessment return doesn't count ([what an accountant costs, and which part you can claim](/guides/do-i-need-an-accountant-as-a-sole-trader/))
 - Courses that update skills you already use (not training for a new, unrelated business)
 
 **Plumbers:** pipe cutters, press tools, drain rods, fittings, knee pads, gloves.
