@@ -17,7 +17,7 @@ video_live: 2026-12-08T19:00:00Z
 
 1. **Do contractors take money off your pay before they pay you?** That's the Construction Industry Scheme (CIS). They deduct 20% if you're registered and 30% if you're not, and it counts towards your tax bill.
 2. **Are you registered for VAT?**
-3. **Did you take more than £30,000 from April 2025 to April 2026, before expenses?** Then you'll need Making Tax Digital for Income Tax (records kept in software, with an update to HMRC every quarter) [from 6 April 2027](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax). Our video says £50,000, which was the line for people starting in April 2026.
+3. **Did you take more than £30,000 from April 2025 to April 2026, before expenses?** Then you'll need Making Tax Digital for Income Tax (records kept in software, with an update to HMRC every quarter) [from 6 April 2027](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax). Our video says £50,000, which was the line for people starting in April 2026. Here's [how to check, and a free way to get ready](/guides/making-tax-digital-for-tradespeople/).
 4. **Do business and personal money go through one account?**
 5. **Is this your first year, with more than one source of income to declare?**
 

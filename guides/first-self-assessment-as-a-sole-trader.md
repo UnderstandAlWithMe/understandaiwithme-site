@@ -79,6 +79,7 @@ One simple habit stops the surprise next year: a separate pot for tax, with a sl
 
 - **Leaving it to the last week**, then finding a sign-in or UTR problem.
 - **Entering turnover after CIS deductions** instead of before. HMRC's notes say put the full amount in, then the deductions in their own box. Our guide to the [CIS subcontractor's first tax return](/guides/cis-subcontractor-first-tax-return/) shows both figures in a worked example.
+- **Missing what your turnover figure triggers.** Over £30,000 on this return means [Making Tax Digital from April 2027](/guides/making-tax-digital-for-tradespeople/), with an update to HMRC every quarter.
 - **Claiming the £1,000 allowance and expenses together.** It's one or the other.
 - **Claiming personal spending**, such as everyday clothes or the full cost of a van used privately too. Only the business share counts.
 - **Being surprised by payments on account**, then having no money set aside in January.

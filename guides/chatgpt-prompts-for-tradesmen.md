@@ -79,6 +79,10 @@ Want the ideas working together? Our free setup guide, [six free AI employees fo
 **Prompt:** "Who's a good plumber in [your town]? List three and say why."
 **Check:** not on the list? Make your name, number and address match everywhere. Full test and fixes: [does ChatGPT recommend your business?](/guides/does-chatgpt-recommend-your-business/)
 
+### Day 15: Every trade: a proper quote, not just a price
+**Prompt:** "Turn my price and notes into a quote: what's included, what isn't, and how long it takes. [paste your notes + price]"
+**Check:** your price, your work, so read every line before it goes. More on this: [cutting paperwork for tradespeople](/guides/paperwork-for-tradespeople/).
+
 ## Why one idea a day works better than a list of 50
 
 A long list feels useful and then sits in your bookmarks. One idea a day takes two minutes, and if it saves you time you keep it. Try today's, keep the ones that work for your trade, and skip the rest.

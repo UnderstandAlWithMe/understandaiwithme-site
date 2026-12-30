@@ -116,6 +116,8 @@ A categorised bank list does not replace receipts and invoices. If you never kep
 
 Elsewhere, check your local tax authority.
 
+In the UK, if you took more than £30,000 before expenses in 2025 to 2026, you'll need to keep these records digitally from April 2027. See [Making Tax Digital for tradespeople](/guides/making-tax-digital-for-tradespeople/) for a receipt-by-receipt version of this sort.
+
 Once your totals are ready, [your first Self Assessment as a sole trader](/guides/first-self-assessment-as-a-sole-trader/) shows which boxes they go in and gives a free AI check to run before you submit. If it's your first year, [payments on account](/guides/payments-on-account-first-tax-bill/) explains why the January bill can be bigger than the year's tax. Short on time? The week-by-week [Self Assessment countdown](/self-assessment-countdown/) breaks the job into half-hour tasks before 31 January.
 
 ## When to hand it to an accountant
