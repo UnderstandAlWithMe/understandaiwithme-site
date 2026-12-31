@@ -133,6 +133,10 @@ No. The flat rate already covers fuel, insurance, repairs and the cost of the va
 
 Usually not. An ordinary lunch on a normal working day isn't a business cost. GOV.UK does allow meals on overnight business trips.
 
+### Does claiming more expenses lower my January bill?
+
+Yes, twice in your first year. Costs you're allowed to claim cut the tax on last year's profit, and that also shrinks the advance payment HMRC adds on top. Here's [how that first bill is worked out](/guides/payments-on-account-first-tax-bill/).
+
 ### Do I need to send receipts to HMRC?
 
 No, you don't send proof with your return. GOV.UK says to keep your records in case HMRC asks to see them, and for at least 5 years after the 31 January deadline for that tax year. Here's [which years you can bin, and when a photo is enough](/guides/end-the-month-end-receipt-hunt/).

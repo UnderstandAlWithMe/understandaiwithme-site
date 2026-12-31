@@ -85,7 +85,7 @@ Now try it the wrong way. With £22,800 as turnover, the refund looks like £4,3
 
 ### Why you might owe instead
 
-A refund isn't automatic. You could have tax to pay if you did plenty of private jobs with nothing taken off, if a day job already uses up your tax-free £12,570, or if you had gross payment status. Before you submit, look for "payments on account" in the calculation as well. Those are advance payments towards next year, and we explain them in [payments on account in your first year](/guides/payments-on-account-first-tax-bill/).
+A refund isn't automatic. You could have tax to pay if you did plenty of private jobs with nothing taken off, if a day job already uses up your tax-free £12,570, or if you had gross payment status. Before you submit, look for "payments on account" in the calculation as well. Those are advance payments towards next year. You won't have any if less than £1,000 is left to pay after CIS comes off: see [payments on account in your first year](/guides/payments-on-account-first-tax-bill/).
 
 ## What if a CIS statement is missing?
 

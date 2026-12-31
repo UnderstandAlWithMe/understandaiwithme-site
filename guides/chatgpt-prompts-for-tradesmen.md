@@ -2,6 +2,7 @@
 title: ChatGPT Prompts for Tradesmen: 100 AI Ideas, One a Day
 description: ChatGPT prompts for tradesmen, one a day for 100 days: copy the prompt, see an example reply, then do the one human check. Free, plain English, for UK trades.
 date: 2026-12-15
+updated: 2026-12-31
 tile: not-sure
 ---
 Most lists of **ChatGPT prompts for tradesmen** give you fifty prompts at once and no idea which one to try first. This page does the opposite: one idea a day for 100 days, each one small enough to try between jobs. Every idea has three parts: the prompt to paste, what a reply looks like, and the one thing you must check yourself before you use it.
@@ -21,7 +22,7 @@ One rule for every idea: never paste in a customer's full name, address or phone
 
 Want the ideas working together? Our free setup guide, [six free AI employees for a one-person trade business](/guides/six-ai-employees-for-tradespeople/), puts five of them into a daily routine where you approve every message.
 
-## Days 1 to 14
+## The ideas so far
 
 ### Day 1: Plumbers: a quote that's gone quiet
 **Prompt:** "Write a friendly two-line check-in for a quote I sent 3 days ago. No pressure, no discount."
@@ -82,6 +83,10 @@ Want the ideas working together? Our free setup guide, [six free AI employees fo
 ### Day 15: Every trade: a proper quote, not just a price
 **Prompt:** "Turn my price and notes into a quote: what's included, what isn't, and how long it takes. [paste your notes + price]"
 **Check:** your price, your work, so read every line before it goes. More on this: [cutting paperwork for tradespeople](/guides/paperwork-for-tradespeople/).
+
+### Day 16: One-person trades: hand your office jobs to AI
+**Prompt:** "You're the office for my one-person [plumbing] business. From my notes, list and draft: quotes, follow-ups due, invoice lines, review asks. Don't send anything. I approve every one. [paste today's notes]"
+**Check:** read every draft and press send yourself. Take customers' names and addresses out of the notes first. The full setup is in [six free AI employees](/guides/six-ai-employees-for-tradespeople/).
 
 ## Why one idea a day works better than a list of 50
 

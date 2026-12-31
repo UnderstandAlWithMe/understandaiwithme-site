@@ -44,7 +44,7 @@ You can save the online return and come back to it, so you don't need to do all 
 5. **Pick the short or full self-employment pages.** HMRC's notes for this year say use the short version if your turnover was less than £90,000 and your business is simple. Use the full version at £90,000 or more, or if your accounting period doesn't line up with the tax year.
 6. **Fill in the boxes that matter.** Your turnover (before any CIS deductions), your total allowable expenses, and, if you're in CIS, the total tax contractors took off, from their statements. Add any job income from your P60 in the employment section.
 7. **Read the calculation before you submit.** HMRC shows income tax, Class 4 National Insurance, and any payments on account (see the example below). If a number looks wrong, go back and check it now; it's easier than amending later.
-8. **Submit, save the confirmation, and pay by 31 January.** GOV.UK's "pay your Self Assessment tax bill" page lists the ways to pay. Can't pay it all? Contact HMRC before the deadline: GOV.UK says you may be able to set up a payment plan.
+8. **Submit, save the confirmation, and pay by 31 January.** GOV.UK's "pay your Self Assessment tax bill" page lists the ways to pay. The 31st is a Sunday in 2027, so a slower bank transfer needs to arrive by Friday 29 January. Can't pay it all? Contact HMRC before the deadline: GOV.UK says you may be able to set up a payment plan.
 
 ### Free AI prompt: sort the year's bank statement (step 3)
 
@@ -73,7 +73,7 @@ Round numbers, for illustration only. A plumber in England with no other income 
 
 Because that bill is over £1,000, HMRC will usually ask for **payments on account** too: two advance payments towards next year, each half of this year's bill, due 31 January and 31 July. GOV.UK's own example shows that in a first year you pay the full bill **plus** the first advance payment in January. Here, that's about £1,932 + £966 = roughly £2,898 by 31 January, then about £966 by 31 July. Our guide to [payments on account in your first year self-employed](/guides/payments-on-account-first-tax-bill/) follows this plumber into year two and covers reducing them. Profits under £6,845 a year mean no Class 2 to pay, and above that it's treated as paid. Scotland has different income tax bands. Your real figures come from HMRC's calculation, not this sketch.
 
-One simple habit stops the surprise next year: a separate pot for tax, with a slice of every job going into it as it's paid. You can ask HMRC to reduce a payment on account if you expect to earn less next year, but if you reduce it too far you pay interest on the difference.
+One simple habit stops the surprise next year: a separate pot for tax, with a slice of every job going into it as it's paid. Here's [how much to put aside for tax](/guides/how-much-to-put-aside-for-tax-self-employed/) at different profits. You can ask HMRC to reduce a payment on account if you expect to earn less next year, but if you reduce it too far you pay interest on the difference.
 
 ## The mistakes first-timers make
 
