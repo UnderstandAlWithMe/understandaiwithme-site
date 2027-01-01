@@ -2,7 +2,7 @@
 title: ChatGPT Prompts for Tradesmen: 100 AI Ideas, One a Day
 description: ChatGPT prompts for tradesmen, one a day for 100 days: copy the prompt, see an example reply, then do the one human check. Free, plain English, for UK trades.
 date: 2026-12-15
-updated: 2026-12-31
+updated: 2027-01-01
 tile: not-sure
 ---
 Most lists of **ChatGPT prompts for tradesmen** give you fifty prompts at once and no idea which one to try first. This page does the opposite: one idea a day for 100 days, each one small enough to try between jobs. Every idea has three parts: the prompt to paste, what a reply looks like, and the one thing you must check yourself before you use it.
@@ -87,6 +87,10 @@ Want the ideas working together? Our free setup guide, [six free AI employees fo
 ### Day 16: One-person trades: hand your office jobs to AI
 **Prompt:** "You're the office for my one-person [plumbing] business. From my notes, list and draft: quotes, follow-ups due, invoice lines, review asks. Don't send anything. I approve every one. [paste today's notes]"
 **Check:** read every draft and press send yourself. Take customers' names and addresses out of the notes first. The full setup is in [six free AI employees](/guides/six-ai-employees-for-tradespeople/).
+
+### Day 17: Plumbers: answer a long customer email
+**Prompt:** "From this customer email, pull out: the problem, the address, and when they're free. Then write a short, friendly reply asking for anything missing. Don't promise a price or a date. [paste their email]"
+**Check:** read it against their email, because AI can miss a detail. Take out names and phone numbers before you paste. More on replies that sound like you: [AI email templates in your own voice](/guides/ai-email-templates-for-small-business/).
 
 ## Why one idea a day works better than a list of 50
 

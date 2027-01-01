@@ -86,6 +86,8 @@ People do come back after the cheap one lets them down. Make it easy for them.
 
 If you hear "too expensive" once in a while, that's normal. If it's most weeks, the surprise is probably coming too late. Give a rough range before you visit; our [questions to ask before quoting a job](/guides/questions-to-ask-before-quoting-a-job/) has the wording. Then list what's included on every quote, because a bare number gives people nothing to compare except the number. And [when to send a quote](/guides/when-to-send-a-quote/) covers checking it with fresh eyes before it goes.
 
+If it's a regular who's used to your old price, tell them before the next job, not on the invoice: here's [how to tell customers about a price increase](/guides/tell-customers-price-increase/), with the text to copy.
+
 No reply at all? That's a different problem, with its own fix: [how to follow up on a quote without being pushy](/guides/quote-follow-up-system-for-tradespeople/), or the free [quote follow-up writer](/tools/quote-follow-up/).
 
 To see what all this back and forth costs you in a year, try the free [admin time calculator](https://understandaiwithme.com/tools/admin-time-calculator/). If quotes and replies are eating whole evenings, you can also [get an automation built for you](/fix/build-ai-automation/).

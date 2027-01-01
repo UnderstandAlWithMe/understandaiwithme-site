@@ -37,7 +37,7 @@ You need an email tool rather than your normal inbox, because it adds an unsubsc
 
 Open the free ChatGPT, or any AI assistant, and paste this prompt, changing the trade and season to fit:
 
-> I'm a plumber. Write a short, friendly email to past customers. Remind them who I am, give one seasonal reason to get their system checked, and offer to book a visit. Under 120 words. No hard sell. Plain English.
+**Prompt:** *"I'm a plumber. Write a short, friendly email to past customers. Remind them who I am, give one seasonal reason to get their system checked, and offer to book a visit. Under 120 words. No hard sell. Plain English."*
 
 If you have set up AI to [write emails in your own voice](/guides/ai-email-templates-for-small-business/), paste in two of your real emails first and it will sound like you.
 
@@ -60,6 +60,8 @@ So before you press send: unsubscribe link at the bottom, your business name and
 ### Step 6: Send it, then repeat twice a year
 
 Send the newsletter to the **past customers** tag. Then put two dates in your calendar: one before your busy season and one six months later. Reuse the same email with a fresh, true reason each time. Reply personally to anyone who answers, and remove anyone who unsubscribes or asks you to stop.
+
+Have your prices gone up since you last saw them? Say so when they reply, before you book them in. Our guide on [how to tell customers about a price increase](/guides/tell-customers-price-increase/) has the wording.
 
 If a past customer replies with a job, our [quote follow-up system](/guides/quote-follow-up-system-for-tradespeople/) makes sure the quote doesn't go quiet. And if phone calls are where most enquiries start, see how to [turn customer calls into notes and follow-up emails](/guides/turn-customer-calls-into-notes-and-follow-up-emails/).
 
