@@ -21,7 +21,7 @@ You can claim your safety boots. You can't claim the jeans you only wear to work
 Two rules sit behind all of it:
 
 1. **Business part only.** GOV.UK's example is a £200 phone bill with £70 of business calls: you claim £70. The same goes for a van you also use at weekends.
-2. **Expenses or the £1,000 trading allowance, never both.** The allowance is a flat £1,000 you can take off your income instead of real costs. If a van and materials cost you more than £1,000 a year, real costs usually win.
+2. **Expenses or the £1,000 trading allowance, never both.** The allowance is a flat £1,000 you can take off your income instead of real costs. If a van and materials cost you more than £1,000 a year, real costs win. Only trade part-time? See [trading allowance or expenses](/guides/trading-allowance-or-expenses/).
 
 This page assumes you use **cash basis**, which is the normal method for sole traders: you count money when it actually comes in or goes out.
 

@@ -28,7 +28,7 @@ This catches people out. HMRC's side hustle guidance says the £1,000 is "the am
 
 ### All your side income counts together
 
-The £1,000 tax-free trading allowance is one allowance per person, per tax year. Dog walking, selling crafts and a bit of weekend labouring all add up towards the same £1,000. If you stay at or under it, you don't pay tax on that trading income.
+The £1,000 tax-free trading allowance is one allowance per person, per tax year. Dog walking, selling crafts and a bit of weekend labouring all add up towards the same £1,000. If you stay at or under it, you don't pay tax on that trading income. Over it, you choose between the £1,000 and your real costs: here's [trading allowance or expenses, with worked examples](/guides/trading-allowance-or-expenses/).
 
 ## Is the £1,000 limit going up to £3,000?
 
